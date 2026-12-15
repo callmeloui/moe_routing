@@ -1,0 +1,22 @@
+# Core deep learning & Hugging Face stack
+# Note (Thesis §4.11):
+#   - RQ2 / RQ2-A / RQ2-C used transformers==4.41.2 (OLMoE) and 4.46.x (Qwen, DeepSeek).
+#   - RQ2-B (run_pairwise_interaction.py) and RQ1 WiC (run_sense_routing.py) support transformers>=5.x.
+torch>=2.1
+transformers>=4.41.2
+datasets>=2.18
+
+# Scientific computing & statistics
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+
+# Visualization & progress
+matplotlib>=3.7
+seaborn>=0.13
+tqdm>=4.66
+
+# Linguistic annotation (RQ3)
+# After installing, run: python -m spacy download en_core_web_sm
+spacy>=3.7

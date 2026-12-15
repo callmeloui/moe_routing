@@ -1,0 +1,36 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Logs & OS/editor metadata
+*.log
+rq*_log.txt
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Scratch / per-run output directories created in script working directories
+olmoe_rq1_results/
+olmoe_per_token_ablation_results/
+olmoe_per_token_ablation_all_layers/
+deepseek_per_token_ablation_results/
+deepseek_per_token_ablation_all_layers/
+olmoe_routing_weight_control_layers/
+deepseek_routing_weight_control_layers/
+qwen_validation/
+progressive_ablation_results/
+olmoe_rq2b_results/
+rq3_results/
+rq4_results/
+
+# Large raw caches (>10 MB) & checkpoints
+checkpoint.json
+annotations.json
+routing_layer*.json
+rq1_sense_results.json
+progressive_ablation_results.json

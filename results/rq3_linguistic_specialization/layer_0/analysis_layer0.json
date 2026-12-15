@@ -1,0 +1,5233 @@
+{
+ "layer": 0,
+ "n_tokens_analyzed": 64043,
+ "chi2": 158398.35257981584,
+ "p_value": 0.0,
+ "dof": 378,
+ "cramers_v": 0.22699635194490608,
+ "categories_used": [
+  "punctuation",
+  "function_word",
+  "named_entity",
+  "numeric",
+  "syntactic_head",
+  "content_word",
+  "other"
+ ],
+ "category_token_counts": {
+  "punctuation": 6523,
+  "function_word": 16574,
+  "named_entity": 14903,
+  "numeric": 514,
+  "syntactic_head": 6677,
+  "content_word": 17069,
+  "other": 1783
+ },
+ "expert_specialization": {
+  "0": {
+   "gini": 0.31850429091232,
+   "profile": {
+    "punctuation": 0.013337421431856507,
+    "function_word": 0.04018341981416677,
+    "named_entity": 0.09118969335033215,
+    "numeric": 0.17509727626459143,
+    "syntactic_head": 0.11966451999400929,
+    "content_word": 0.12683812759974222,
+    "other": 0.19405496354458776
+   },
+   "total_activations": 5512
+  },
+  "1": {
+   "gini": 0.15526331637870652,
+   "profile": {
+    "punctuation": 0.05902192242833052,
+    "function_word": 0.058465065765657055,
+    "named_entity": 0.07441454740656243,
+    "numeric": 0.033073929961089495,
+    "syntactic_head": 0.08267185861914034,
+    "content_word": 0.05805846856875037,
+    "other": 0.03925967470555244
+   },
+   "total_activations": 4093
+  },
+  "2": {
+   "gini": 0.22904783871971648,
+   "profile": {
+    "punctuation": 0.03985896060095048,
+    "function_word": 0.06455894774948714,
+    "named_entity": 0.06770448902905456,
+    "numeric": 0.017509727626459144,
+    "syntactic_head": 0.03160101842144676,
+    "content_word": 0.0722362177046107,
+    "other": 0.03645541222658441
+   },
+   "total_activations": 3857
+  },
+  "3": {
+   "gini": 0.23336095696296486,
+   "profile": {
+    "punctuation": 0.10639276406561399,
+    "function_word": 0.20290816942198625,
+    "named_entity": 0.12782661209152518,
+    "numeric": 0.0933852140077821,
+    "syntactic_head": 0.09555189456342669,
+    "content_word": 0.06725642978499033,
+    "other": 0.23667975322490184
+   },
+   "total_activations": 8218
+  },
+  "4": {
+   "gini": 0.25903147232562496,
+   "profile": {
+    "punctuation": 0.05043691552966426,
+    "function_word": 0.046397972728369735,
+    "named_entity": 0.09830235523049051,
+    "numeric": 0.04085603112840467,
+    "syntactic_head": 0.10214168039538715,
+    "content_word": 0.12484621243189407,
+    "other": 0.03309029725182277
+   },
+   "total_activations": 5456
+  },
+  "5": {
+   "gini": 0.2840183418140193,
+   "profile": {
+    "punctuation": 0.0657672849915683,
+    "function_word": 0.08519367684324847,
+    "named_entity": 0.15869288062806147,
+    "numeric": 0.017509727626459144,
+    "syntactic_head": 0.1695372173131646,
+    "content_word": 0.18003397972933388,
+    "other": 0.09646662927650028
+   },
+   "total_activations": 8592
+  },
+  "6": {
+   "gini": 0.10610447340460157,
+   "profile": {
+    "punctuation": 0.7117890541162042,
+    "function_word": 0.8618921201882467,
+    "named_entity": 0.506341005166745,
+    "numeric": 0.642023346303502,
+    "syntactic_head": 0.5688183315860417,
+    "content_word": 0.5401605249282325,
+    "other": 0.7941671340437465
+   },
+   "total_activations": 41238
+  },
+  "7": {
+   "gini": 0.5268875643660549,
+   "profile": {
+    "punctuation": 0.5203127395370228,
+    "function_word": 0.21612163629781586,
+    "named_entity": 0.06844259545058042,
+    "numeric": 0.04474708171206226,
+    "syntactic_head": 0.050771304478059005,
+    "content_word": 0.03251508582810944,
+    "other": 0.056085249579360626
+   },
+   "total_activations": 9013
+  },
+  "8": {
+   "gini": 0.5442691204734,
+   "profile": {
+    "punctuation": 0.015790280545761152,
+    "function_word": 0.2639073247254736,
+    "named_entity": 0.02623632825605583,
+    "numeric": 0.2490272373540856,
+    "syntactic_head": 0.02426239329039988,
+    "content_word": 0.04452516257542914,
+    "other": 0.019068984856982614
+   },
+   "total_activations": 5952
+  },
+  "9": {
+   "gini": 0.3599941108412398,
+   "profile": {
+    "punctuation": 0.0364862793193316,
+    "function_word": 0.015807891878846386,
+    "named_entity": 0.14057572300879018,
+    "numeric": 0.1926070038910506,
+    "syntactic_head": 0.1776246817432979,
+    "content_word": 0.23287831741754056,
+    "other": 0.061132922041503085
+   },
+   "total_activations": 7964
+  },
+  "10": {
+   "gini": 0.3626045431149742,
+   "profile": {
+    "punctuation": 0.18105166334508663,
+    "function_word": 0.1315916495716182,
+    "named_entity": 0.058914312554519226,
+    "numeric": 0.019455252918287938,
+    "syntactic_head": 0.07203834057211322,
+    "content_word": 0.0587614974515203,
+    "other": 0.03028603477285474
+   },
+   "total_activations": 5788
+  },
+  "11": {
+   "gini": 0.31657441624461213,
+   "profile": {
+    "punctuation": 0.03372681281618887,
+    "function_word": 0.14510679377337998,
+    "named_entity": 0.07374354156881165,
+    "numeric": 0.01556420233463035,
+    "syntactic_head": 0.1542608956118017,
+    "content_word": 0.12209268264104517,
+    "other": 0.07571508693213685
+   },
+   "total_activations": 6981
+  },
+  "12": {
+   "gini": 0.4496411073029929,
+   "profile": {
+    "punctuation": 0.030814042618427104,
+    "function_word": 0.011403402920236515,
+    "named_entity": 0.34268268133932767,
+    "numeric": 0.1556420233463035,
+    "syntactic_head": 0.32469672008387,
+    "content_word": 0.38051438279922667,
+    "other": 0.03701626472237801
+   },
+   "total_activations": 14306
+  },
+  "13": {
+   "gini": 0.29890213424987033,
+   "profile": {
+    "punctuation": 0.044611375134140735,
+    "function_word": 0.11409436466755159,
+    "named_entity": 0.13051063544252836,
+    "numeric": 0.3093385214007782,
+    "syntactic_head": 0.07742998352553541,
+    "content_word": 0.19790263049973636,
+    "other": 0.14750420639371845
+   },
+   "total_activations": 8444
+  },
+  "14": {
+   "gini": 0.35501478570774,
+   "profile": {
+    "punctuation": 0.051510041391997545,
+    "function_word": 0.13255701701460118,
+    "named_entity": 0.07448164799033752,
+    "numeric": 0.0038910505836575876,
+    "syntactic_head": 0.11277519844241425,
+    "content_word": 0.0654988575780655,
+    "other": 0.19910263600673023
+   },
+   "total_activations": 5871
+  },
+  "15": {
+   "gini": 0.3400679328784023,
+   "profile": {
+    "punctuation": 0.02422198374980837,
+    "function_word": 0.11089658501267045,
+    "named_entity": 0.05394886935516339,
+    "numeric": 0.23151750972762647,
+    "syntactic_head": 0.12790175228395986,
+    "content_word": 0.046224149042123144,
+    "other": 0.12899607403252944
+   },
+   "total_activations": 4792
+  },
+  "16": {
+   "gini": 0.20232174526370603,
+   "profile": {
+    "punctuation": 0.10715928253870918,
+    "function_word": 0.16218173042114153,
+    "named_entity": 0.0986378581493659,
+    "numeric": 0.023346303501945526,
+    "syntactic_head": 0.1043881982926464,
+    "content_word": 0.11084422051672622,
+    "other": 0.08020190689848569
+   },
+   "total_activations": 7601
+  },
+  "17": {
+   "gini": 0.2994610799278344,
+   "profile": {
+    "punctuation": 0.4418212478920742,
+    "function_word": 0.14335706528297334,
+    "named_entity": 0.39300811917063677,
+    "numeric": 0.09922178988326848,
+    "syntactic_head": 0.1650441815186461,
+    "content_word": 0.1171128947214248,
+    "other": 0.2338754907459338
+   },
+   "total_activations": 14684
+  },
+  "18": {
+   "gini": 0.29100645280625564,
+   "profile": {
+    "punctuation": 0.04507128621799785,
+    "function_word": 0.09213225533968866,
+    "named_entity": 0.18090317385761256,
+    "numeric": 0.35797665369649806,
+    "syntactic_head": 0.13868503819080424,
+    "content_word": 0.21002987872751772,
+    "other": 0.2220975883342681
+   },
+   "total_activations": 9608
+  },
+  "19": {
+   "gini": 0.4513986654437276,
+   "profile": {
+    "punctuation": 0.6185804077878276,
+    "function_word": 0.022927476770845903,
+    "named_entity": 0.39300811917063677,
+    "numeric": 0.1517509727626459,
+    "syntactic_head": 0.07278717987119963,
+    "content_word": 0.13972699045052434,
+    "other": 0.14526079641054404
+   },
+   "total_activations": 13480
+  },
+  "20": {
+   "gini": 0.4121348512493698,
+   "profile": {
+    "punctuation": 0.04507128621799785,
+    "function_word": 0.02932303608060818,
+    "named_entity": 0.15037240823995168,
+    "numeric": 0.30544747081712065,
+    "syntactic_head": 0.06799460835704657,
+    "content_word": 0.10691897592126076,
+    "other": 0.05272013460459899
+   },
+   "total_activations": 5551
+  },
+  "21": {
+   "gini": 0.46480622589781795,
+   "profile": {
+    "punctuation": 0.0006132147784761613,
+    "function_word": 0.04422589598165802,
+    "named_entity": 0.006441656042407569,
+    "numeric": 0.0038910505836575876,
+    "syntactic_head": 0.022015875393140632,
+    "content_word": 0.015232292460015232,
+    "other": 0.03140773976444195
+   },
+   "total_activations": 1298
+  },
+  "22": {
+   "gini": 0.42843323927769966,
+   "profile": {
+    "punctuation": 0.41959221217231335,
+    "function_word": 0.267829129962592,
+    "named_entity": 0.04811111856673153,
+    "numeric": 0.054474708171206226,
+    "syntactic_head": 0.11112775198442414,
+    "content_word": 0.06356552815044818,
+    "other": 0.09478407178911946
+   },
+   "total_activations": 9917
+  },
+  "23": {
+   "gini": 0.48963182190779364,
+   "profile": {
+    "punctuation": 0.22045071286218,
+    "function_word": 0.042657173886810666,
+    "named_entity": 0.03207407904448769,
+    "numeric": 0.0914396887159533,
+    "syntactic_head": 0.03609405421596525,
+    "content_word": 0.021090866483098013,
+    "other": 0.3045429052159282
+   },
+   "total_activations": 3814
+  },
+  "24": {
+   "gini": 0.17773730104016194,
+   "profile": {
+    "punctuation": 0.22382339414379887,
+    "function_word": 0.08537468323880777,
+    "named_entity": 0.13178554653425484,
+    "numeric": 0.13813229571984437,
+    "syntactic_head": 0.1052868054515501,
+    "content_word": 0.09162809772101471,
+    "other": 0.09702748177229388
+   },
+   "total_activations": 7350
+  },
+  "25": {
+   "gini": 0.21109953598934592,
+   "profile": {
+    "punctuation": 0.09213552046604323,
+    "function_word": 0.10377700012067093,
+    "named_entity": 0.11494330000671006,
+    "numeric": 0.28599221789883267,
+    "syntactic_head": 0.09570166242324397,
+    "content_word": 0.1103755345948796,
+    "other": 0.08693213684800898
+   },
+   "total_activations": 6859
+  },
+  "26": {
+   "gini": 0.3807664962028561,
+   "profile": {
+    "punctuation": 0.04353824927180745,
+    "function_word": 0.1277905152648727,
+    "named_entity": 0.1994900355633094,
+    "numeric": 0.48638132295719844,
+    "syntactic_head": 0.04792571514153063,
+    "content_word": 0.22256722713691487,
+    "other": 0.1850813236118901
+   },
+   "total_activations": 10074
+  },
+  "27": {
+   "gini": 0.534282127384121,
+   "profile": {
+    "punctuation": 0.013030814042618428,
+    "function_word": 0.0809701942801979,
+    "named_entity": 0.03227538079581292,
+    "numeric": 0.033073929961089495,
+    "syntactic_head": 0.11142728770405871,
+    "content_word": 0.04938777901458785,
+    "other": 0.3819405496354459
+   },
+   "total_activations": 4193
+  },
+  "28": {
+   "gini": 0.2953196648136502,
+   "profile": {
+    "punctuation": 0.021922428330522766,
+    "function_word": 0.06473995414504646,
+    "named_entity": 0.14788968664027377,
+    "numeric": 0.07392996108949416,
+    "syntactic_head": 0.17522839598622136,
+    "content_word": 0.2049329193274357,
+    "other": 0.12787436904094224
+   },
+   "total_activations": 8354
+  },
+  "29": {
+   "gini": 0.27823564632236625,
+   "profile": {
+    "punctuation": 0.1805917522612295,
+    "function_word": 0.14830457342826114,
+    "named_entity": 0.158290277125411,
+    "numeric": 0.5272373540856031,
+    "syntactic_head": 0.11981428785382657,
+    "content_word": 0.14101587673560256,
+    "other": 0.26247896803140774
+   },
+   "total_activations": 9941
+  },
+  "30": {
+   "gini": 0.2408795580076824,
+   "profile": {
+    "punctuation": 0.23823394143798865,
+    "function_word": 0.148425244358634,
+    "named_entity": 0.14091122592766558,
+    "numeric": 0.05252918287937743,
+    "syntactic_head": 0.1231091807698068,
+    "content_word": 0.0995957583924073,
+    "other": 0.07683679192372406
+   },
+   "total_activations": 8800
+  },
+  "31": {
+   "gini": 0.3172848620558869,
+   "profile": {
+    "punctuation": 0.02038939138433236,
+    "function_word": 0.065644986122843,
+    "named_entity": 0.053143662349862446,
+    "numeric": 0.042801556420233464,
+    "syntactic_head": 0.12895012730268085,
+    "content_word": 0.10814927646610815,
+    "other": 0.03196859226023556
+   },
+   "total_activations": 4799
+  },
+  "32": {
+   "gini": 0.2013866143871482,
+   "profile": {
+    "punctuation": 0.04767744902652154,
+    "function_word": 0.0836249547484011,
+    "named_entity": 0.08045359994631954,
+    "numeric": 0.05058365758754864,
+    "syntactic_head": 0.07967650142279467,
+    "content_word": 0.08266447946569805,
+    "other": 0.16264722378014582
+   },
+   "total_activations": 5155
+  },
+  "33": {
+   "gini": 0.21313858841561856,
+   "profile": {
+    "punctuation": 0.0562624559251878,
+    "function_word": 0.07572100880897792,
+    "named_entity": 0.13567738039320942,
+    "numeric": 0.038910505836575876,
+    "syntactic_head": 0.09120862662872548,
+    "content_word": 0.1345714453102115,
+    "other": 0.10207515423443635
+   },
+   "total_activations": 6752
+  },
+  "34": {
+   "gini": 0.21804468257668796,
+   "profile": {
+    "punctuation": 0.025908324390617812,
+    "function_word": 0.07167853264148667,
+    "named_entity": 0.07629336375226464,
+    "numeric": 0.10894941634241245,
+    "syntactic_head": 0.1097798412460686,
+    "content_word": 0.09367859862909368,
+    "other": 0.1519910263600673
+   },
+   "total_activations": 5153
+  },
+  "35": {
+   "gini": 0.1931471507039197,
+   "profile": {
+    "punctuation": 0.041238693852521845,
+    "function_word": 0.06799806926511404,
+    "named_entity": 0.07005300946118231,
+    "numeric": 0.027237354085603113,
+    "syntactic_head": 0.07173880485247866,
+    "content_word": 0.08782002460601089,
+    "other": 0.039820527201346045
+   },
+   "total_activations": 4503
+  },
+  "36": {
+   "gini": 0.3144028275661668,
+   "profile": {
+    "punctuation": 0.03556645715161735,
+    "function_word": 0.07608302160009654,
+    "named_entity": 0.056498691538616384,
+    "numeric": 0.17898832684824903,
+    "syntactic_head": 0.07084019769357495,
+    "content_word": 0.07235338918507235,
+    "other": 0.022994952327537857
+   },
+   "total_activations": 4176
+  },
+  "37": {
+   "gini": 0.18399457979256034,
+   "profile": {
+    "punctuation": 0.12754867392304153,
+    "function_word": 0.10733679256667068,
+    "named_entity": 0.10836744279675233,
+    "numeric": 0.048638132295719845,
+    "syntactic_head": 0.10004493035794519,
+    "content_word": 0.07358368972991974,
+    "other": 0.04711160964666293
+   },
+   "total_activations": 6259
+  },
+  "38": {
+   "gini": 0.42900460590264267,
+   "profile": {
+    "punctuation": 0.023302161582094128,
+    "function_word": 0.286895136961506,
+    "named_entity": 0.060793128900221434,
+    "numeric": 0.01556420233463035,
+    "syntactic_head": 0.1267036094054216,
+    "content_word": 0.09256546956470794,
+    "other": 0.10039259674705553
+   },
+   "total_activations": 8426
+  },
+  "39": {
+   "gini": 0.47688943626958036,
+   "profile": {
+    "punctuation": 0.25463743676222594,
+    "function_word": 0.24248823458428864,
+    "named_entity": 0.032812185466013555,
+    "numeric": 0.0311284046692607,
+    "syntactic_head": 0.04478059008536768,
+    "content_word": 0.021618138145175464,
+    "other": 0.062254627033090294
+   },
+   "total_activations": 6964
+  },
+  "40": {
+   "gini": 0.26984161267768464,
+   "profile": {
+    "punctuation": 0.04875057488885482,
+    "function_word": 0.15198503680463377,
+    "named_entity": 0.10715963228880092,
+    "numeric": 0.2587548638132296,
+    "syntactic_head": 0.1401827167889771,
+    "content_word": 0.11072704903626457,
+    "other": 0.06618059450364554
+   },
+   "total_activations": 7511
+  },
+  "41": {
+   "gini": 0.5786666460327184,
+   "profile": {
+    "punctuation": 0.0007665184730952016,
+    "function_word": 0.026306262821286352,
+    "named_entity": 0.4177011339998658,
+    "numeric": 0.01556420233463035,
+    "syntactic_head": 0.6550846188407967,
+    "content_word": 0.6867420469857637,
+    "other": 0.038698822209758836
+   },
+   "total_activations": 22839
+  },
+  "42": {
+   "gini": 0.2333766071792884,
+   "profile": {
+    "punctuation": 0.114057948796566,
+    "function_word": 0.10763846989260287,
+    "named_entity": 0.15433134268268134,
+    "numeric": 0.02529182879377432,
+    "syntactic_head": 0.11217612700314512,
+    "content_word": 0.07821196320815514,
+    "other": 0.05888951205832866
+   },
+   "total_activations": 7030
+  },
+  "43": {
+   "gini": 0.4253059316365873,
+   "profile": {
+    "punctuation": 0.1582094128468496,
+    "function_word": 0.22432725956317123,
+    "named_entity": 0.04998993491243374,
+    "numeric": 0.0311284046692607,
+    "syntactic_head": 0.06110528680545155,
+    "content_word": 0.03772921670865311,
+    "other": 0.29725182277061135
+   },
+   "total_activations": 7093
+  },
+  "44": {
+   "gini": 0.1714206084132169,
+   "profile": {
+    "punctuation": 0.10777249731718534,
+    "function_word": 0.09050319777965488,
+    "named_entity": 0.13252365295578072,
+    "numeric": 0.042801556420233464,
+    "syntactic_head": 0.12835105586341172,
+    "content_word": 0.12015935321342786,
+    "other": 0.07010656197420079
+   },
+   "total_activations": 7233
+  },
+  "45": {
+   "gini": 0.20044392897872748,
+   "profile": {
+    "punctuation": 0.11513107465889928,
+    "function_word": 0.11409436466755159,
+    "named_entity": 0.23156411460779708,
+    "numeric": 0.20233463035019456,
+    "syntactic_head": 0.09255653736708103,
+    "content_word": 0.08366043704962212,
+    "other": 0.13292204150308468
+   },
+   "total_activations": 8480
+  },
+  "46": {
+   "gini": 0.3425845939602044,
+   "profile": {
+    "punctuation": 0.2186110685267515,
+    "function_word": 0.34710993121756967,
+    "named_entity": 0.06542306918070187,
+    "numeric": 0.027237354085603113,
+    "syntactic_head": 0.18661075333233487,
+    "content_word": 0.1484562657449177,
+    "other": 0.3550196298373528
+   },
+   "total_activations": 12581
+  },
+  "47": {
+   "gini": 0.15816528622081602,
+   "profile": {
+    "punctuation": 0.08339720987275794,
+    "function_word": 0.09508869313382406,
+    "named_entity": 0.10286519492719587,
+    "numeric": 0.023346303501945526,
+    "syntactic_head": 0.07113973341320952,
+    "content_word": 0.07592711933915285,
+    "other": 0.0886146943353898
+   },
+   "total_activations": 5594
+  },
+  "48": {
+   "gini": 0.29218207913324995,
+   "profile": {
+    "punctuation": 0.030814042618427104,
+    "function_word": 0.07855677567274044,
+    "named_entity": 0.08629135073475139,
+    "numeric": 0.048638132295719845,
+    "syntactic_head": 0.17972143178073985,
+    "content_word": 0.11506239381334583,
+    "other": 0.056646102075154234
+   },
+   "total_activations": 6079
+  },
+  "49": {
+   "gini": 0.256527601076399,
+   "profile": {
+    "punctuation": 0.22566303847922736,
+    "function_word": 0.1338843972487028,
+    "named_entity": 0.08622425015097632,
+    "numeric": 0.05058365758754864,
+    "syntactic_head": 0.10828216264789577,
+    "content_word": 0.10223211670279454,
+    "other": 0.062254627033090294
+   },
+   "total_activations": 7581
+  },
+  "50": {
+   "gini": 0.19167156457990128,
+   "profile": {
+    "punctuation": 0.06837344780009198,
+    "function_word": 0.07523832508748643,
+    "named_entity": 0.0881701670804536,
+    "numeric": 0.04085603112840467,
+    "syntactic_head": 0.10903100194698218,
+    "content_word": 0.10000585857402308,
+    "other": 0.038698822209758836
+   },
+   "total_activations": 5532
+  },
+  "51": {
+   "gini": 0.4672031548343344,
+   "profile": {
+    "punctuation": 0.027441361336808218,
+    "function_word": 0.017979968625558104,
+    "named_entity": 0.2616251761390324,
+    "numeric": 0.06031128404669261,
+    "syntactic_head": 0.24142579002546052,
+    "content_word": 0.26510047454449587,
+    "other": 0.014582164890633763
+   },
+   "total_activations": 10570
+  },
+  "52": {
+   "gini": 0.2993680026536306,
+   "profile": {
+    "punctuation": 0.021462517246665643,
+    "function_word": 0.008145287800168939,
+    "named_entity": 0.01576863718714353,
+    "numeric": 0.0038910505836575876,
+    "syntactic_head": 0.01168189306574809,
+    "content_word": 0.009783818618548245,
+    "other": 0.00448681996634885
+   },
+   "total_activations": 765
+  },
+  "53": {
+   "gini": 0.36485791922928473,
+   "profile": {
+    "punctuation": 0.06515407021309214,
+    "function_word": 0.18607457463497043,
+    "named_entity": 0.11306448366100785,
+    "numeric": 0.5311284046692607,
+    "syntactic_head": 0.15815485996705106,
+    "content_word": 0.14476536411037552,
+    "other": 0.08693213684800898
+   },
+   "total_activations": 9149
+  },
+  "54": {
+   "gini": 0.26365189797541044,
+   "profile": {
+    "punctuation": 0.10271347539475702,
+    "function_word": 0.26372631832991433,
+    "named_entity": 0.14741998255384822,
+    "numeric": 0.42996108949416345,
+    "syntactic_head": 0.19574659278118917,
+    "content_word": 0.18630265393403245,
+    "other": 0.4262478968031408
+   },
+   "total_activations": 12706
+  },
+  "55": {
+   "gini": 0.17060965747477905,
+   "profile": {
+    "punctuation": 0.09060248351985283,
+    "function_word": 0.1038976710510438,
+    "named_entity": 0.12279406830839429,
+    "numeric": 0.029182879377431907,
+    "syntactic_head": 0.08731466227347612,
+    "content_word": 0.11488663659265334,
+    "other": 0.07683679192372406
+   },
+   "total_activations": 6839
+  },
+  "56": {
+   "gini": 0.2671772363820072,
+   "profile": {
+    "punctuation": 0.0357197608462364,
+    "function_word": 0.07035115240738506,
+    "named_entity": 0.07508555324431322,
+    "numeric": 0.04085603112840467,
+    "syntactic_head": 0.11666916279766362,
+    "content_word": 0.09900990099009901,
+    "other": 0.025799214806505887
+   },
+   "total_activations": 5054
+  },
+  "57": {
+   "gini": 0.4875155621053317,
+   "profile": {
+    "punctuation": 0.4612908171086923,
+    "function_word": 0.222637866537951,
+    "named_entity": 0.0358317117358921,
+    "numeric": 0.04085603112840467,
+    "syntactic_head": 0.0980979481803205,
+    "content_word": 0.03204639990626282,
+    "other": 0.41559169938306223
+   },
+   "total_activations": 9197
+  },
+  "58": {
+   "gini": 0.40534505339728355,
+   "profile": {
+    "punctuation": 0.026828146558332055,
+    "function_word": 0.004826837214914927,
+    "named_entity": 0.24431322552506207,
+    "numeric": 0.29766536964980544,
+    "syntactic_head": 0.20293545005241875,
+    "content_word": 0.2400843634659324,
+    "other": 0.045989904655075714
+   },
+   "total_activations": 9584
+  },
+  "59": {
+   "gini": 0.2641699967983137,
+   "profile": {
+    "punctuation": 0.08140426184271041,
+    "function_word": 0.18257511765415713,
+    "named_entity": 0.06965040595853184,
+    "numeric": 0.017509727626459144,
+    "syntactic_head": 0.0963007338625131,
+    "content_word": 0.07364227547015056,
+    "other": 0.09197980931015143
+   },
+   "total_activations": 6668
+  },
+  "60": {
+   "gini": 0.28796586600669044,
+   "profile": {
+    "punctuation": 0.262302621493178,
+    "function_word": 0.09164957161819717,
+    "named_entity": 0.11501040059048513,
+    "numeric": 0.06809338521400778,
+    "syntactic_head": 0.1508162348360042,
+    "content_word": 0.13597750307575135,
+    "other": 0.04150308468872686
+   },
+   "total_activations": 8381
+  },
+  "61": {
+   "gini": 0.24131386407299102,
+   "profile": {
+    "punctuation": 0.19837498083703817,
+    "function_word": 0.016230240135151442,
+    "named_entity": 0.21431926457760184,
+    "numeric": 0.15953307392996108,
+    "syntactic_head": 0.11981428785382657,
+    "content_word": 0.14376940652645145,
+    "other": 0.10936623667975323
+   },
+   "total_activations": 8288
+  },
+  "62": {
+   "gini": 0.25969429080259027,
+   "profile": {
+    "punctuation": 0.03970565690633144,
+    "function_word": 0.13545311934355014,
+    "named_entity": 0.053814668187613234,
+    "numeric": 0.07782101167315175,
+    "syntactic_head": 0.04433128650591583,
+    "content_word": 0.06426855703321811,
+    "other": 0.03196859226023556
+   },
+   "total_activations": 4796
+  },
+  "63": {
+   "gini": 0.46147982030860696,
+   "profile": {
+    "punctuation": 0.08615667637590066,
+    "function_word": 0.10914685652226379,
+    "named_entity": 0.01281621150104006,
+    "numeric": 0.007782101167315175,
+    "syntactic_head": 0.020368428935150517,
+    "content_word": 0.010076747319702385,
+    "other": 0.07403252944475602
+   },
+   "total_activations": 3006
+  }
+ },
+ "significant_pairs": [
+  {
+   "expert": 27,
+   "category": "other",
+   "observed": 681,
+   "expected": 14.59199092797027,
+   "enrichment": 46.66943690971211,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 23,
+   "category": "other",
+   "observed": 543,
+   "expected": 13.273039208032104,
+   "enrichment": 40.90999743837166,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 53,
+   "category": "numeric",
+   "observed": 273,
+   "expected": 9.178571428571429,
+   "enrichment": 29.7431906614786,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 23,
+   "category": "punctuation",
+   "observed": 1438,
+   "expected": 48.55862857767438,
+   "enrichment": 29.61368642649731,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 7,
+   "category": "punctuation",
+   "observed": 3394,
+   "expected": 114.7506343394282,
+   "enrichment": 29.577178544919164,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 20,
+   "category": "numeric",
+   "observed": 157,
+   "expected": 5.56894196087004,
+   "enrichment": 28.192069715065188,
+   "direction": "OVER",
+   "p_value": 5.560205614319405e-175
+  },
+  {
+   "expert": 29,
+   "category": "numeric",
+   "observed": 271,
+   "expected": 9.973131333635214,
+   "enrichment": 27.173010254665954,
+   "direction": "OVER",
+   "p_value": 7.8927312685e-314
+  },
+  {
+   "expert": 57,
+   "category": "punctuation",
+   "observed": 3009,
+   "expected": 117.09326351045391,
+   "enrichment": 25.69746465159681,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 15,
+   "category": "numeric",
+   "observed": 119,
+   "expected": 4.807488718517246,
+   "enrichment": 24.753048206154226,
+   "direction": "OVER",
+   "p_value": 2.2616588649656076e-124
+  },
+  {
+   "expert": 26,
+   "category": "numeric",
+   "observed": 250,
+   "expected": 10.106561216682541,
+   "enrichment": 24.73640584963102,
+   "direction": "OVER",
+   "p_value": 2.1651999682237847e-276
+  },
+  {
+   "expert": 19,
+   "category": "punctuation",
+   "observed": 4035,
+   "expected": 171.6230501381884,
+   "enrichment": 23.510827926383293,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 57,
+   "category": "other",
+   "observed": 741,
+   "expected": 32.00632973158659,
+   "enrichment": 23.151670504372692,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 8,
+   "category": "function_word",
+   "observed": 4374,
+   "expected": 192.5433849132614,
+   "enrichment": 22.71695806101278,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 36,
+   "category": "numeric",
+   "observed": 92,
+   "expected": 4.189497681245413,
+   "enrichment": 21.959673211383933,
+   "direction": "OVER",
+   "p_value": 7.816243858397252e-91
+  },
+  {
+   "expert": 22,
+   "category": "punctuation",
+   "observed": 2737,
+   "expected": 126.26007331011976,
+   "enrichment": 21.677478305254787,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 43,
+   "category": "other",
+   "observed": 530,
+   "expected": 24.684233639898192,
+   "enrichment": 21.47119524680475,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 8,
+   "category": "numeric",
+   "observed": 128,
+   "expected": 5.97123807441875,
+   "enrichment": 21.436090540144765,
+   "direction": "OVER",
+   "p_value": 1.942137688868111e-126
+  },
+  {
+   "expert": 25,
+   "category": "numeric",
+   "observed": 147,
+   "expected": 6.881169682869322,
+   "enrichment": 21.362647162437607,
+   "direction": "OVER",
+   "p_value": 4.881104833860255e-146
+  },
+  {
+   "expert": 18,
+   "category": "numeric",
+   "observed": 184,
+   "expected": 9.639055009915213,
+   "enrichment": 19.089008187081454,
+   "direction": "OVER",
+   "p_value": 5.134381473426662e-177
+  },
+  {
+   "expert": 13,
+   "category": "numeric",
+   "observed": 159,
+   "expected": 8.471292725200257,
+   "enrichment": 18.76927231271439,
+   "direction": "OVER",
+   "p_value": 4.1431288729776754e-150
+  },
+  {
+   "expert": 39,
+   "category": "punctuation",
+   "observed": 1661,
+   "expected": 88.66342145121247,
+   "enrichment": 18.733768365954322,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 63,
+   "category": "function_word",
+   "observed": 1809,
+   "expected": 97.24217322736287,
+   "enrichment": 18.60303960680064,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 0,
+   "category": "other",
+   "observed": 346,
+   "expected": 19.18222132005059,
+   "enrichment": 18.03753560273735,
+   "direction": "OVER",
+   "p_value": 4.46089655350089e-309
+  },
+  {
+   "expert": 39,
+   "category": "function_word",
+   "observed": 4019,
+   "expected": 225.28093624595974,
+   "enrichment": 17.839947165401032,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 40,
+   "category": "numeric",
+   "observed": 133,
+   "expected": 7.535277079462237,
+   "enrichment": 17.650313133474278,
+   "direction": "OVER",
+   "p_value": 8.039490630908482e-121
+  },
+  {
+   "expert": 21,
+   "category": "function_word",
+   "observed": 733,
+   "expected": 41.98946801367831,
+   "enrichment": 17.45675843669229,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 38,
+   "category": "function_word",
+   "observed": 4755,
+   "expected": 272.5756991396405,
+   "enrichment": 17.44469523515379,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 14,
+   "category": "other",
+   "observed": 355,
+   "expected": 20.431571366113392,
+   "enrichment": 17.375070846914017,
+   "direction": "OVER",
+   "p_value": 5.824071208507e-312
+  },
+  {
+   "expert": 54,
+   "category": "numeric",
+   "observed": 221,
+   "expected": 12.74706837593492,
+   "enrichment": 17.33731972578291,
+   "direction": "OVER",
+   "p_value": 1.1880126247107438e-207
+  },
+  {
+   "expert": 54,
+   "category": "other",
+   "observed": 760,
+   "expected": 44.21794341301938,
+   "enrichment": 17.1875926680079,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 0,
+   "category": "numeric",
+   "observed": 90,
+   "expected": 5.529815904938869,
+   "enrichment": 16.275406188408173,
+   "direction": "OVER",
+   "p_value": 1.2685800764491725e-77
+  },
+  {
+   "expert": 43,
+   "category": "function_word",
+   "observed": 3718,
+   "expected": 229.45400356010805,
+   "enrichment": 16.20368327557217,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 32,
+   "category": "other",
+   "observed": 290,
+   "expected": 17.939831441375325,
+   "enrichment": 16.16514630851892,
+   "direction": "OVER",
+   "p_value": 3.0475316747510444e-244
+  },
+  {
+   "expert": 60,
+   "category": "punctuation",
+   "observed": 1711,
+   "expected": 106.70421240416594,
+   "enrichment": 16.03498082642892,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 10,
+   "category": "punctuation",
+   "observed": 1181,
+   "expected": 73.69096544509158,
+   "enrichment": 16.02638794140896,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 58,
+   "category": "numeric",
+   "observed": 153,
+   "expected": 9.614977437034492,
+   "enrichment": 15.912673846813432,
+   "direction": "OVER",
+   "p_value": 1.4969772720909563e-133
+  },
+  {
+   "expert": 24,
+   "category": "punctuation",
+   "observed": 1460,
+   "expected": 93.57785003825555,
+   "enrichment": 15.601982727783739,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 17,
+   "category": "punctuation",
+   "observed": 2882,
+   "expected": 186.9519931920741,
+   "enrichment": 15.415722243940127,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 41,
+   "category": "content_word",
+   "observed": 11722,
+   "expected": 760.8928590946708,
+   "enrichment": 15.405585503781868,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 49,
+   "category": "punctuation",
+   "observed": 1472,
+   "expected": 96.518868182315,
+   "enrichment": 15.250904074212011,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 48,
+   "category": "syntactic_head",
+   "observed": 1200,
+   "expected": 79.22310596005809,
+   "enrichment": 15.147096108615129,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 34,
+   "category": "other",
+   "observed": 271,
+   "expected": 17.93287127398779,
+   "enrichment": 15.111913527929811,
+   "direction": "OVER",
+   "p_value": 2.954079886628762e-220
+  },
+  {
+   "expert": 9,
+   "category": "content_word",
+   "observed": 3975,
+   "expected": 265.32469590743716,
+   "enrichment": 14.981643478022654,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 19,
+   "category": "named_entity",
+   "observed": 5857,
+   "expected": 392.1046015958028,
+   "enrichment": 14.937340638602429,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 3,
+   "category": "other",
+   "observed": 422,
+   "expected": 28.599327795387474,
+   "enrichment": 14.755591565619264,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 41,
+   "category": "syntactic_head",
+   "observed": 4374,
+   "expected": 297.64377644707463,
+   "enrichment": 14.695418974358297,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 63,
+   "category": "punctuation",
+   "observed": 562,
+   "expected": 38.271430913604924,
+   "enrichment": 14.68458290124233,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 62,
+   "category": "function_word",
+   "observed": 2245,
+   "expected": 155.14752588104867,
+   "enrichment": 14.470098619047508,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 46,
+   "category": "other",
+   "observed": 633,
+   "expected": 43.78293295129834,
+   "enrichment": 14.457688357792598,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 52,
+   "category": "punctuation",
+   "observed": 140,
+   "expected": 9.739735412144965,
+   "enrichment": 14.374107106177338,
+   "direction": "OVER",
+   "p_value": 3.1857704558736744e-108
+  },
+  {
+   "expert": 46,
+   "category": "function_word",
+   "observed": 5753,
+   "expected": 406.9872858860453,
+   "enrichment": 14.135576710892181,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 59,
+   "category": "function_word",
+   "observed": 3026,
+   "expected": 215.70552597473574,
+   "enrichment": 14.028384235063207,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 45,
+   "category": "named_entity",
+   "observed": 3451,
+   "expected": 246.66520931249318,
+   "enrichment": 13.990623199836932,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 20,
+   "category": "named_entity",
+   "observed": 2241,
+   "expected": 161.46681331293038,
+   "enrichment": 13.879012993566889,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 30,
+   "category": "punctuation",
+   "observed": 1554,
+   "expected": 112.03878644036038,
+   "enrichment": 13.870196646830097,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 22,
+   "category": "function_word",
+   "observed": 4439,
+   "expected": 320.8085934450291,
+   "enrichment": 13.836911138605855,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 15,
+   "category": "other",
+   "observed": 230,
+   "expected": 16.67656106053745,
+   "enrichment": 13.791812302613163,
+   "direction": "OVER",
+   "p_value": 1.5005063744717866e-177
+  },
+  {
+   "expert": 31,
+   "category": "syntactic_head",
+   "observed": 861,
+   "expected": 62.541813703293094,
+   "enrichment": 13.766789752607776,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 17,
+   "category": "named_entity",
+   "observed": 5857,
+   "expected": 427.1264072576238,
+   "enrichment": 13.712568224486565,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 15,
+   "category": "syntactic_head",
+   "observed": 854,
+   "expected": 62.45058788626391,
+   "enrichment": 13.674811221238134,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 12,
+   "category": "content_word",
+   "observed": 6495,
+   "expected": 476.6116398357354,
+   "enrichment": 13.62744729070928,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 27,
+   "category": "syntactic_head",
+   "observed": 744,
+   "expected": 54.64426440048093,
+   "enrichment": 13.615335628773732,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 29,
+   "category": "other",
+   "observed": 468,
+   "expected": 34.59551199975017,
+   "enrichment": 13.527766260646167,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 61,
+   "category": "named_entity",
+   "observed": 3194,
+   "expected": 241.08033664881407,
+   "enrichment": 13.248695619057292,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 58,
+   "category": "named_entity",
+   "observed": 3641,
+   "expected": 278.7782271286479,
+   "enrichment": 13.060560853340192,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 51,
+   "category": "content_word",
+   "observed": 4525,
+   "expected": 352.1449065471636,
+   "enrichment": 12.84982379659652,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 58,
+   "category": "content_word",
+   "observed": 4098,
+   "expected": 319.2958168730384,
+   "enrichment": 12.834493229923797,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 51,
+   "category": "named_entity",
+   "observed": 3899,
+   "expected": 307.4588752869166,
+   "enrichment": 12.68137078938282,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 3,
+   "category": "function_word",
+   "observed": 3363,
+   "expected": 265.8470324625642,
+   "enrichment": 12.650131802669522,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 63,
+   "category": "other",
+   "observed": 132,
+   "expected": 10.461131583467358,
+   "enrichment": 12.618137812988717,
+   "direction": "OVER",
+   "p_value": 1.5484213539045585e-96
+  },
+  {
+   "expert": 28,
+   "category": "content_word",
+   "observed": 3498,
+   "expected": 278.3177435473042,
+   "enrichment": 12.568368640159887,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 57,
+   "category": "function_word",
+   "observed": 3690,
+   "expected": 297.51705494745715,
+   "enrichment": 12.4026503309253,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 21,
+   "category": "other",
+   "observed": 56,
+   "expected": 4.517148634511188,
+   "enrichment": 12.397201095433934,
+   "direction": "OVER",
+   "p_value": 3.7465497753796127e-41
+  },
+  {
+   "expert": 9,
+   "category": "numeric",
+   "observed": 99,
+   "expected": 7.98974126758584,
+   "enrichment": 12.390889352279812,
+   "direction": "OVER",
+   "p_value": 1.5761144791920898e-74
+  },
+  {
+   "expert": 7,
+   "category": "function_word",
+   "observed": 3582,
+   "expected": 291.5647728869666,
+   "enrichment": 12.285434775032527,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 23,
+   "category": "numeric",
+   "observed": 47,
+   "expected": 3.826327623627875,
+   "enrichment": 12.283318268349863,
+   "direction": "OVER",
+   "p_value": 3.5748480731678594e-35
+  },
+  {
+   "expert": 12,
+   "category": "named_entity",
+   "observed": 5107,
+   "expected": 416.1311892010056,
+   "enrichment": 12.272572045863027,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 61,
+   "category": "punctuation",
+   "observed": 1294,
+   "expected": 105.52016613837577,
+   "enrichment": 12.26305878160853,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 45,
+   "category": "numeric",
+   "observed": 104,
+   "expected": 8.507409084521338,
+   "enrichment": 12.224638425959913,
+   "direction": "OVER",
+   "p_value": 7.581434972369546e-78
+  },
+  {
+   "expert": 13,
+   "category": "content_word",
+   "observed": 3378,
+   "expected": 281.3161391565042,
+   "enrichment": 12.00784288497832,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 15,
+   "category": "function_word",
+   "observed": 1838,
+   "expected": 155.01812844495103,
+   "enrichment": 11.856677786254515,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 18,
+   "category": "other",
+   "observed": 396,
+   "expected": 33.43664412972534,
+   "enrichment": 11.843293796579127,
+   "direction": "OVER",
+   "p_value": 1.4955528557135083e-287
+  },
+  {
+   "expert": 56,
+   "category": "syntactic_head",
+   "observed": 779,
+   "expected": 65.8650398950705,
+   "enrichment": 11.827215184884482,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 0,
+   "category": "content_word",
+   "observed": 2165,
+   "expected": 183.63507331011976,
+   "enrichment": 11.789686800972847,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 4,
+   "category": "content_word",
+   "observed": 2131,
+   "expected": 181.76940493106193,
+   "enrichment": 11.723645136034888,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 51,
+   "category": "syntactic_head",
+   "observed": 1612,
+   "expected": 137.7509837140671,
+   "enrichment": 11.702275777181132,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 10,
+   "category": "function_word",
+   "observed": 2181,
+   "expected": 187.2380900332589,
+   "enrichment": 11.648270924001581,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 12,
+   "category": "syntactic_head",
+   "observed": 2168,
+   "expected": 186.43950548849992,
+   "enrichment": 11.62843676461976,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 14,
+   "category": "function_word",
+   "observed": 2197,
+   "expected": 189.92308683228455,
+   "enrichment": 11.567840627717395,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 31,
+   "category": "content_word",
+   "observed": 1846,
+   "expected": 159.88111698390142,
+   "enrichment": 11.546078954313757,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 43,
+   "category": "punctuation",
+   "observed": 1032,
+   "expected": 90.30580820698593,
+   "enrichment": 11.427836376089992,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 9,
+   "category": "syntactic_head",
+   "observed": 1186,
+   "expected": 103.78891526005964,
+   "enrichment": 11.42703916914719,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 11,
+   "category": "syntactic_head",
+   "observed": 1030,
+   "expected": 90.97820409724716,
+   "enrichment": 11.321392966814631,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 26,
+   "category": "content_word",
+   "observed": 3799,
+   "expected": 335.62041518979436,
+   "enrichment": 11.319335261091474,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 42,
+   "category": "named_entity",
+   "observed": 2300,
+   "expected": 204.48778555033337,
+   "enrichment": 11.24761556691546,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 18,
+   "category": "content_word",
+   "observed": 3585,
+   "expected": 320.0953890354918,
+   "enrichment": 11.199786447415834,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 0,
+   "category": "syntactic_head",
+   "observed": 799,
+   "expected": 71.83381478069423,
+   "enrichment": 11.122895288790039,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 16,
+   "category": "function_word",
+   "observed": 2688,
+   "expected": 245.88747794450603,
+   "enrichment": 10.931829560701138,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 34,
+   "category": "syntactic_head",
+   "observed": 733,
+   "expected": 67.15523359305466,
+   "enrichment": 10.915009311736032,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 58,
+   "category": "syntactic_head",
+   "observed": 1355,
+   "expected": 124.90117577252782,
+   "enrichment": 10.848576817785522,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 34,
+   "category": "numeric",
+   "observed": 56,
+   "expected": 5.169655543931421,
+   "enrichment": 10.832443191643113,
+   "direction": "OVER",
+   "p_value": 5.990950086723216e-39
+  },
+  {
+   "expert": 28,
+   "category": "syntactic_head",
+   "observed": 1170,
+   "expected": 108.87149649454274,
+   "enrichment": 10.746614473685012,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 5,
+   "category": "content_word",
+   "observed": 3073,
+   "expected": 286.2468341582999,
+   "enrichment": 10.735489910433639,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 6,
+   "category": "function_word",
+   "observed": 14285,
+   "expected": 1334.022867448433,
+   "enrichment": 10.708212241760682,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 11,
+   "category": "function_word",
+   "observed": 2405,
+   "expected": 225.83087534937465,
+   "enrichment": 10.649562404960406,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 54,
+   "category": "function_word",
+   "observed": 4371,
+   "expected": 411.030955764096,
+   "enrichment": 10.634235545287394,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 52,
+   "category": "named_entity",
+   "observed": 235,
+   "expected": 22.25222701934638,
+   "enrichment": 10.560740720274332,
+   "direction": "OVER",
+   "p_value": 4.210879002350188e-151
+  },
+  {
+   "expert": 37,
+   "category": "punctuation",
+   "observed": 832,
+   "expected": 79.68758685570633,
+   "enrichment": 10.440772933763666,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 53,
+   "category": "function_word",
+   "observed": 3084,
+   "expected": 295.9642857142857,
+   "enrichment": 10.420176179558345,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 40,
+   "category": "function_word",
+   "observed": 2519,
+   "expected": 242.97603563230953,
+   "enrichment": 10.367277552474143,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 1,
+   "category": "syntactic_head",
+   "observed": 552,
+   "expected": 53.34103844292117,
+   "enrichment": 10.348504943162675,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 33,
+   "category": "named_entity",
+   "observed": 2022,
+   "expected": 196.40135533938135,
+   "enrichment": 10.295244635689942,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 33,
+   "category": "content_word",
+   "observed": 2297,
+   "expected": 224.94630170354293,
+   "enrichment": 10.211325914694164,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 26,
+   "category": "named_entity",
+   "observed": 2973,
+   "expected": 293.0312875724123,
+   "enrichment": 10.145674288331168,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 5,
+   "category": "syntactic_head",
+   "observed": 1132,
+   "expected": 111.97317427353498,
+   "enrichment": 10.10956425361918,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 50,
+   "category": "syntactic_head",
+   "observed": 728,
+   "expected": 72.09445997220617,
+   "enrichment": 10.097863279379002,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 56,
+   "category": "content_word",
+   "observed": 1690,
+   "expected": 168.3765712099683,
+   "enrichment": 10.037025863251145,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 35,
+   "category": "content_word",
+   "observed": 1499,
+   "expected": 150.01972698031008,
+   "enrichment": 9.992019250886532,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 27,
+   "category": "function_word",
+   "observed": 1342,
+   "expected": 135.64086238933217,
+   "enrichment": 9.893773722464514,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 20,
+   "category": "content_word",
+   "observed": 1825,
+   "expected": 184.93437807410646,
+   "enrichment": 9.868365303441259,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 6,
+   "category": "other",
+   "observed": 1416,
+   "expected": 143.51169136361509,
+   "enrichment": 9.866791942492585,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 61,
+   "category": "numeric",
+   "observed": 82,
+   "expected": 8.31478850147557,
+   "enrichment": 9.861946576927123,
+   "direction": "OVER",
+   "p_value": 5.786858464059054e-54
+  },
+  {
+   "expert": 14,
+   "category": "syntactic_head",
+   "observed": 753,
+   "expected": 76.51239596833378,
+   "enrichment": 9.84154254314091,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 48,
+   "category": "content_word",
+   "observed": 1964,
+   "expected": 202.5249656480802,
+   "enrichment": 9.697569846340656,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 18,
+   "category": "named_entity",
+   "observed": 2696,
+   "expected": 279.4763362116078,
+   "enrichment": 9.646612792142449,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 24,
+   "category": "numeric",
+   "observed": 71,
+   "expected": 7.3737566947207345,
+   "enrichment": 9.628741893644618,
+   "direction": "OVER",
+   "p_value": 5.420914658878491e-46
+  },
+  {
+   "expert": 2,
+   "category": "content_word",
+   "observed": 1233,
+   "expected": 128.4979096076074,
+   "enrichment": 9.595486835273803,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 4,
+   "category": "syntactic_head",
+   "observed": 682,
+   "expected": 71.10400824446076,
+   "enrichment": 9.591583046278268,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 40,
+   "category": "syntactic_head",
+   "observed": 936,
+   "expected": 97.88530167231391,
+   "enrichment": 9.562211935898238,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 5,
+   "category": "named_entity",
+   "observed": 2365,
+   "expected": 249.92305169963933,
+   "enrichment": 9.462912620170334,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 47,
+   "category": "named_entity",
+   "observed": 1533,
+   "expected": 162.71759208656684,
+   "enrichment": 9.421230859810375,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 26,
+   "category": "other",
+   "observed": 330,
+   "expected": 35.058363131021345,
+   "enrichment": 9.412875289320052,
+   "direction": "OVER",
+   "p_value": 5.215797865554222e-207
+  },
+  {
+   "expert": 44,
+   "category": "named_entity",
+   "observed": 1975,
+   "expected": 210.39262487703576,
+   "enrichment": 9.387211177931219,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 41,
+   "category": "named_entity",
+   "observed": 6225,
+   "expected": 664.3380560717019,
+   "enrichment": 9.37022942326841,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 36,
+   "category": "function_word",
+   "observed": 1261,
+   "expected": 135.09092328591728,
+   "enrichment": 9.334453931676212,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 1,
+   "category": "named_entity",
+   "observed": 1109,
+   "expected": 119.05668652311729,
+   "enrichment": 9.314890514651312,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 34,
+   "category": "content_word",
+   "observed": 1599,
+   "expected": 171.67480638008837,
+   "enrichment": 9.314121470216257,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 29,
+   "category": "punctuation",
+   "observed": 1178,
+   "expected": 126.5656336367753,
+   "enrichment": 9.307423872902863,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 50,
+   "category": "content_word",
+   "observed": 1707,
+   "expected": 184.30138344549755,
+   "enrichment": 9.26200318243841,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 4,
+   "category": "named_entity",
+   "observed": 1465,
+   "expected": 158.7034648595475,
+   "enrichment": 9.231052398865547,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 60,
+   "category": "syntactic_head",
+   "observed": 1007,
+   "expected": 109.22336750308386,
+   "enrichment": 9.219638828399681,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 55,
+   "category": "named_entity",
+   "observed": 1830,
+   "expected": 198.93200076511096,
+   "enrichment": 9.199123283140219,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 24,
+   "category": "named_entity",
+   "observed": 1964,
+   "expected": 213.79590665646518,
+   "enrichment": 9.186331163747791,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 44,
+   "category": "syntactic_head",
+   "observed": 857,
+   "expected": 94.26233351029776,
+   "enrichment": 9.091648467480134,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 28,
+   "category": "named_entity",
+   "observed": 2204,
+   "expected": 243.00013662695378,
+   "enrichment": 9.069953748147524,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 49,
+   "category": "function_word",
+   "observed": 2219,
+   "expected": 245.24049076401792,
+   "enrichment": 9.048261129664871,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 9,
+   "category": "named_entity",
+   "observed": 2095,
+   "expected": 231.6558640288556,
+   "enrichment": 9.043587170921095,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 2,
+   "category": "named_entity",
+   "observed": 1009,
+   "expected": 112.19194720734507,
+   "enrichment": 8.993515355743304,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 11,
+   "category": "content_word",
+   "observed": 2084,
+   "expected": 232.57555275361867,
+   "enrichment": 8.960529063893947,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 13,
+   "category": "other",
+   "observed": 263,
+   "expected": 29.3858267101791,
+   "enrichment": 8.949892837586841,
+   "direction": "OVER",
+   "p_value": 3.3028810249745753e-158
+  },
+  {
+   "expert": 46,
+   "category": "punctuation",
+   "observed": 1426,
+   "expected": 160.1772695688834,
+   "enrichment": 8.902636459205944,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 61,
+   "category": "content_word",
+   "observed": 2454,
+   "expected": 276.11892010055743,
+   "enrichment": 8.887475002098004,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 36,
+   "category": "content_word",
+   "observed": 1235,
+   "expected": 139.1255562668832,
+   "enrichment": 8.87687376164672,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 37,
+   "category": "named_entity",
+   "observed": 1615,
+   "expected": 182.06103126024703,
+   "enrichment": 8.870651719485425,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 53,
+   "category": "syntactic_head",
+   "observed": 1056,
+   "expected": 119.23214285714285,
+   "enrichment": 8.856672158154861,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 6,
+   "category": "punctuation",
+   "observed": 4643,
+   "expected": 525.0290312758616,
+   "enrichment": 8.843320508805288,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 37,
+   "category": "function_word",
+   "observed": 1779,
+   "expected": 202.4746381337539,
+   "enrichment": 8.78628561284204,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 47,
+   "category": "function_word",
+   "observed": 1576,
+   "expected": 180.96231438252426,
+   "enrichment": 8.708995601529487,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 36,
+   "category": "syntactic_head",
+   "observed": 473,
+   "expected": 54.42271598769577,
+   "enrichment": 8.691223718179351,
+   "direction": "OVER",
+   "p_value": 1.1466480295937893e-270
+  },
+  {
+   "expert": 21,
+   "category": "syntactic_head",
+   "observed": 147,
+   "expected": 16.915872929125744,
+   "enrichment": 8.69006291403948,
+   "direction": "OVER",
+   "p_value": 2.995754114709567e-84
+  },
+  {
+   "expert": 30,
+   "category": "function_word",
+   "observed": 2460,
+   "expected": 284.6743594147682,
+   "enrichment": 8.641452658599997,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 55,
+   "category": "content_word",
+   "observed": 1961,
+   "expected": 227.84475079243634,
+   "enrichment": 8.6067376719442,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 25,
+   "category": "named_entity",
+   "observed": 1713,
+   "expected": 199.5137583342442,
+   "enrichment": 8.585874048496553,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 2,
+   "category": "function_word",
+   "observed": 1070,
+   "expected": 124.77147775713193,
+   "enrichment": 8.575677865118807,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 44,
+   "category": "content_word",
+   "observed": 2051,
+   "expected": 240.97106045937886,
+   "enrichment": 8.511395501559585,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 0,
+   "category": "named_entity",
+   "observed": 1359,
+   "expected": 160.33238605312056,
+   "enrichment": 8.476141554768246,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 62,
+   "category": "numeric",
+   "observed": 40,
+   "expected": 4.811501647330699,
+   "enrichment": 8.313412928413108,
+   "direction": "OVER",
+   "p_value": 6.5611101497272255e-24
+  },
+  {
+   "expert": 60,
+   "category": "content_word",
+   "observed": 2321,
+   "expected": 279.21726223006414,
+   "enrichment": 8.312523306985177,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 42,
+   "category": "punctuation",
+   "observed": 744,
+   "expected": 89.50371234951517,
+   "enrichment": 8.312504369591439,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 32,
+   "category": "function_word",
+   "observed": 1386,
+   "expected": 166.76094577081022,
+   "enrichment": 8.311298509333621,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 25,
+   "category": "content_word",
+   "observed": 1884,
+   "expected": 228.51106092781413,
+   "enrichment": 8.244677488916606,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 32,
+   "category": "content_word",
+   "observed": 1411,
+   "expected": 171.74143739362614,
+   "enrichment": 8.215839004340175,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 30,
+   "category": "named_entity",
+   "observed": 2100,
+   "expected": 255.97333041862498,
+   "enrichment": 8.20397967462317,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 37,
+   "category": "syntactic_head",
+   "observed": 668,
+   "expected": 81.56891268366566,
+   "enrichment": 8.18939443989632,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 42,
+   "category": "syntactic_head",
+   "observed": 749,
+   "expected": 91.61678481645144,
+   "enrichment": 8.175357839729642,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 50,
+   "category": "named_entity",
+   "observed": 1314,
+   "expected": 160.9141436222538,
+   "enrichment": 8.165845278862603,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 35,
+   "category": "syntactic_head",
+   "observed": 479,
+   "expected": 58.684264868916195,
+   "enrichment": 8.162324280110665,
+   "direction": "OVER",
+   "p_value": 1.5432707379626955e-262
+  },
+  {
+   "expert": 17,
+   "category": "other",
+   "observed": 417,
+   "expected": 51.10154895929298,
+   "enrichment": 8.160222312090351,
+   "direction": "OVER",
+   "p_value": 1.0206219978588485e-241
+  },
+  {
+   "expert": 29,
+   "category": "named_entity",
+   "observed": 2359,
+   "expected": 289.16259973767626,
+   "enrichment": 8.158039809228605,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 47,
+   "category": "other",
+   "observed": 158,
+   "expected": 19.46758818293959,
+   "enrichment": 8.116054157055942,
+   "direction": "OVER",
+   "p_value": 4.298536765044217e-88
+  },
+  {
+   "expert": 53,
+   "category": "content_word",
+   "observed": 2471,
+   "expected": 304.8035714285714,
+   "enrichment": 8.106860390181032,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 45,
+   "category": "other",
+   "observed": 237,
+   "expected": 29.511109723154757,
+   "enrichment": 8.030873871681182,
+   "direction": "OVER",
+   "p_value": 4.188039434320802e-132
+  },
+  {
+   "expert": 32,
+   "category": "named_entity",
+   "observed": 1199,
+   "expected": 149.94801344409225,
+   "enrichment": 7.996104599592073,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 6,
+   "category": "numeric",
+   "observed": 330,
+   "expected": 41.37128960229846,
+   "enrichment": 7.976546130717333,
+   "direction": "OVER",
+   "p_value": 2.3575040231090935e-224
+  },
+  {
+   "expert": 35,
+   "category": "named_entity",
+   "observed": 1044,
+   "expected": 130.98271669034867,
+   "enrichment": 7.970517228376636,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 3,
+   "category": "named_entity",
+   "observed": 1905,
+   "expected": 239.04418515684773,
+   "enrichment": 7.969237983137064,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 32,
+   "category": "syntactic_head",
+   "observed": 532,
+   "expected": 67.18129811220585,
+   "enrichment": 7.9188705033870646,
+   "direction": "OVER",
+   "p_value": 6.591075740826407e-286
+  },
+  {
+   "expert": 13,
+   "category": "named_entity",
+   "observed": 1945,
+   "expected": 245.61804568805334,
+   "enrichment": 7.918799266362712,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 54,
+   "category": "syntactic_head",
+   "observed": 1307,
+   "expected": 165.5878901675437,
+   "enrichment": 7.893089275294001,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 42,
+   "category": "function_word",
+   "observed": 1784,
+   "expected": 227.41599394157052,
+   "enrichment": 7.844654938642351,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 28,
+   "category": "other",
+   "observed": 228,
+   "expected": 29.07261917773996,
+   "enrichment": 7.842430659793213,
+   "direction": "OVER",
+   "p_value": 7.342560296908746e-125
+  },
+  {
+   "expert": 52,
+   "category": "syntactic_head",
+   "observed": 78,
+   "expected": 9.9696785753322,
+   "enrichment": 7.823722641670116,
+   "direction": "OVER",
+   "p_value": 2.6453096706598466e-42
+  },
+  {
+   "expert": 55,
+   "category": "function_word",
+   "observed": 1722,
+   "expected": 221.23726636790906,
+   "enrichment": 7.783498812249742,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 25,
+   "category": "function_word",
+   "observed": 1720,
+   "expected": 221.88425354839717,
+   "enrichment": 7.7517893788927,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 33,
+   "category": "other",
+   "observed": 182,
+   "expected": 23.497525100323223,
+   "enrichment": 7.745496567104272,
+   "direction": "OVER",
+   "p_value": 2.3970539272497483e-98
+  },
+  {
+   "expert": 35,
+   "category": "function_word",
+   "observed": 1127,
+   "expected": 145.66916368689786,
+   "enrichment": 7.7367094824707054,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 38,
+   "category": "syntactic_head",
+   "observed": 846,
+   "expected": 109.80981918398575,
+   "enrichment": 7.704229059721259,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 29,
+   "category": "function_word",
+   "observed": 2458,
+   "expected": 321.5849780616149,
+   "enrichment": 7.643391848760588,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 47,
+   "category": "punctuation",
+   "observed": 544,
+   "expected": 71.22101947129273,
+   "enrichment": 7.638194511091935,
+   "direction": "OVER",
+   "p_value": 3.737221153354488e-285
+  },
+  {
+   "expert": 44,
+   "category": "punctuation",
+   "observed": 703,
+   "expected": 92.08824344580985,
+   "enrichment": 7.633982077350478,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 56,
+   "category": "named_entity",
+   "observed": 1119,
+   "expected": 147.01013771996938,
+   "enrichment": 7.611719962683898,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 46,
+   "category": "syntactic_head",
+   "observed": 1246,
+   "expected": 163.95885772059395,
+   "enrichment": 7.5994674354424765,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 34,
+   "category": "named_entity",
+   "observed": 1137,
+   "expected": 149.88983768717893,
+   "enrichment": 7.585570960273681,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 40,
+   "category": "content_word",
+   "observed": 1890,
+   "expected": 250.2327713411302,
+   "enrichment": 7.552967542462513,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 54,
+   "category": "content_word",
+   "observed": 3180,
+   "expected": 423.30682900551193,
+   "enrichment": 7.512281357404213,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 16,
+   "category": "content_word",
+   "observed": 1892,
+   "expected": 253.23116695033025,
+   "enrichment": 7.4714341950298095,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 61,
+   "category": "syntactic_head",
+   "observed": 800,
+   "expected": 108.01136736255329,
+   "enrichment": 7.406627834963914,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 59,
+   "category": "syntactic_head",
+   "observed": 643,
+   "expected": 86.8991068500851,
+   "enrichment": 7.399385601388034,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 18,
+   "category": "syntactic_head",
+   "observed": 926,
+   "expected": 125.21395000234217,
+   "enrichment": 7.395342132267841,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 1,
+   "category": "punctuation",
+   "observed": 385,
+   "expected": 52.110767375044894,
+   "enrichment": 7.3881084350404524,
+   "direction": "OVER",
+   "p_value": 6.071322931873955e-196
+  },
+  {
+   "expert": 24,
+   "category": "syntactic_head",
+   "observed": 703,
+   "expected": 95.7871078806427,
+   "enrichment": 7.3391922520093855,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 1,
+   "category": "function_word",
+   "observed": 969,
+   "expected": 132.40592648689162,
+   "enrichment": 7.31840353155138,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 49,
+   "category": "syntactic_head",
+   "observed": 723,
+   "expected": 98.79755984260575,
+   "enrichment": 7.317994504639692,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 40,
+   "category": "named_entity",
+   "observed": 1597,
+   "expected": 218.47905508798775,
+   "enrichment": 7.3096251691350576,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 48,
+   "category": "named_entity",
+   "observed": 1286,
+   "expected": 176.8252131380479,
+   "enrichment": 7.272718506472358,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 29,
+   "category": "content_word",
+   "observed": 2407,
+   "expected": 331.189452789532,
+   "enrichment": 7.267743521801183,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 1,
+   "category": "content_word",
+   "observed": 991,
+   "expected": 136.36036920506535,
+   "enrichment": 7.2675074567280324,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 16,
+   "category": "punctuation",
+   "observed": 699,
+   "expected": 96.77350178786128,
+   "enrichment": 7.223051631760613,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 30,
+   "category": "syntactic_head",
+   "observed": 822,
+   "expected": 114.68388426525928,
+   "enrichment": 7.1675284218552155,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 25,
+   "category": "syntactic_head",
+   "observed": 639,
+   "expected": 89.38826842902425,
+   "enrichment": 7.148589084789985,
+   "direction": "OVER",
+   "p_value": 7.58e-320
+  },
+  {
+   "expert": 56,
+   "category": "function_word",
+   "observed": 1166,
+   "expected": 163.49366050934526,
+   "enrichment": 7.1317749958467145,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 34,
+   "category": "function_word",
+   "observed": 1188,
+   "expected": 166.69624705276144,
+   "enrichment": 7.126735130539461,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 59,
+   "category": "other",
+   "observed": 164,
+   "expected": 23.205198070046688,
+   "enrichment": 7.067382036772679,
+   "direction": "OVER",
+   "p_value": 8.478178438166324e-83
+  },
+  {
+   "expert": 6,
+   "category": "syntactic_head",
+   "observed": 3798,
+   "expected": 537.4243203784957,
+   "enrichment": 7.067041546101142,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 16,
+   "category": "syntactic_head",
+   "observed": 697,
+   "expected": 99.0582050341177,
+   "enrichment": 7.036267210373323,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 60,
+   "category": "named_entity",
+   "observed": 1714,
+   "expected": 243.78550934528363,
+   "enrichment": 7.030770633591638,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 31,
+   "category": "function_word",
+   "observed": 1088,
+   "expected": 155.24457395812186,
+   "enrichment": 7.008296472207102,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 50,
+   "category": "function_word",
+   "observed": 1247,
+   "expected": 178.9566541230111,
+   "enrichment": 6.968167828746049,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 45,
+   "category": "punctuation",
+   "observed": 751,
+   "expected": 107.96464875162002,
+   "enrichment": 6.955980579603666,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 47,
+   "category": "content_word",
+   "observed": 1296,
+   "expected": 186.36694486516873,
+   "enrichment": 6.954022887146751,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 36,
+   "category": "named_entity",
+   "observed": 842,
+   "expected": 121.47098043502022,
+   "enrichment": 6.931696747524155,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 13,
+   "category": "function_word",
+   "observed": 1891,
+   "expected": 273.15798760207986,
+   "enrichment": 6.922733677313127,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 33,
+   "category": "syntactic_head",
+   "observed": 609,
+   "expected": 87.9938166544353,
+   "enrichment": 6.920940847373774,
+   "direction": "OVER",
+   "p_value": 5.120817499931238e-297
+  },
+  {
+   "expert": 49,
+   "category": "content_word",
+   "observed": 1745,
+   "expected": 252.56485681495246,
+   "enrichment": 6.909116422632445,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 45,
+   "category": "function_word",
+   "observed": 1891,
+   "expected": 274.32256452695844,
+   "enrichment": 6.893344713588685,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 25,
+   "category": "punctuation",
+   "observed": 601,
+   "expected": 87.32659502209454,
+   "enrichment": 6.88221039475936,
+   "direction": "OVER",
+   "p_value": 5.700004513143855e-292
+  },
+  {
+   "expert": 62,
+   "category": "content_word",
+   "observed": 1097,
+   "expected": 159.78117046359478,
+   "enrichment": 6.865640030155776,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 55,
+   "category": "punctuation",
+   "observed": 591,
+   "expected": 87.07196141654826,
+   "enrichment": 6.787489225982669,
+   "direction": "OVER",
+   "p_value": 6.4737550715974e-284
+  },
+  {
+   "expert": 24,
+   "category": "other",
+   "observed": 173,
+   "expected": 25.578615149196633,
+   "enrichment": 6.763462329407366,
+   "direction": "OVER",
+   "p_value": 1.6139523612368966e-84
+  },
+  {
+   "expert": 61,
+   "category": "other",
+   "observed": 195,
+   "expected": 28.84293365395125,
+   "enrichment": 6.760754725561232,
+   "direction": "OVER",
+   "p_value": 2.108521715328176e-95
+  },
+  {
+   "expert": 6,
+   "category": "content_word",
+   "observed": 9220,
+   "expected": 1373.8648681354716,
+   "enrichment": 6.710994810219465,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 16,
+   "category": "named_entity",
+   "observed": 1470,
+   "expected": 221.0969641490873,
+   "enrichment": 6.648666595931947,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 3,
+   "category": "punctuation",
+   "observed": 694,
+   "expected": 104.62894851896381,
+   "enrichment": 6.632963532785706,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 48,
+   "category": "function_word",
+   "observed": 1302,
+   "expected": 196.6517535093609,
+   "enrichment": 6.620841038867335,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 52,
+   "category": "content_word",
+   "observed": 167,
+   "expected": 25.486362678200585,
+   "enrichment": 6.5525238775182775,
+   "direction": "OVER",
+   "p_value": 2.658852324644356e-77
+  },
+  {
+   "expert": 55,
+   "category": "syntactic_head",
+   "observed": 583,
+   "expected": 89.1276232375123,
+   "enrichment": 6.5411819458753975,
+   "direction": "OVER",
+   "p_value": 1.0325819959961605e-271
+  },
+  {
+   "expert": 47,
+   "category": "syntactic_head",
+   "observed": 475,
+   "expected": 72.90246006589324,
+   "enrichment": 6.5155551619337535,
+   "direction": "OVER",
+   "p_value": 8.321595678555793e-220
+  },
+  {
+   "expert": 14,
+   "category": "named_entity",
+   "observed": 1110,
+   "expected": 170.7749344190622,
+   "enrichment": 6.499782908867567,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 26,
+   "category": "function_word",
+   "observed": 2118,
+   "expected": 325.88744281186075,
+   "enrichment": 6.499176469412938,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 25,
+   "category": "other",
+   "observed": 155,
+   "expected": 23.869894055556422,
+   "enrichment": 6.493535314368904,
+   "direction": "OVER",
+   "p_value": 2.682985648511996e-73
+  },
+  {
+   "expert": 44,
+   "category": "function_word",
+   "observed": 1500,
+   "expected": 233.98291382352483,
+   "enrichment": 6.410724507565257,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 24,
+   "category": "content_word",
+   "observed": 1564,
+   "expected": 244.86897475133892,
+   "enrichment": 6.387089265139532,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 10,
+   "category": "syntactic_head",
+   "observed": 481,
+   "expected": 75.43071842355917,
+   "enrichment": 6.3767124329783655,
+   "direction": "OVER",
+   "p_value": 8.821703601074158e-219
+  },
+  {
+   "expert": 50,
+   "category": "punctuation",
+   "observed": 446,
+   "expected": 70.43165529409927,
+   "enrichment": 6.332379924022113,
+   "direction": "OVER",
+   "p_value": 1.3427824423559017e-201
+  },
+  {
+   "expert": 53,
+   "category": "named_entity",
+   "observed": 1685,
+   "expected": 266.125,
+   "enrichment": 6.33161108501644,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 6,
+   "category": "named_entity",
+   "observed": 7546,
+   "expected": 1199.5259317958248,
+   "enrichment": 6.290818564216275,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 20,
+   "category": "syntactic_head",
+   "observed": 454,
+   "expected": 72.34207290414253,
+   "enrichment": 6.275739438674594,
+   "direction": "OVER",
+   "p_value": 1.2190293520539063e-203
+  },
+  {
+   "expert": 59,
+   "category": "punctuation",
+   "observed": 531,
+   "expected": 84.89484408912762,
+   "enrichment": 6.254796810069229,
+   "direction": "OVER",
+   "p_value": 2.543285023326837e-238
+  },
+  {
+   "expert": 29,
+   "category": "syntactic_head",
+   "observed": 800,
+   "expected": 129.5536924410162,
+   "enrichment": 6.175045920549332,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 38,
+   "category": "other",
+   "observed": 179,
+   "expected": 29.323185203691267,
+   "enrichment": 6.104384593849208,
+   "direction": "OVER",
+   "p_value": 1.2151777866505257e-80
+  },
+  {
+   "expert": 46,
+   "category": "content_word",
+   "observed": 2534,
+   "expected": 419.1423906594007,
+   "enrichment": 6.045678166824109,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 27,
+   "category": "content_word",
+   "observed": 843,
+   "expected": 139.6919198819543,
+   "enrichment": 6.034708383365132,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 37,
+   "category": "content_word",
+   "observed": 1256,
+   "expected": 208.52175686648033,
+   "enrichment": 6.023352281672151,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 21,
+   "category": "content_word",
+   "observed": 260,
+   "expected": 43.24352778601877,
+   "enrichment": 6.012460437699572,
+   "direction": "OVER",
+   "p_value": 2.850350692713371e-111
+  },
+  {
+   "expert": 3,
+   "category": "syntactic_head",
+   "observed": 638,
+   "expected": 107.09910919226144,
+   "enrichment": 5.957099034826514,
+   "direction": "OVER",
+   "p_value": 6.464873604387074e-276
+  },
+  {
+   "expert": 24,
+   "category": "function_word",
+   "observed": 1415,
+   "expected": 237.76778882938027,
+   "enrichment": 5.951184586299827,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 54,
+   "category": "named_entity",
+   "observed": 2197,
+   "expected": 369.59058367034646,
+   "enrichment": 5.944415515627957,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 49,
+   "category": "named_entity",
+   "observed": 1285,
+   "expected": 220.51520657995408,
+   "enrichment": 5.827262527285558,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 3,
+   "category": "numeric",
+   "observed": 48,
+   "expected": 8.244562247240134,
+   "enrichment": 5.8220192365056125,
+   "direction": "OVER",
+   "p_value": 4.99559935896624e-22
+  },
+  {
+   "expert": 30,
+   "category": "content_word",
+   "observed": 1700,
+   "expected": 293.17645956622897,
+   "enrichment": 5.7985555952044905,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 15,
+   "category": "named_entity",
+   "observed": 804,
+   "expected": 139.38911356432396,
+   "enrichment": 5.768025776482019,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 19,
+   "category": "numeric",
+   "observed": 78,
+   "expected": 13.523570101338164,
+   "enrichment": 5.7677077439988915,
+   "direction": "OVER",
+   "p_value": 3.2882624097995775e-35
+  },
+  {
+   "expert": 17,
+   "category": "syntactic_head",
+   "observed": 1102,
+   "expected": 191.36569960807583,
+   "enrichment": 5.758607745572679,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 55,
+   "category": "other",
+   "observed": 137,
+   "expected": 23.800292381681057,
+   "enrichment": 5.756231806019664,
+   "direction": "OVER",
+   "p_value": 1.077037419244954e-58
+  },
+  {
+   "expert": 5,
+   "category": "other",
+   "observed": 172,
+   "expected": 29.9008790968568,
+   "enrichment": 5.752339235339765,
+   "direction": "OVER",
+   "p_value": 1.0666863349388296e-73
+  },
+  {
+   "expert": 62,
+   "category": "named_entity",
+   "observed": 802,
+   "expected": 139.50546507815062,
+   "enrichment": 5.748878723501775,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 33,
+   "category": "function_word",
+   "observed": 1255,
+   "expected": 218.42287213278578,
+   "enrichment": 5.745735269139067,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 22,
+   "category": "syntactic_head",
+   "observed": 742,
+   "expected": 129.24091821120183,
+   "enrichment": 5.741215787305416,
+   "direction": "OVER",
+   "p_value": 2.202885869186e-312
+  },
+  {
+   "expert": 23,
+   "category": "function_word",
+   "observed": 707,
+   "expected": 123.3804553190825,
+   "enrichment": 5.730243077573184,
+   "direction": "OVER",
+   "p_value": 1.4116460597678166e-289
+  },
+  {
+   "expert": 14,
+   "category": "content_word",
+   "observed": 1118,
+   "expected": 195.59534024015113,
+   "enrichment": 5.715882590185044,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 42,
+   "category": "content_word",
+   "observed": 1335,
+   "expected": 234.20801258529426,
+   "enrichment": 5.700061177513376,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 31,
+   "category": "named_entity",
+   "observed": 792,
+   "expected": 139.5927287135206,
+   "enrichment": 5.673647956444661,
+   "direction": "OVER",
+   "p_value": 1.5e-322
+  },
+  {
+   "expert": 59,
+   "category": "content_word",
+   "observed": 1257,
+   "expected": 222.14779913495622,
+   "enrichment": 5.658395018518119,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 38,
+   "category": "content_word",
+   "observed": 1580,
+   "expected": 280.7164600346642,
+   "enrichment": 5.628455131576161,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 60,
+   "category": "function_word",
+   "observed": 1519,
+   "expected": 271.1199779835423,
+   "enrichment": 5.602685612833029,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 45,
+   "category": "syntactic_head",
+   "observed": 618,
+   "expected": 110.51356120106804,
+   "enrichment": 5.592073889245254,
+   "direction": "OVER",
+   "p_value": 9.080925079957917e-253
+  },
+  {
+   "expert": 12,
+   "category": "numeric",
+   "observed": 80,
+   "expected": 14.352239901316304,
+   "enrichment": 5.574042835826822,
+   "direction": "OVER",
+   "p_value": 4.1114802948422294e-35
+  },
+  {
+   "expert": 11,
+   "category": "other",
+   "observed": 135,
+   "expected": 24.29446426619615,
+   "enrichment": 5.556821443798699,
+   "direction": "OVER",
+   "p_value": 4.104152880627066e-56
+  },
+  {
+   "expert": 19,
+   "category": "other",
+   "observed": 259,
+   "expected": 46.911528191996005,
+   "enrichment": 5.5210309700418225,
+   "direction": "OVER",
+   "p_value": 3.6158142621446046e-108
+  },
+  {
+   "expert": 57,
+   "category": "syntactic_head",
+   "observed": 655,
+   "expected": 119.85769131677154,
+   "enrichment": 5.4648140874739735,
+   "direction": "OVER",
+   "p_value": 6.911733458350645e-263
+  },
+  {
+   "expert": 52,
+   "category": "function_word",
+   "observed": 135,
+   "expected": 24.74725965367019,
+   "enrichment": 5.455149454496412,
+   "direction": "OVER",
+   "p_value": 7.535065020739495e-54
+  },
+  {
+   "expert": 11,
+   "category": "named_entity",
+   "observed": 1099,
+   "expected": 203.06247950595693,
+   "enrichment": 5.412127354466586,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 16,
+   "category": "other",
+   "observed": 143,
+   "expected": 26.452116156332462,
+   "enrichment": 5.405994709643173,
+   "direction": "OVER",
+   "p_value": 5.247813223229394e-58
+  },
+  {
+   "expert": 59,
+   "category": "named_entity",
+   "observed": 1038,
+   "expected": 193.95797354902174,
+   "enrichment": 5.351674803601985,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 19,
+   "category": "content_word",
+   "observed": 2385,
+   "expected": 449.0930312446325,
+   "enrichment": 5.310703649509158,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 2,
+   "category": "punctuation",
+   "observed": 260,
+   "expected": 49.10609082959886,
+   "enrichment": 5.294658882585786,
+   "direction": "OVER",
+   "p_value": 2.361468477977098e-100
+  },
+  {
+   "expert": 10,
+   "category": "named_entity",
+   "observed": 878,
+   "expected": 168.36064050715925,
+   "enrichment": 5.214995603219178,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 10,
+   "category": "content_word",
+   "observed": 1003,
+   "expected": 192.83015317833332,
+   "enrichment": 5.201468667985783,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 5,
+   "category": "function_word",
+   "observed": 1412,
+   "expected": 277.9456927376919,
+   "enrichment": 5.080129093177058,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 45,
+   "category": "content_word",
+   "observed": 1428,
+   "expected": 282.51549740018424,
+   "enrichment": 5.05458997166882,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 32,
+   "category": "numeric",
+   "observed": 26,
+   "expected": 5.1716620083381475,
+   "enrichment": 5.027397374012613,
+   "direction": "OVER",
+   "p_value": 4.1081228189384054e-11
+  },
+  {
+   "expert": 17,
+   "category": "function_word",
+   "observed": 2376,
+   "expected": 475.01798791437005,
+   "enrichment": 5.001915844139178,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 44,
+   "category": "other",
+   "observed": 125,
+   "expected": 25.17144535702575,
+   "enrichment": 4.96594447506013,
+   "direction": "OVER",
+   "p_value": 5.729394342011817e-47
+  },
+  {
+   "expert": 15,
+   "category": "content_word",
+   "observed": 789,
+   "expected": 159.6479084365192,
+   "enrichment": 4.942125504348402,
+   "direction": "OVER",
+   "p_value": 8.549864206624783e-282
+  },
+  {
+   "expert": 1,
+   "category": "other",
+   "observed": 70,
+   "expected": 14.243982558593446,
+   "enrichment": 4.914355919213672,
+   "direction": "OVER",
+   "p_value": 1.6074744199235924e-26
+  },
+  {
+   "expert": 18,
+   "category": "function_word",
+   "observed": 1527,
+   "expected": 310.8126415064878,
+   "enrichment": 4.912927584279502,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 22,
+   "category": "other",
+   "observed": 169,
+   "expected": 34.51198999109973,
+   "enrichment": 4.896848893488416,
+   "direction": "OVER",
+   "p_value": 1.2695725066280865e-62
+  },
+  {
+   "expert": 53,
+   "category": "other",
+   "observed": 155,
+   "expected": 31.83928571428571,
+   "enrichment": 4.868199663488503,
+   "direction": "OVER",
+   "p_value": 4.3225859967031633e-57
+  },
+  {
+   "expert": 20,
+   "category": "other",
+   "observed": 94,
+   "expected": 19.317944584107554,
+   "enrichment": 4.865942108423466,
+   "direction": "OVER",
+   "p_value": 7.298212057468138e-35
+  },
+  {
+   "expert": 23,
+   "category": "syntactic_head",
+   "observed": 241,
+   "expected": 49.70503802132942,
+   "enrichment": 4.848603071112874,
+   "direction": "OVER",
+   "p_value": 1.406871260359636e-85
+  },
+  {
+   "expert": 2,
+   "category": "other",
+   "observed": 65,
+   "expected": 13.422682806864138,
+   "enrichment": 4.842549059325165,
+   "direction": "OVER",
+   "p_value": 2.1745017744353837e-24
+  },
+  {
+   "expert": 48,
+   "category": "other",
+   "observed": 101,
+   "expected": 21.15542877441719,
+   "enrichment": 4.774188274649255,
+   "direction": "OVER",
+   "p_value": 1.0373650509830492e-36
+  },
+  {
+   "expert": 32,
+   "category": "punctuation",
+   "observed": 311,
+   "expected": 65.63181182955202,
+   "enrichment": 4.738555760241349,
+   "direction": "OVER",
+   "p_value": 7.05578851318702e-108
+  },
+  {
+   "expert": 4,
+   "category": "punctuation",
+   "observed": 329,
+   "expected": 69.46404759302344,
+   "enrichment": 4.736263022384588,
+   "direction": "OVER",
+   "p_value": 4.4722699583102e-114
+  },
+  {
+   "expert": 62,
+   "category": "syntactic_head",
+   "observed": 296,
+   "expected": 62.5027169245663,
+   "enrichment": 4.735794131273341,
+   "direction": "OVER",
+   "p_value": 1.4204945660039923e-102
+  },
+  {
+   "expert": 13,
+   "category": "syntactic_head",
+   "observed": 517,
+   "expected": 110.04439985634652,
+   "enrichment": 4.698103680649801,
+   "direction": "OVER",
+   "p_value": 1.3171006333721636e-178
+  },
+  {
+   "expert": 35,
+   "category": "punctuation",
+   "observed": 269,
+   "expected": 57.330756288743494,
+   "enrichment": 4.692071366461571,
+   "direction": "OVER",
+   "p_value": 2.0093882076888305e-92
+  },
+  {
+   "expert": 39,
+   "category": "other",
+   "observed": 111,
+   "expected": 24.23530284340209,
+   "enrichment": 4.58009543834601,
+   "direction": "OVER",
+   "p_value": 1.1771936974322738e-38
+  },
+  {
+   "expert": 31,
+   "category": "numeric",
+   "observed": 22,
+   "expected": 4.814511343940789,
+   "enrichment": 4.569518779447405,
+   "direction": "OVER",
+   "p_value": 7.137498940844979e-09
+  },
+  {
+   "expert": 28,
+   "category": "numeric",
+   "observed": 38,
+   "expected": 8.381001826897554,
+   "enrichment": 4.53406415901793,
+   "direction": "OVER",
+   "p_value": 2.861934193105337e-14
+  },
+  {
+   "expert": 35,
+   "category": "other",
+   "observed": 71,
+   "expected": 15.670816873038426,
+   "enrichment": 4.530714676537073,
+   "direction": "OVER",
+   "p_value": 7.033799787478468e-25
+  },
+  {
+   "expert": 40,
+   "category": "other",
+   "observed": 118,
+   "expected": 26.13890862389332,
+   "enrichment": 4.514343031603751,
+   "direction": "OVER",
+   "p_value": 1.8688764468514955e-40
+  },
+  {
+   "expert": 14,
+   "category": "punctuation",
+   "observed": 336,
+   "expected": 74.74769490810861,
+   "enrichment": 4.4951218952378795,
+   "direction": "OVER",
+   "p_value": 1.8286025383756878e-110
+  },
+  {
+   "expert": 30,
+   "category": "other",
+   "observed": 137,
+   "expected": 30.624736505160598,
+   "enrichment": 4.4735078774282355,
+   "direction": "OVER",
+   "p_value": 1.900447543317034e-46
+  },
+  {
+   "expert": 43,
+   "category": "syntactic_head",
+   "observed": 408,
+   "expected": 92.4378171697141,
+   "enrichment": 4.413777958981005,
+   "direction": "OVER",
+   "p_value": 1.0986362342315117e-131
+  },
+  {
+   "expert": 36,
+   "category": "punctuation",
+   "observed": 232,
+   "expected": 53.16749683806193,
+   "enrichment": 4.363568228660977,
+   "direction": "OVER",
+   "p_value": 4.719969302738358e-74
+  },
+  {
+   "expert": 4,
+   "category": "function_word",
+   "observed": 769,
+   "expected": 176.4981028371563,
+   "enrichment": 4.356987342291764,
+   "direction": "OVER",
+   "p_value": 2.2732357551143686e-241
+  },
+  {
+   "expert": 23,
+   "category": "named_entity",
+   "observed": 478,
+   "expected": 110.94116843370861,
+   "enrichment": 4.308589919761142,
+   "direction": "OVER",
+   "p_value": 3.839610181944165e-148
+  },
+  {
+   "expert": 42,
+   "category": "other",
+   "observed": 105,
+   "expected": 24.464988367190795,
+   "enrichment": 4.291847534283405,
+   "direction": "OVER",
+   "p_value": 2.790623378293252e-34
+  },
+  {
+   "expert": 33,
+   "category": "punctuation",
+   "observed": 367,
+   "expected": 85.96430523242196,
+   "enrichment": 4.269213820872988,
+   "direction": "OVER",
+   "p_value": 2.8270118795231914e-114
+  },
+  {
+   "expert": 62,
+   "category": "punctuation",
+   "observed": 259,
+   "expected": 61.061138609996405,
+   "enrichment": 4.241650350712568,
+   "direction": "OVER",
+   "p_value": 4.1393369450800314e-80
+  },
+  {
+   "expert": 49,
+   "category": "other",
+   "observed": 111,
+   "expected": 26.3825144824571,
+   "enrichment": 4.207332097697087,
+   "direction": "OVER",
+   "p_value": 1.9331917499124155e-35
+  },
+  {
+   "expert": 2,
+   "category": "syntactic_head",
+   "observed": 211,
+   "expected": 50.26542518308012,
+   "enrichment": 4.197716407082633,
+   "direction": "OVER",
+   "p_value": 1.1389595827250343e-64
+  },
+  {
+   "expert": 3,
+   "category": "content_word",
+   "observed": 1148,
+   "expected": 273.78683462673513,
+   "enrichment": 4.1930431080264166,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 60,
+   "category": "numeric",
+   "observed": 35,
+   "expected": 8.408089096388363,
+   "enrichment": 4.162658078282497,
+   "direction": "OVER",
+   "p_value": 3.253505378785051e-12
+  },
+  {
+   "expert": 20,
+   "category": "punctuation",
+   "observed": 294,
+   "expected": 70.67355721936823,
+   "enrichment": 4.159971728710843,
+   "direction": "OVER",
+   "p_value": 5.880244059563791e-89
+  },
+  {
+   "expert": 56,
+   "category": "numeric",
+   "observed": 21,
+   "expected": 5.070335555798447,
+   "enrichment": 4.141737715166475,
+   "direction": "OVER",
+   "p_value": 8.002468523106924e-08
+  },
+  {
+   "expert": 54,
+   "category": "punctuation",
+   "observed": 670,
+   "expected": 161.76872960354763,
+   "enrichment": 4.141715161156256,
+   "direction": "OVER",
+   "p_value": 2.9479425402955595e-204
+  },
+  {
+   "expert": 1,
+   "category": "numeric",
+   "observed": 17,
+   "expected": 4.1062294083662545,
+   "enrichment": 4.14005120253712,
+   "direction": "OVER",
+   "p_value": 1.3723087262890636e-06
+  },
+  {
+   "expert": 48,
+   "category": "numeric",
+   "observed": 25,
+   "expected": 6.098648564245898,
+   "enrichment": 4.0992688358148195,
+   "direction": "OVER",
+   "p_value": 5.721726436298075e-09
+  },
+  {
+   "expert": 17,
+   "category": "content_word",
+   "observed": 1999,
+   "expected": 489.20490139437567,
+   "enrichment": 4.086222346305752,
+   "direction": "OVER",
+   "p_value": 0.0
+  },
+  {
+   "expert": 27,
+   "category": "numeric",
+   "observed": 17,
+   "expected": 4.206552628702591,
+   "enrichment": 4.041313992841506,
+   "direction": "OVER",
+   "p_value": 1.8886387356229131e-06
+  },
+  {
+   "expert": 37,
+   "category": "numeric",
+   "observed": 25,
+   "expected": 6.279230360851303,
+   "enrichment": 3.981379653765504,
+   "direction": "OVER",
+   "p_value": 1.005853591861778e-08
+  },
+  {
+   "expert": 28,
+   "category": "function_word",
+   "observed": 1073,
+   "expected": 270.2465452898834,
+   "enrichment": 3.9704485356104477,
+   "direction": "OVER",
+   "p_value": 3.698905833112892e-305
+  },
+  {
+   "expert": 27,
+   "category": "named_entity",
+   "observed": 481,
+   "expected": 121.96547436878348,
+   "enrichment": 3.9437390170402997,
+   "direction": "OVER",
+   "p_value": 5.964123442798818e-135
+  },
+  {
+   "expert": 9,
+   "category": "other",
+   "observed": 109,
+   "expected": 27.71538653717034,
+   "enrichment": 3.932833476950258,
+   "direction": "OVER",
+   "p_value": 2.3054668409950464e-32
+  },
+  {
+   "expert": 5,
+   "category": "punctuation",
+   "observed": 429,
+   "expected": 109.39059694267915,
+   "enrichment": 3.9217264736638806,
+   "direction": "OVER",
+   "p_value": 1.2729702635713853e-121
+  },
+  {
+   "expert": 7,
+   "category": "named_entity",
+   "observed": 1020,
+   "expected": 262.169048529894,
+   "enrichment": 3.890619452294705,
+   "direction": "OVER",
+   "p_value": 7.361558496991507e-284
+  },
+  {
+   "expert": 37,
+   "category": "other",
+   "observed": 84,
+   "expected": 21.781843839295473,
+   "enrichment": 3.8564228363652138,
+   "direction": "OVER",
+   "p_value": 1.1750774286445635e-24
+  },
+  {
+   "expert": 4,
+   "category": "numeric",
+   "observed": 21,
+   "expected": 5.473634901550521,
+   "enrichment": 3.83657302281,
+   "direction": "OVER",
+   "p_value": 2.76268238880023e-07
+  },
+  {
+   "expert": 8,
+   "category": "content_word",
+   "observed": 760,
+   "expected": 198.2938962884312,
+   "enrichment": 3.832694874755657,
+   "direction": "OVER",
+   "p_value": 4.69952849063367e-206
+  },
+  {
+   "expert": 50,
+   "category": "numeric",
+   "observed": 21,
+   "expected": 5.5498805490061365,
+   "enrichment": 3.7838652227858574,
+   "direction": "OVER",
+   "p_value": 3.4456464303508576e-07
+  },
+  {
+   "expert": 0,
+   "category": "function_word",
+   "observed": 666,
+   "expected": 178.309666942523,
+   "enrichment": 3.735075116340613,
+   "direction": "OVER",
+   "p_value": 6.258682695579299e-175
+  },
+  {
+   "expert": 38,
+   "category": "named_entity",
+   "observed": 906,
+   "expected": 245.0944638758334,
+   "enrichment": 3.6965339227694103,
+   "direction": "OVER",
+   "p_value": 1.998763824900602e-236
+  },
+  {
+   "expert": 53,
+   "category": "punctuation",
+   "observed": 425,
+   "expected": 116.48214285714285,
+   "enrichment": 3.64862793193316,
+   "direction": "OVER",
+   "p_value": 1.719085086680468e-110
+  },
+  {
+   "expert": 56,
+   "category": "punctuation",
+   "observed": 233,
+   "expected": 64.34591212154334,
+   "enrichment": 3.621053650772485,
+   "direction": "OVER",
+   "p_value": 4.288696829116264e-60
+  },
+  {
+   "expert": 43,
+   "category": "named_entity",
+   "observed": 745,
+   "expected": 206.32032189310308,
+   "enrichment": 3.610890062424355,
+   "direction": "OVER",
+   "p_value": 3.1088157779827735e-188
+  },
+  {
+   "expert": 50,
+   "category": "other",
+   "observed": 69,
+   "expected": 19.251822993925956,
+   "enrichment": 3.584076168878648,
+   "direction": "OVER",
+   "p_value": 7.404292195945314e-19
+  },
+  {
+   "expert": 63,
+   "category": "syntactic_head",
+   "observed": 136,
+   "expected": 39.17497228424652,
+   "enrichment": 3.4716042429643235,
+   "direction": "OVER",
+   "p_value": 8.163339757671373e-34
+  },
+  {
+   "expert": 17,
+   "category": "numeric",
+   "observed": 51,
+   "expected": 14.731461674187656,
+   "enrichment": 3.461978256330244,
+   "direction": "OVER",
+   "p_value": 3.626933879546406e-14
+  },
+  {
+   "expert": 49,
+   "category": "numeric",
+   "observed": 26,
+   "expected": 7.605503333697672,
+   "enrichment": 3.418577161724709,
+   "direction": "OVER",
+   "p_value": 1.0010864130785425e-07
+  },
+  {
+   "expert": 62,
+   "category": "other",
+   "observed": 57,
+   "expected": 16.690481395312524,
+   "enrichment": 3.415120190362412,
+   "direction": "OVER",
+   "p_value": 5.921361955785407e-15
+  },
+  {
+   "expert": 31,
+   "category": "other",
+   "observed": 57,
+   "expected": 16.700921646393827,
+   "enrichment": 3.4129852954736672,
+   "direction": "OVER",
+   "p_value": 6.075416811804158e-15
+  },
+  {
+   "expert": 40,
+   "category": "punctuation",
+   "observed": 318,
+   "expected": 95.62765056290304,
+   "enrichment": 3.3253980216822576,
+   "direction": "OVER",
+   "p_value": 2.7998784626152094e-73
+  },
+  {
+   "expert": 39,
+   "category": "syntactic_head",
+   "observed": 299,
+   "expected": 90.756655684462,
+   "enrichment": 3.294524216929583,
+   "direction": "OVER",
+   "p_value": 4.978035234058511e-68
+  },
+  {
+   "expert": 22,
+   "category": "content_word",
+   "observed": 1085,
+   "expected": 330.3898806270787,
+   "enrichment": 3.2839988862270064,
+   "direction": "OVER",
+   "p_value": 1.4837928009867637e-242
+  },
+  {
+   "expert": 7,
+   "category": "other",
+   "observed": 100,
+   "expected": 31.365994331933233,
+   "enrichment": 3.1881661056793456,
+   "direction": "OVER",
+   "p_value": 4.243360549085185e-23
+  },
+  {
+   "expert": 4,
+   "category": "other",
+   "observed": 59,
+   "expected": 18.98733663319957,
+   "enrichment": 3.107334174337956,
+   "direction": "OVER",
+   "p_value": 1.0215236537156224e-13
+  },
+  {
+   "expert": 30,
+   "category": "numeric",
+   "observed": 27,
+   "expected": 8.828443389597615,
+   "enrichment": 3.0582967810399717,
+   "direction": "OVER",
+   "p_value": 4.901598185260314e-07
+  },
+  {
+   "expert": 44,
+   "category": "numeric",
+   "observed": 22,
+   "expected": 7.256378526927221,
+   "enrichment": 3.0318153771005245,
+   "direction": "OVER",
+   "p_value": 6.375878348834627e-06
+  },
+  {
+   "expert": 33,
+   "category": "numeric",
+   "observed": 20,
+   "expected": 6.773823837109442,
+   "enrichment": 2.952542091577996,
+   "direction": "OVER",
+   "p_value": 2.4078416287478476e-05
+  },
+  {
+   "expert": 51,
+   "category": "numeric",
+   "observed": 31,
+   "expected": 10.604164389550771,
+   "enrichment": 2.9233798026129305,
+   "direction": "OVER",
+   "p_value": 1.8379829393621942e-07
+  },
+  {
+   "expert": 7,
+   "category": "syntactic_head",
+   "observed": 339,
+   "expected": 117.45975555486159,
+   "enrichment": 2.886094887552054,
+   "direction": "OVER",
+   "p_value": 1.1172115814297118e-63
+  },
+  {
+   "expert": 23,
+   "category": "content_word",
+   "observed": 360,
+   "expected": 127.06534281654514,
+   "enrichment": 2.8331879647132587,
+   "direction": "OVER",
+   "p_value": 1.4340754813093389e-64
+  },
+  {
+   "expert": 36,
+   "category": "other",
+   "observed": 41,
+   "expected": 14.53282950517621,
+   "enrichment": 2.821198720138902,
+   "direction": "OVER",
+   "p_value": 8.268128396847753e-09
+  },
+  {
+   "expert": 22,
+   "category": "numeric",
+   "observed": 28,
+   "expected": 9.949053760754493,
+   "enrichment": 2.814337993674345,
+   "direction": "OVER",
+   "p_value": 1.4927311978387755e-06
+  },
+  {
+   "expert": 19,
+   "category": "syntactic_head",
+   "observed": 486,
+   "expected": 175.67485907905626,
+   "enrichment": 2.766474397917649,
+   "direction": "OVER",
+   "p_value": 1.526243728724199e-85
+  },
+  {
+   "expert": 43,
+   "category": "content_word",
+   "observed": 644,
+   "expected": 236.3068895117343,
+   "enrichment": 2.7252696750850376,
+   "direction": "OVER",
+   "p_value": 7.764181271213438e-108
+  },
+  {
+   "expert": 13,
+   "category": "punctuation",
+   "observed": 291,
+   "expected": 107.50630826163672,
+   "enrichment": 2.7068179040414733,
+   "direction": "OVER",
+   "p_value": 1.8388764239849743e-49
+  },
+  {
+   "expert": 20,
+   "category": "function_word",
+   "observed": 486,
+   "expected": 179.5712919444748,
+   "enrichment": 2.7064459732810517,
+   "direction": "OVER",
+   "p_value": 1.3849603875309715e-80
+  },
+  {
+   "expert": 10,
+   "category": "other",
+   "observed": 54,
+   "expected": 20.142724419530627,
+   "enrichment": 2.6808687283454544,
+   "direction": "OVER",
+   "p_value": 2.3261642906645468e-10
+  },
+  {
+   "expert": 46,
+   "category": "named_entity",
+   "observed": 975,
+   "expected": 365.9545988632637,
+   "enrichment": 2.6642649198249364,
+   "direction": "OVER",
+   "p_value": 2.2820578606977404e-158
+  },
+  {
+   "expert": 56,
+   "category": "other",
+   "observed": 46,
+   "expected": 17.58834298830473,
+   "enrichment": 2.6153686012711623,
+   "direction": "OVER",
+   "p_value": 1.0082219451012405e-08
+  },
+  {
+   "expert": 48,
+   "category": "punctuation",
+   "observed": 201,
+   "expected": 77.39588440578987,
+   "enrichment": 2.597037317206023,
+   "direction": "OVER",
+   "p_value": 4.4712792479014124e-32
+  },
+  {
+   "expert": 15,
+   "category": "punctuation",
+   "observed": 158,
+   "expected": 61.01021188888715,
+   "enrichment": 2.589730392802968,
+   "direction": "OVER",
+   "p_value": 1.6913781890704229e-25
+  },
+  {
+   "expert": 34,
+   "category": "punctuation",
+   "observed": 169,
+   "expected": 65.6063484689974,
+   "enrichment": 2.5759702215382676,
+   "direction": "OVER",
+   "p_value": 7.74418752206634e-27
+  },
+  {
+   "expert": 7,
+   "category": "numeric",
+   "observed": 23,
+   "expected": 9.04213184891401,
+   "enrichment": 2.5436479343930793,
+   "direction": "OVER",
+   "p_value": 5.9272052848706854e-05
+  },
+  {
+   "expert": 21,
+   "category": "named_entity",
+   "observed": 96,
+   "expected": 37.75606623674719,
+   "enrichment": 2.542637768406212,
+   "direction": "OVER",
+   "p_value": 1.4843136252861072e-15
+  },
+  {
+   "expert": 60,
+   "category": "other",
+   "observed": 74,
+   "expected": 29.166581437471695,
+   "enrichment": 2.5371502710608613,
+   "direction": "OVER",
+   "p_value": 1.6758761405694717e-12
+  },
+  {
+   "expert": 22,
+   "category": "named_entity",
+   "observed": 717,
+   "expected": 288.46449065471637,
+   "enrichment": 2.4855745619596146,
+   "direction": "OVER",
+   "p_value": 1.8418324843137116e-102
+  },
+  {
+   "expert": 11,
+   "category": "punctuation",
+   "observed": 220,
+   "expected": 88.8798600159268,
+   "enrichment": 2.475251423219807,
+   "direction": "OVER",
+   "p_value": 3.0091135180736225e-32
+  },
+  {
+   "expert": 58,
+   "category": "other",
+   "observed": 82,
+   "expected": 33.3531221210749,
+   "enrichment": 2.4585404539440856,
+   "direction": "OVER",
+   "p_value": 5.425391417071794e-13
+  },
+  {
+   "expert": 26,
+   "category": "syntactic_head",
+   "observed": 320,
+   "expected": 131.28698296457068,
+   "enrichment": 2.4374084374104,
+   "direction": "OVER",
+   "p_value": 4.056660763749078e-45
+  },
+  {
+   "expert": 39,
+   "category": "named_entity",
+   "observed": 489,
+   "expected": 202.5679855721937,
+   "enrichment": 2.414004358184843,
+   "direction": "OVER",
+   "p_value": 4.260431057035063e-66
+  },
+  {
+   "expert": 18,
+   "category": "punctuation",
+   "observed": 294,
+   "expected": 122.32598410442984,
+   "enrichment": 2.4034141409319205,
+   "direction": "OVER",
+   "p_value": 2.0340698160135773e-40
+  },
+  {
+   "expert": 9,
+   "category": "punctuation",
+   "observed": 238,
+   "expected": 101.39510172852614,
+   "enrichment": 2.347253426868863,
+   "direction": "OVER",
+   "p_value": 1.5770379742516721e-31
+  },
+  {
+   "expert": 8,
+   "category": "named_entity",
+   "observed": 391,
+   "expected": 173.1310525740518,
+   "enrichment": 2.258404799062612,
+   "direction": "OVER",
+   "p_value": 1.7798866698460543e-46
+  },
+  {
+   "expert": 26,
+   "category": "punctuation",
+   "observed": 284,
+   "expected": 128.258947113658,
+   "enrichment": 2.2142704769619734,
+   "direction": "OVER",
+   "p_value": 3.340337961085306e-33
+  },
+  {
+   "expert": 63,
+   "category": "named_entity",
+   "observed": 191,
+   "expected": 87.43816264072576,
+   "enrichment": 2.18440088665631,
+   "direction": "OVER",
+   "p_value": 7.201276500306236e-22
+  },
+  {
+   "expert": 31,
+   "category": "punctuation",
+   "observed": 133,
+   "expected": 61.09933365082834,
+   "enrichment": 2.1767831505343573,
+   "direction": "OVER",
+   "p_value": 9.29181044468066e-16
+  },
+  {
+   "expert": 8,
+   "category": "syntactic_head",
+   "observed": 162,
+   "expected": 77.56800899395718,
+   "enrichment": 2.0884898568509134,
+   "direction": "OVER",
+   "p_value": 4.0686716612572306e-17
+  },
+  {
+   "expert": 57,
+   "category": "named_entity",
+   "observed": 534,
+   "expected": 267.5212181659198,
+   "enrichment": 1.9961033508333046,
+   "direction": "OVER",
+   "p_value": 1.2268178331599e-47
+  },
+  {
+   "expert": 41,
+   "category": "punctuation",
+   "observed": 5,
+   "expected": 290.77884585356713,
+   "enrichment": 0.017195198589232803,
+   "direction": "UNDER",
+   "p_value": 3.083790598915339e-119
+  },
+  {
+   "expert": 7,
+   "category": "content_word",
+   "observed": 555,
+   "expected": 300.27266250800244,
+   "enrichment": 1.8483201080125264,
+   "direction": "OVER",
+   "p_value": 2.9008489560364257e-40
+  },
+  {
+   "expert": 57,
+   "category": "content_word",
+   "observed": 547,
+   "expected": 306.4027157534781,
+   "enrichment": 1.785232218503242,
+   "direction": "OVER",
+   "p_value": 5.727043193257389e-36
+  },
+  {
+   "expert": 58,
+   "category": "function_word",
+   "observed": 80,
+   "expected": 310.03625688990206,
+   "enrichment": 0.25803433702403733,
+   "direction": "UNDER",
+   "p_value": 3.388629315238277e-55
+  },
+  {
+   "expert": 63,
+   "category": "content_word",
+   "observed": 172,
+   "expected": 100.1464133472823,
+   "enrichment": 1.717485372177511,
+   "direction": "OVER",
+   "p_value": 5.444289281393285e-11
+  },
+  {
+   "expert": 27,
+   "category": "punctuation",
+   "observed": 85,
+   "expected": 53.38393540277626,
+   "enrichment": 1.592239301180848,
+   "direction": "OVER",
+   "p_value": 6.087224571685531e-05
+  },
+  {
+   "expert": 12,
+   "category": "function_word",
+   "observed": 189,
+   "expected": 462.78993020314476,
+   "enrichment": 0.4083926370589723,
+   "direction": "UNDER",
+   "p_value": 3.7616106811446016e-48
+  },
+  {
+   "expert": 39,
+   "category": "content_word",
+   "observed": 369,
+   "expected": 232.00918913854755,
+   "enrichment": 1.5904542461016338,
+   "direction": "OVER",
+   "p_value": 5.982841718580405e-17
+  },
+  {
+   "expert": 58,
+   "category": "punctuation",
+   "observed": 175,
+   "expected": 122.0204237777743,
+   "enrichment": 1.434186135254808,
+   "direction": "OVER",
+   "p_value": 4.636098024541593e-06
+  },
+  {
+   "expert": 38,
+   "category": "punctuation",
+   "observed": 152,
+   "expected": 107.27713801664505,
+   "enrichment": 1.416890894091673,
+   "direction": "OVER",
+   "p_value": 4.107208042061383e-05
+  },
+  {
+   "expert": 41,
+   "category": "function_word",
+   "observed": 436,
+   "expected": 738.8270107583968,
+   "enrichment": 0.5901246078597633,
+   "direction": "UNDER",
+   "p_value": 1.254841915402001e-34
+  }
+ ],
+ "clusters": {
+  "4": [
+   0,
+   3,
+   6,
+   11,
+   14,
+   15,
+   16,
+   21,
+   27,
+   32,
+   34,
+   38,
+   46,
+   54,
+   59
+  ],
+  "5": [
+   1,
+   2,
+   4,
+   5,
+   10,
+   17,
+   19,
+   24,
+   28,
+   30,
+   31,
+   33,
+   35,
+   37,
+   42,
+   44,
+   47,
+   48,
+   49,
+   50,
+   52,
+   55,
+   56,
+   60,
+   61
+  ],
+  "3": [
+   7,
+   22,
+   23,
+   39,
+   43,
+   57,
+   63
+  ],
+  "2": [
+   8,
+   13,
+   18,
+   20,
+   25,
+   26,
+   29,
+   36,
+   40,
+   45,
+   53,
+   62
+  ],
+  "1": [
+   9,
+   12,
+   41,
+   51,
+   58
+  ]
+ },
+ "activation_rate_matrix": [
+  [
+   0.013337421431856507,
+   0.04018341981416677,
+   0.09118969335033215,
+   0.17509727626459143,
+   0.11966451999400929,
+   0.12683812759974222,
+   0.19405496354458776
+  ],
+  [
+   0.05902192242833052,
+   0.058465065765657055,
+   0.07441454740656243,
+   0.033073929961089495,
+   0.08267185861914034,
+   0.05805846856875037,
+   0.03925967470555244
+  ],
+  [
+   0.03985896060095048,
+   0.06455894774948714,
+   0.06770448902905456,
+   0.017509727626459144,
+   0.03160101842144676,
+   0.0722362177046107,
+   0.03645541222658441
+  ],
+  [
+   0.10639276406561399,
+   0.20290816942198625,
+   0.12782661209152518,
+   0.0933852140077821,
+   0.09555189456342669,
+   0.06725642978499033,
+   0.23667975322490184
+  ],
+  [
+   0.05043691552966426,
+   0.046397972728369735,
+   0.09830235523049051,
+   0.04085603112840467,
+   0.10214168039538715,
+   0.12484621243189407,
+   0.03309029725182277
+  ],
+  [
+   0.0657672849915683,
+   0.08519367684324847,
+   0.15869288062806147,
+   0.017509727626459144,
+   0.1695372173131646,
+   0.18003397972933388,
+   0.09646662927650028
+  ],
+  [
+   0.7117890541162042,
+   0.8618921201882467,
+   0.506341005166745,
+   0.642023346303502,
+   0.5688183315860417,
+   0.5401605249282325,
+   0.7941671340437465
+  ],
+  [
+   0.5203127395370228,
+   0.21612163629781586,
+   0.06844259545058042,
+   0.04474708171206226,
+   0.050771304478059005,
+   0.03251508582810944,
+   0.056085249579360626
+  ],
+  [
+   0.015790280545761152,
+   0.2639073247254736,
+   0.02623632825605583,
+   0.2490272373540856,
+   0.02426239329039988,
+   0.04452516257542914,
+   0.019068984856982614
+  ],
+  [
+   0.0364862793193316,
+   0.015807891878846386,
+   0.14057572300879018,
+   0.1926070038910506,
+   0.1776246817432979,
+   0.23287831741754056,
+   0.061132922041503085
+  ],
+  [
+   0.18105166334508663,
+   0.1315916495716182,
+   0.058914312554519226,
+   0.019455252918287938,
+   0.07203834057211322,
+   0.0587614974515203,
+   0.03028603477285474
+  ],
+  [
+   0.03372681281618887,
+   0.14510679377337998,
+   0.07374354156881165,
+   0.01556420233463035,
+   0.1542608956118017,
+   0.12209268264104517,
+   0.07571508693213685
+  ],
+  [
+   0.030814042618427104,
+   0.011403402920236515,
+   0.34268268133932767,
+   0.1556420233463035,
+   0.32469672008387,
+   0.38051438279922667,
+   0.03701626472237801
+  ],
+  [
+   0.044611375134140735,
+   0.11409436466755159,
+   0.13051063544252836,
+   0.3093385214007782,
+   0.07742998352553541,
+   0.19790263049973636,
+   0.14750420639371845
+  ],
+  [
+   0.051510041391997545,
+   0.13255701701460118,
+   0.07448164799033752,
+   0.0038910505836575876,
+   0.11277519844241425,
+   0.0654988575780655,
+   0.19910263600673023
+  ],
+  [
+   0.02422198374980837,
+   0.11089658501267045,
+   0.05394886935516339,
+   0.23151750972762647,
+   0.12790175228395986,
+   0.046224149042123144,
+   0.12899607403252944
+  ],
+  [
+   0.10715928253870918,
+   0.16218173042114153,
+   0.0986378581493659,
+   0.023346303501945526,
+   0.1043881982926464,
+   0.11084422051672622,
+   0.08020190689848569
+  ],
+  [
+   0.4418212478920742,
+   0.14335706528297334,
+   0.39300811917063677,
+   0.09922178988326848,
+   0.1650441815186461,
+   0.1171128947214248,
+   0.2338754907459338
+  ],
+  [
+   0.04507128621799785,
+   0.09213225533968866,
+   0.18090317385761256,
+   0.35797665369649806,
+   0.13868503819080424,
+   0.21002987872751772,
+   0.2220975883342681
+  ],
+  [
+   0.6185804077878276,
+   0.022927476770845903,
+   0.39300811917063677,
+   0.1517509727626459,
+   0.07278717987119963,
+   0.13972699045052434,
+   0.14526079641054404
+  ],
+  [
+   0.04507128621799785,
+   0.02932303608060818,
+   0.15037240823995168,
+   0.30544747081712065,
+   0.06799460835704657,
+   0.10691897592126076,
+   0.05272013460459899
+  ],
+  [
+   0.0006132147784761613,
+   0.04422589598165802,
+   0.006441656042407569,
+   0.0038910505836575876,
+   0.022015875393140632,
+   0.015232292460015232,
+   0.03140773976444195
+  ],
+  [
+   0.41959221217231335,
+   0.267829129962592,
+   0.04811111856673153,
+   0.054474708171206226,
+   0.11112775198442414,
+   0.06356552815044818,
+   0.09478407178911946
+  ],
+  [
+   0.22045071286218,
+   0.042657173886810666,
+   0.03207407904448769,
+   0.0914396887159533,
+   0.03609405421596525,
+   0.021090866483098013,
+   0.3045429052159282
+  ],
+  [
+   0.22382339414379887,
+   0.08537468323880777,
+   0.13178554653425484,
+   0.13813229571984437,
+   0.1052868054515501,
+   0.09162809772101471,
+   0.09702748177229388
+  ],
+  [
+   0.09213552046604323,
+   0.10377700012067093,
+   0.11494330000671006,
+   0.28599221789883267,
+   0.09570166242324397,
+   0.1103755345948796,
+   0.08693213684800898
+  ],
+  [
+   0.04353824927180745,
+   0.1277905152648727,
+   0.1994900355633094,
+   0.48638132295719844,
+   0.04792571514153063,
+   0.22256722713691487,
+   0.1850813236118901
+  ],
+  [
+   0.013030814042618428,
+   0.0809701942801979,
+   0.03227538079581292,
+   0.033073929961089495,
+   0.11142728770405871,
+   0.04938777901458785,
+   0.3819405496354459
+  ],
+  [
+   0.021922428330522766,
+   0.06473995414504646,
+   0.14788968664027377,
+   0.07392996108949416,
+   0.17522839598622136,
+   0.2049329193274357,
+   0.12787436904094224
+  ],
+  [
+   0.1805917522612295,
+   0.14830457342826114,
+   0.158290277125411,
+   0.5272373540856031,
+   0.11981428785382657,
+   0.14101587673560256,
+   0.26247896803140774
+  ],
+  [
+   0.23823394143798865,
+   0.148425244358634,
+   0.14091122592766558,
+   0.05252918287937743,
+   0.1231091807698068,
+   0.0995957583924073,
+   0.07683679192372406
+  ],
+  [
+   0.02038939138433236,
+   0.065644986122843,
+   0.053143662349862446,
+   0.042801556420233464,
+   0.12895012730268085,
+   0.10814927646610815,
+   0.03196859226023556
+  ],
+  [
+   0.04767744902652154,
+   0.0836249547484011,
+   0.08045359994631954,
+   0.05058365758754864,
+   0.07967650142279467,
+   0.08266447946569805,
+   0.16264722378014582
+  ],
+  [
+   0.0562624559251878,
+   0.07572100880897792,
+   0.13567738039320942,
+   0.038910505836575876,
+   0.09120862662872548,
+   0.1345714453102115,
+   0.10207515423443635
+  ],
+  [
+   0.025908324390617812,
+   0.07167853264148667,
+   0.07629336375226464,
+   0.10894941634241245,
+   0.1097798412460686,
+   0.09367859862909368,
+   0.1519910263600673
+  ],
+  [
+   0.041238693852521845,
+   0.06799806926511404,
+   0.07005300946118231,
+   0.027237354085603113,
+   0.07173880485247866,
+   0.08782002460601089,
+   0.039820527201346045
+  ],
+  [
+   0.03556645715161735,
+   0.07608302160009654,
+   0.056498691538616384,
+   0.17898832684824903,
+   0.07084019769357495,
+   0.07235338918507235,
+   0.022994952327537857
+  ],
+  [
+   0.12754867392304153,
+   0.10733679256667068,
+   0.10836744279675233,
+   0.048638132295719845,
+   0.10004493035794519,
+   0.07358368972991974,
+   0.04711160964666293
+  ],
+  [
+   0.023302161582094128,
+   0.286895136961506,
+   0.060793128900221434,
+   0.01556420233463035,
+   0.1267036094054216,
+   0.09256546956470794,
+   0.10039259674705553
+  ],
+  [
+   0.25463743676222594,
+   0.24248823458428864,
+   0.032812185466013555,
+   0.0311284046692607,
+   0.04478059008536768,
+   0.021618138145175464,
+   0.062254627033090294
+  ],
+  [
+   0.04875057488885482,
+   0.15198503680463377,
+   0.10715963228880092,
+   0.2587548638132296,
+   0.1401827167889771,
+   0.11072704903626457,
+   0.06618059450364554
+  ],
+  [
+   0.0007665184730952016,
+   0.026306262821286352,
+   0.4177011339998658,
+   0.01556420233463035,
+   0.6550846188407967,
+   0.6867420469857637,
+   0.038698822209758836
+  ],
+  [
+   0.114057948796566,
+   0.10763846989260287,
+   0.15433134268268134,
+   0.02529182879377432,
+   0.11217612700314512,
+   0.07821196320815514,
+   0.05888951205832866
+  ],
+  [
+   0.1582094128468496,
+   0.22432725956317123,
+   0.04998993491243374,
+   0.0311284046692607,
+   0.06110528680545155,
+   0.03772921670865311,
+   0.29725182277061135
+  ],
+  [
+   0.10777249731718534,
+   0.09050319777965488,
+   0.13252365295578072,
+   0.042801556420233464,
+   0.12835105586341172,
+   0.12015935321342786,
+   0.07010656197420079
+  ],
+  [
+   0.11513107465889928,
+   0.11409436466755159,
+   0.23156411460779708,
+   0.20233463035019456,
+   0.09255653736708103,
+   0.08366043704962212,
+   0.13292204150308468
+  ],
+  [
+   0.2186110685267515,
+   0.34710993121756967,
+   0.06542306918070187,
+   0.027237354085603113,
+   0.18661075333233487,
+   0.1484562657449177,
+   0.3550196298373528
+  ],
+  [
+   0.08339720987275794,
+   0.09508869313382406,
+   0.10286519492719587,
+   0.023346303501945526,
+   0.07113973341320952,
+   0.07592711933915285,
+   0.0886146943353898
+  ],
+  [
+   0.030814042618427104,
+   0.07855677567274044,
+   0.08629135073475139,
+   0.048638132295719845,
+   0.17972143178073985,
+   0.11506239381334583,
+   0.056646102075154234
+  ],
+  [
+   0.22566303847922736,
+   0.1338843972487028,
+   0.08622425015097632,
+   0.05058365758754864,
+   0.10828216264789577,
+   0.10223211670279454,
+   0.062254627033090294
+  ],
+  [
+   0.06837344780009198,
+   0.07523832508748643,
+   0.0881701670804536,
+   0.04085603112840467,
+   0.10903100194698218,
+   0.10000585857402308,
+   0.038698822209758836
+  ],
+  [
+   0.027441361336808218,
+   0.017979968625558104,
+   0.2616251761390324,
+   0.06031128404669261,
+   0.24142579002546052,
+   0.26510047454449587,
+   0.014582164890633763
+  ],
+  [
+   0.021462517246665643,
+   0.008145287800168939,
+   0.01576863718714353,
+   0.0038910505836575876,
+   0.01168189306574809,
+   0.009783818618548245,
+   0.00448681996634885
+  ],
+  [
+   0.06515407021309214,
+   0.18607457463497043,
+   0.11306448366100785,
+   0.5311284046692607,
+   0.15815485996705106,
+   0.14476536411037552,
+   0.08693213684800898
+  ],
+  [
+   0.10271347539475702,
+   0.26372631832991433,
+   0.14741998255384822,
+   0.42996108949416345,
+   0.19574659278118917,
+   0.18630265393403245,
+   0.4262478968031408
+  ],
+  [
+   0.09060248351985283,
+   0.1038976710510438,
+   0.12279406830839429,
+   0.029182879377431907,
+   0.08731466227347612,
+   0.11488663659265334,
+   0.07683679192372406
+  ],
+  [
+   0.0357197608462364,
+   0.07035115240738506,
+   0.07508555324431322,
+   0.04085603112840467,
+   0.11666916279766362,
+   0.09900990099009901,
+   0.025799214806505887
+  ],
+  [
+   0.4612908171086923,
+   0.222637866537951,
+   0.0358317117358921,
+   0.04085603112840467,
+   0.0980979481803205,
+   0.03204639990626282,
+   0.41559169938306223
+  ],
+  [
+   0.026828146558332055,
+   0.004826837214914927,
+   0.24431322552506207,
+   0.29766536964980544,
+   0.20293545005241875,
+   0.2400843634659324,
+   0.045989904655075714
+  ],
+  [
+   0.08140426184271041,
+   0.18257511765415713,
+   0.06965040595853184,
+   0.017509727626459144,
+   0.0963007338625131,
+   0.07364227547015056,
+   0.09197980931015143
+  ],
+  [
+   0.262302621493178,
+   0.09164957161819717,
+   0.11501040059048513,
+   0.06809338521400778,
+   0.1508162348360042,
+   0.13597750307575135,
+   0.04150308468872686
+  ],
+  [
+   0.19837498083703817,
+   0.016230240135151442,
+   0.21431926457760184,
+   0.15953307392996108,
+   0.11981428785382657,
+   0.14376940652645145,
+   0.10936623667975323
+  ],
+  [
+   0.03970565690633144,
+   0.13545311934355014,
+   0.053814668187613234,
+   0.07782101167315175,
+   0.04433128650591583,
+   0.06426855703321811,
+   0.03196859226023556
+  ],
+  [
+   0.08615667637590066,
+   0.10914685652226379,
+   0.01281621150104006,
+   0.007782101167315175,
+   0.020368428935150517,
+   0.010076747319702385,
+   0.07403252944475602
+  ]
+ ]
+}
