@@ -1,0 +1,2621 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="689.0922pt" height="501.1464pt" viewBox="0 0 689.0922 501.1464" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T11:48:11.030664</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 501.1464 
+L 689.0922 501.1464 
+L 689.0922 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.792 422.3424 
+L 278.126047 422.3424 
+L 278.126047 20.4024 
+L 30.792 20.4024 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="QuadMesh_1">
+    <path d="M 30.792 20.4024 
+L 72.014341 20.4024 
+L 72.014341 45.52365 
+L 30.792 45.52365 
+L 30.792 20.4024 
+" clip-path="url(#p80db261e64)" style="fill: #4c8cd5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 20.4024 
+L 113.236682 20.4024 
+L 113.236682 45.52365 
+L 72.014341 45.52365 
+L 72.014341 20.4024 
+" clip-path="url(#p80db261e64)" style="fill: #1d5aa2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 20.4024 
+L 154.459023 20.4024 
+L 154.459023 45.52365 
+L 113.236682 45.52365 
+L 113.236682 20.4024 
+" clip-path="url(#p80db261e64)" style="fill: #b5d2f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 20.4024 
+L 195.681365 20.4024 
+L 195.681365 45.52365 
+L 154.459023 45.52365 
+L 154.459023 20.4024 
+" clip-path="url(#p80db261e64)" style="fill: #6aa4e6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 20.4024 
+L 236.903706 20.4024 
+L 236.903706 45.52365 
+L 195.681365 45.52365 
+L 195.681365 20.4024 
+" clip-path="url(#p80db261e64)" style="fill: #629fe4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 20.4024 
+L 278.126047 20.4024 
+L 278.126047 45.52365 
+L 236.903706 45.52365 
+L 236.903706 20.4024 
+" clip-path="url(#p80db261e64)" style="fill: #5595dd; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 45.52365 
+L 72.014341 45.52365 
+L 72.014341 70.6449 
+L 30.792 70.6449 
+L 30.792 45.52365 
+" clip-path="url(#p80db261e64)" style="fill: #2362ac; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 45.52365 
+L 113.236682 45.52365 
+L 113.236682 70.6449 
+L 72.014341 70.6449 
+L 72.014341 45.52365 
+" clip-path="url(#p80db261e64)" style="fill: #e7f0fa; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 45.52365 
+L 154.459023 45.52365 
+L 154.459023 70.6449 
+L 113.236682 70.6449 
+L 113.236682 45.52365 
+" clip-path="url(#p80db261e64)" style="fill: #d9e7f9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 45.52365 
+L 195.681365 45.52365 
+L 195.681365 70.6449 
+L 154.459023 70.6449 
+L 154.459023 45.52365 
+" clip-path="url(#p80db261e64)" style="fill: #3f7fc8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 45.52365 
+L 236.903706 45.52365 
+L 236.903706 70.6449 
+L 195.681365 70.6449 
+L 195.681365 45.52365 
+" clip-path="url(#p80db261e64)" style="fill: #c7ddf6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 45.52365 
+L 278.126047 45.52365 
+L 278.126047 70.6449 
+L 236.903706 70.6449 
+L 236.903706 45.52365 
+" clip-path="url(#p80db261e64)" style="fill: #c7ddf6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 70.6449 
+L 72.014341 70.6449 
+L 72.014341 95.76615 
+L 30.792 95.76615 
+L 30.792 70.6449 
+" clip-path="url(#p80db261e64)" style="fill: #154685; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 70.6449 
+L 113.236682 70.6449 
+L 113.236682 95.76615 
+L 72.014341 95.76615 
+L 72.014341 70.6449 
+" clip-path="url(#p80db261e64)" style="fill: #b5d2f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 70.6449 
+L 154.459023 70.6449 
+L 154.459023 95.76615 
+L 113.236682 95.76615 
+L 113.236682 70.6449 
+" clip-path="url(#p80db261e64)" style="fill: #67a2e5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 70.6449 
+L 195.681365 70.6449 
+L 195.681365 95.76615 
+L 154.459023 95.76615 
+L 154.459023 70.6449 
+" clip-path="url(#p80db261e64)" style="fill: #65a1e5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 70.6449 
+L 236.903706 70.6449 
+L 236.903706 95.76615 
+L 195.681365 95.76615 
+L 195.681365 70.6449 
+" clip-path="url(#p80db261e64)" style="fill: #ddeaf9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 70.6449 
+L 278.126047 70.6449 
+L 278.126047 95.76615 
+L 236.903706 95.76615 
+L 236.903706 70.6449 
+" clip-path="url(#p80db261e64)" style="fill: #cee1f7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 95.76615 
+L 72.014341 95.76615 
+L 72.014341 120.8874 
+L 30.792 120.8874 
+L 30.792 95.76615 
+" clip-path="url(#p80db261e64)" style="fill: #0f366d; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 95.76615 
+L 113.236682 95.76615 
+L 113.236682 120.8874 
+L 72.014341 120.8874 
+L 72.014341 95.76615 
+" clip-path="url(#p80db261e64)" style="fill: #82b3ea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 95.76615 
+L 154.459023 95.76615 
+L 154.459023 120.8874 
+L 113.236682 120.8874 
+L 113.236682 95.76615 
+" clip-path="url(#p80db261e64)" style="fill: #5696de; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 95.76615 
+L 195.681365 95.76615 
+L 195.681365 120.8874 
+L 154.459023 120.8874 
+L 154.459023 95.76615 
+" clip-path="url(#p80db261e64)" style="fill: #2261ab; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 95.76615 
+L 236.903706 95.76615 
+L 236.903706 120.8874 
+L 195.681365 120.8874 
+L 195.681365 95.76615 
+" clip-path="url(#p80db261e64)" style="fill: #dae8f9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 95.76615 
+L 278.126047 95.76615 
+L 278.126047 120.8874 
+L 236.903706 120.8874 
+L 236.903706 95.76615 
+" clip-path="url(#p80db261e64)" style="fill: #e0ecfa; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 120.8874 
+L 72.014341 120.8874 
+L 72.014341 146.00865 
+L 30.792 146.00865 
+L 30.792 120.8874 
+" clip-path="url(#p80db261e64)" style="fill: #1d5aa2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 120.8874 
+L 113.236682 120.8874 
+L 113.236682 146.00865 
+L 72.014341 146.00865 
+L 72.014341 120.8874 
+" clip-path="url(#p80db261e64)" style="fill: #5090d8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 120.8874 
+L 154.459023 120.8874 
+L 154.459023 146.00865 
+L 113.236682 146.00865 
+L 113.236682 120.8874 
+" clip-path="url(#p80db261e64)" style="fill: #3776bf; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 120.8874 
+L 195.681365 120.8874 
+L 195.681365 146.00865 
+L 154.459023 146.00865 
+L 154.459023 120.8874 
+" clip-path="url(#p80db261e64)" style="fill: #1c589f; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 120.8874 
+L 236.903706 120.8874 
+L 236.903706 146.00865 
+L 195.681365 146.00865 
+L 195.681365 120.8874 
+" clip-path="url(#p80db261e64)" style="fill: #8dbaec; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 120.8874 
+L 278.126047 120.8874 
+L 278.126047 146.00865 
+L 236.903706 146.00865 
+L 236.903706 120.8874 
+" clip-path="url(#p80db261e64)" style="fill: #bed7f5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 146.00865 
+L 72.014341 146.00865 
+L 72.014341 171.1299 
+L 30.792 171.1299 
+L 30.792 146.00865 
+" clip-path="url(#p80db261e64)" style="fill: #1d59a1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 146.00865 
+L 113.236682 146.00865 
+L 113.236682 171.1299 
+L 72.014341 171.1299 
+L 72.014341 146.00865 
+" clip-path="url(#p80db261e64)" style="fill: #84b4ea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 146.00865 
+L 154.459023 146.00865 
+L 154.459023 171.1299 
+L 113.236682 171.1299 
+L 113.236682 146.00865 
+" clip-path="url(#p80db261e64)" style="fill: #4282ca; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 146.00865 
+L 195.681365 146.00865 
+L 195.681365 171.1299 
+L 154.459023 171.1299 
+L 154.459023 146.00865 
+" clip-path="url(#p80db261e64)" style="fill: #63a0e5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 146.00865 
+L 236.903706 146.00865 
+L 236.903706 171.1299 
+L 195.681365 171.1299 
+L 195.681365 146.00865 
+" clip-path="url(#p80db261e64)" style="fill: #c2daf6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 146.00865 
+L 278.126047 146.00865 
+L 278.126047 171.1299 
+L 236.903706 171.1299 
+L 236.903706 146.00865 
+" clip-path="url(#p80db261e64)" style="fill: #d2e3f8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 171.1299 
+L 72.014341 171.1299 
+L 72.014341 196.25115 
+L 30.792 196.25115 
+L 30.792 171.1299 
+" clip-path="url(#p80db261e64)" style="fill: #154482; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 171.1299 
+L 113.236682 171.1299 
+L 113.236682 196.25115 
+L 72.014341 196.25115 
+L 72.014341 171.1299 
+" clip-path="url(#p80db261e64)" style="fill: #c8ddf6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 171.1299 
+L 154.459023 171.1299 
+L 154.459023 196.25115 
+L 113.236682 196.25115 
+L 113.236682 171.1299 
+" clip-path="url(#p80db261e64)" style="fill: #1b5499; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 171.1299 
+L 195.681365 171.1299 
+L 195.681365 196.25115 
+L 154.459023 196.25115 
+L 154.459023 171.1299 
+" clip-path="url(#p80db261e64)" style="fill: #1e5ca5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 171.1299 
+L 236.903706 171.1299 
+L 236.903706 196.25115 
+L 195.681365 196.25115 
+L 195.681365 171.1299 
+" clip-path="url(#p80db261e64)" style="fill: #7cafe9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 171.1299 
+L 278.126047 171.1299 
+L 278.126047 196.25115 
+L 236.903706 196.25115 
+L 236.903706 171.1299 
+" clip-path="url(#p80db261e64)" style="fill: #4c8cd5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 196.25115 
+L 72.014341 196.25115 
+L 72.014341 221.3724 
+L 30.792 221.3724 
+L 30.792 196.25115 
+" clip-path="url(#p80db261e64)" style="fill: #154685; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 196.25115 
+L 113.236682 196.25115 
+L 113.236682 221.3724 
+L 72.014341 221.3724 
+L 72.014341 196.25115 
+" clip-path="url(#p80db261e64)" style="fill: #5292da; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 196.25115 
+L 154.459023 196.25115 
+L 154.459023 221.3724 
+L 113.236682 221.3724 
+L 113.236682 196.25115 
+" clip-path="url(#p80db261e64)" style="fill: #4c8cd5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 196.25115 
+L 195.681365 196.25115 
+L 195.681365 221.3724 
+L 154.459023 221.3724 
+L 154.459023 196.25115 
+" clip-path="url(#p80db261e64)" style="fill: #2665af; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 196.25115 
+L 236.903706 196.25115 
+L 236.903706 221.3724 
+L 195.681365 221.3724 
+L 195.681365 196.25115 
+" clip-path="url(#p80db261e64)" style="fill: #dae8f9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 196.25115 
+L 278.126047 196.25115 
+L 278.126047 221.3724 
+L 236.903706 221.3724 
+L 236.903706 196.25115 
+" clip-path="url(#p80db261e64)" style="fill: #d5e5f8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 221.3724 
+L 72.014341 221.3724 
+L 72.014341 246.49365 
+L 30.792 246.49365 
+L 30.792 221.3724 
+" clip-path="url(#p80db261e64)" style="fill: #164888; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 221.3724 
+L 113.236682 221.3724 
+L 113.236682 246.49365 
+L 72.014341 246.49365 
+L 72.014341 221.3724 
+" clip-path="url(#p80db261e64)" style="fill: #4685ce; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 221.3724 
+L 154.459023 221.3724 
+L 154.459023 246.49365 
+L 113.236682 246.49365 
+L 113.236682 221.3724 
+" clip-path="url(#p80db261e64)" style="fill: #5292da; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 221.3724 
+L 195.681365 221.3724 
+L 195.681365 246.49365 
+L 154.459023 246.49365 
+L 154.459023 221.3724 
+" clip-path="url(#p80db261e64)" style="fill: #133f7b; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 221.3724 
+L 236.903706 221.3724 
+L 236.903706 246.49365 
+L 195.681365 246.49365 
+L 195.681365 221.3724 
+" clip-path="url(#p80db261e64)" style="fill: #dae8f9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 221.3724 
+L 278.126047 221.3724 
+L 278.126047 246.49365 
+L 236.903706 246.49365 
+L 236.903706 221.3724 
+" clip-path="url(#p80db261e64)" style="fill: #e5effa; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 246.49365 
+L 72.014341 246.49365 
+L 72.014341 271.6149 
+L 30.792 271.6149 
+L 30.792 246.49365 
+" clip-path="url(#p80db261e64)" style="fill: #164787; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 246.49365 
+L 113.236682 246.49365 
+L 113.236682 271.6149 
+L 72.014341 271.6149 
+L 72.014341 246.49365 
+" clip-path="url(#p80db261e64)" style="fill: #90bbed; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 246.49365 
+L 154.459023 246.49365 
+L 154.459023 271.6149 
+L 113.236682 271.6149 
+L 113.236682 246.49365 
+" clip-path="url(#p80db261e64)" style="fill: #7eb0e9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 246.49365 
+L 195.681365 246.49365 
+L 195.681365 271.6149 
+L 154.459023 271.6149 
+L 154.459023 246.49365 
+" clip-path="url(#p80db261e64)" style="fill: #113c76; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 246.49365 
+L 236.903706 246.49365 
+L 236.903706 271.6149 
+L 195.681365 271.6149 
+L 195.681365 246.49365 
+" clip-path="url(#p80db261e64)" style="fill: #cee1f7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 246.49365 
+L 278.126047 246.49365 
+L 278.126047 271.6149 
+L 236.903706 271.6149 
+L 236.903706 246.49365 
+" clip-path="url(#p80db261e64)" style="fill: #e1ecfa; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 271.6149 
+L 72.014341 271.6149 
+L 72.014341 296.73615 
+L 30.792 296.73615 
+L 30.792 271.6149 
+" clip-path="url(#p80db261e64)" style="fill: #164989; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 271.6149 
+L 113.236682 271.6149 
+L 113.236682 296.73615 
+L 72.014341 296.73615 
+L 72.014341 271.6149 
+" clip-path="url(#p80db261e64)" style="fill: #3a79c2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 271.6149 
+L 154.459023 271.6149 
+L 154.459023 296.73615 
+L 113.236682 296.73615 
+L 113.236682 271.6149 
+" clip-path="url(#p80db261e64)" style="fill: #4282ca; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 271.6149 
+L 195.681365 271.6149 
+L 195.681365 296.73615 
+L 154.459023 296.73615 
+L 154.459023 271.6149 
+" clip-path="url(#p80db261e64)" style="fill: #154685; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 271.6149 
+L 236.903706 271.6149 
+L 236.903706 296.73615 
+L 195.681365 296.73615 
+L 195.681365 271.6149 
+" clip-path="url(#p80db261e64)" style="fill: #b3d1f3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 271.6149 
+L 278.126047 271.6149 
+L 278.126047 296.73615 
+L 236.903706 296.73615 
+L 236.903706 271.6149 
+" clip-path="url(#p80db261e64)" style="fill: #e1ecfa; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 296.73615 
+L 72.014341 296.73615 
+L 72.014341 321.8574 
+L 30.792 321.8574 
+L 30.792 296.73615 
+" clip-path="url(#p80db261e64)" style="fill: #0f366d; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 296.73615 
+L 113.236682 296.73615 
+L 113.236682 321.8574 
+L 72.014341 321.8574 
+L 72.014341 296.73615 
+" clip-path="url(#p80db261e64)" style="fill: #96bfee; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 296.73615 
+L 154.459023 296.73615 
+L 154.459023 321.8574 
+L 113.236682 321.8574 
+L 113.236682 296.73615 
+" clip-path="url(#p80db261e64)" style="fill: #4181ca; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 296.73615 
+L 195.681365 296.73615 
+L 195.681365 321.8574 
+L 154.459023 321.8574 
+L 154.459023 296.73615 
+" clip-path="url(#p80db261e64)" style="fill: #103a73; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 296.73615 
+L 236.903706 296.73615 
+L 236.903706 321.8574 
+L 195.681365 321.8574 
+L 195.681365 296.73615 
+" clip-path="url(#p80db261e64)" style="fill: #d2e3f8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 296.73615 
+L 278.126047 296.73615 
+L 278.126047 321.8574 
+L 236.903706 321.8574 
+L 236.903706 296.73615 
+" clip-path="url(#p80db261e64)" style="fill: #ddeaf9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 321.8574 
+L 72.014341 321.8574 
+L 72.014341 346.97865 
+L 30.792 346.97865 
+L 30.792 321.8574 
+" clip-path="url(#p80db261e64)" style="fill: #1d58a0; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 321.8574 
+L 113.236682 321.8574 
+L 113.236682 346.97865 
+L 72.014341 346.97865 
+L 72.014341 321.8574 
+" clip-path="url(#p80db261e64)" style="fill: #74abe8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 321.8574 
+L 154.459023 321.8574 
+L 154.459023 346.97865 
+L 113.236682 346.97865 
+L 113.236682 321.8574 
+" clip-path="url(#p80db261e64)" style="fill: #7fb1ea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 321.8574 
+L 195.681365 321.8574 
+L 195.681365 346.97865 
+L 154.459023 346.97865 
+L 154.459023 321.8574 
+" clip-path="url(#p80db261e64)" style="fill: #113c76; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 321.8574 
+L 236.903706 321.8574 
+L 236.903706 346.97865 
+L 195.681365 346.97865 
+L 195.681365 321.8574 
+" clip-path="url(#p80db261e64)" style="fill: #a6c9f1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 321.8574 
+L 278.126047 321.8574 
+L 278.126047 346.97865 
+L 236.903706 346.97865 
+L 236.903706 321.8574 
+" clip-path="url(#p80db261e64)" style="fill: #cfe1f7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 346.97865 
+L 72.014341 346.97865 
+L 72.014341 372.0999 
+L 30.792 372.0999 
+L 30.792 346.97865 
+" clip-path="url(#p80db261e64)" style="fill: #123e7a; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 346.97865 
+L 113.236682 346.97865 
+L 113.236682 372.0999 
+L 72.014341 372.0999 
+L 72.014341 346.97865 
+" clip-path="url(#p80db261e64)" style="fill: #93bded; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 346.97865 
+L 154.459023 346.97865 
+L 154.459023 372.0999 
+L 113.236682 372.0999 
+L 113.236682 346.97865 
+" clip-path="url(#p80db261e64)" style="fill: #bad5f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 346.97865 
+L 195.681365 346.97865 
+L 195.681365 372.0999 
+L 154.459023 372.0999 
+L 154.459023 346.97865 
+" clip-path="url(#p80db261e64)" style="fill: #13417d; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 346.97865 
+L 236.903706 346.97865 
+L 236.903706 372.0999 
+L 195.681365 372.0999 
+L 195.681365 346.97865 
+" clip-path="url(#p80db261e64)" style="fill: #d4e4f8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 346.97865 
+L 278.126047 346.97865 
+L 278.126047 372.0999 
+L 236.903706 372.0999 
+L 236.903706 346.97865 
+" clip-path="url(#p80db261e64)" style="fill: #cfe1f7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 372.0999 
+L 72.014341 372.0999 
+L 72.014341 397.22115 
+L 30.792 397.22115 
+L 30.792 372.0999 
+" clip-path="url(#p80db261e64)" style="fill: #3372bc; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 372.0999 
+L 113.236682 372.0999 
+L 113.236682 397.22115 
+L 72.014341 397.22115 
+L 72.014341 372.0999 
+" clip-path="url(#p80db261e64)" style="fill: #5595dd; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 372.0999 
+L 154.459023 372.0999 
+L 154.459023 397.22115 
+L 113.236682 397.22115 
+L 113.236682 372.0999 
+" clip-path="url(#p80db261e64)" style="fill: #68a3e5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 372.0999 
+L 195.681365 372.0999 
+L 195.681365 397.22115 
+L 154.459023 397.22115 
+L 154.459023 372.0999 
+" clip-path="url(#p80db261e64)" style="fill: #113c76; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 372.0999 
+L 236.903706 372.0999 
+L 236.903706 397.22115 
+L 195.681365 397.22115 
+L 195.681365 372.0999 
+" clip-path="url(#p80db261e64)" style="fill: #c9def7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 372.0999 
+L 278.126047 372.0999 
+L 278.126047 397.22115 
+L 236.903706 397.22115 
+L 236.903706 372.0999 
+" clip-path="url(#p80db261e64)" style="fill: #d9e7f9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 30.792 397.22115 
+L 72.014341 397.22115 
+L 72.014341 422.3424 
+L 30.792 422.3424 
+L 30.792 397.22115 
+" clip-path="url(#p80db261e64)" style="fill: #82b3ea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 72.014341 397.22115 
+L 113.236682 397.22115 
+L 113.236682 422.3424 
+L 72.014341 422.3424 
+L 72.014341 397.22115 
+" clip-path="url(#p80db261e64)" style="fill: #5595dd; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 113.236682 397.22115 
+L 154.459023 397.22115 
+L 154.459023 422.3424 
+L 113.236682 422.3424 
+L 113.236682 397.22115 
+" clip-path="url(#p80db261e64)" style="fill: #7baee9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 154.459023 397.22115 
+L 195.681365 397.22115 
+L 195.681365 422.3424 
+L 154.459023 422.3424 
+L 154.459023 397.22115 
+" clip-path="url(#p80db261e64)" style="fill: #1a5297; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 195.681365 397.22115 
+L 236.903706 397.22115 
+L 236.903706 422.3424 
+L 195.681365 422.3424 
+L 195.681365 397.22115 
+" clip-path="url(#p80db261e64)" style="fill: #b5d2f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 236.903706 397.22115 
+L 278.126047 397.22115 
+L 278.126047 422.3424 
+L 236.903706 422.3424 
+L 236.903706 397.22115 
+" clip-path="url(#p80db261e64)" style="fill: #e0ecfa; stroke: #ffffff; stroke-width: 0.95"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #52514e" x="51.403171" y="433.4944" transform="rotate(-0 51.403171 433.4944)">Punctuation</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(78.149887 433.4944)">Function</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(84.173012 442.6144)">word</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(122.223478 433.4944)">Named</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(124.220353 442.6144)">entity</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #52514e" x="175.070194" y="433.4944" transform="rotate(-0 175.070194 433.4944)">Numeric</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(201.261285 433.4944)">Syntactic</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(208.50066 442.6144)">head</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(244.263001 433.4944)">Content</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(249.062376 442.6144)">word</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 8.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="154.459023" y="458.4496" transform="rotate(-0 154.459023 458.4496)">Linguistic category</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="36.539025" transform="rotate(-0 26.792 36.539025)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="61.660275" transform="rotate(-0 26.792 61.660275)">1</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="86.781525" transform="rotate(-0 26.792 86.781525)">2</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="111.902775" transform="rotate(-0 26.792 111.902775)">3</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="137.024025" transform="rotate(-0 26.792 137.024025)">4</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="162.145275" transform="rotate(-0 26.792 162.145275)">5</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="187.266525" transform="rotate(-0 26.792 187.266525)">6</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="212.387775" transform="rotate(-0 26.792 212.387775)">7</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="237.509025" transform="rotate(-0 26.792 237.509025)">8</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="262.630275" transform="rotate(-0 26.792 262.630275)">9</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_17"/>
+     <g id="text_18">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="287.751525" transform="rotate(-0 26.792 287.751525)">10</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_18"/>
+     <g id="text_19">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="312.872775" transform="rotate(-0 26.792 312.872775)">11</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_19"/>
+     <g id="text_20">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="337.994025" transform="rotate(-0 26.792 337.994025)">12</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_20"/>
+     <g id="text_21">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="363.115275" transform="rotate(-0 26.792 363.115275)">13</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_21"/>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="388.236525" transform="rotate(-0 26.792 388.236525)">14</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_22"/>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="26.792" y="413.357775" transform="rotate(-0 26.792 413.357775)">15</text>
+     </g>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 8.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="12.1872" y="221.3724" transform="rotate(-90 12.1872 221.3724)">OLMoE layer (depth)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 30.792 422.3424 
+L 30.792 20.4024 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 278.126047 422.3424 
+L 278.126047 20.4024 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 30.792 422.3424 
+L 278.126047 422.3424 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 30.792 20.4024 
+L 278.126047 20.4024 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="35.490225" transform="rotate(-0 51.403171 35.490225)">5.7</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="92.625512" y="35.490225" transform="rotate(-0 92.625512 35.490225)">6.9</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="35.490225" transform="rotate(-0 133.847853 35.490225)">4.1</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="175.070194" y="35.490225" transform="rotate(-0 175.070194 35.490225)">5.1</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="35.490225" transform="rotate(-0 216.292535 35.490225)">5.2</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="35.490225" transform="rotate(-0 257.514876 35.490225)">5.5</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="60.611475" transform="rotate(-0 51.403171 60.611475)">6.7</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="60.611475" transform="rotate(-0 92.625512 60.611475)">2.8</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="60.611475" transform="rotate(-0 133.847853 60.611475)">3.2</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="60.611475" transform="rotate(-0 175.070194 60.611475)">6.0</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="60.611475" transform="rotate(-0 216.292535 60.611475)">3.7</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="60.611475" transform="rotate(-0 257.514876 60.611475)">3.7</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="85.732725" transform="rotate(-0 51.403171 85.732725)">7.5</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="85.732725" transform="rotate(-0 92.625512 85.732725)">4.1</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="85.732725" transform="rotate(-0 133.847853 85.732725)">5.2</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="175.070194" y="85.732725" transform="rotate(-0 175.070194 85.732725)">5.2</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="85.732725" transform="rotate(-0 216.292535 85.732725)">3.1</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="85.732725" transform="rotate(-0 257.514876 85.732725)">3.5</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="110.853975" transform="rotate(-0 51.403171 110.853975)">8.0</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="110.853975" transform="rotate(-0 92.625512 110.853975)">4.8</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="110.853975" transform="rotate(-0 133.847853 110.853975)">5.5</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="110.853975" transform="rotate(-0 175.070194 110.853975)">6.7</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="110.853975" transform="rotate(-0 216.292535 110.853975)">3.2</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="110.853975" transform="rotate(-0 257.514876 110.853975)">3.0</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="135.975225" transform="rotate(-0 51.403171 135.975225)">6.9</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="92.625512" y="135.975225" transform="rotate(-0 92.625512 135.975225)">5.6</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="133.847853" y="135.975225" transform="rotate(-0 133.847853 135.975225)">6.2</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="135.975225" transform="rotate(-0 175.070194 135.975225)">7.0</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="135.975225" transform="rotate(-0 216.292535 135.975225)">4.6</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="135.975225" transform="rotate(-0 257.514876 135.975225)">3.9</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="161.096475" transform="rotate(-0 51.403171 161.096475)">6.9</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="161.096475" transform="rotate(-0 92.625512 161.096475)">4.8</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="133.847853" y="161.096475" transform="rotate(-0 133.847853 161.096475)">5.9</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="175.070194" y="161.096475" transform="rotate(-0 175.070194 161.096475)">5.2</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="161.096475" transform="rotate(-0 216.292535 161.096475)">3.8</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="161.096475" transform="rotate(-0 257.514876 161.096475)">3.4</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="186.217725" transform="rotate(-0 51.403171 186.217725)">7.5</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="186.217725" transform="rotate(-0 92.625512 186.217725)">3.6</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="133.847853" y="186.217725" transform="rotate(-0 133.847853 186.217725)">7.1</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="186.217725" transform="rotate(-0 175.070194 186.217725)">6.8</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="186.217725" transform="rotate(-0 216.292535 186.217725)">4.9</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="257.514876" y="186.217725" transform="rotate(-0 257.514876 186.217725)">5.7</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="211.338975" transform="rotate(-0 51.403171 211.338975)">7.5</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="92.625512" y="211.338975" transform="rotate(-0 92.625512 211.338975)">5.6</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="133.847853" y="211.338975" transform="rotate(-0 133.847853 211.338975)">5.7</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="211.338975" transform="rotate(-0 175.070194 211.338975)">6.6</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="211.338975" transform="rotate(-0 216.292535 211.338975)">3.2</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="211.338975" transform="rotate(-0 257.514876 211.338975)">3.3</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="236.460225" transform="rotate(-0 51.403171 236.460225)">7.4</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="92.625512" y="236.460225" transform="rotate(-0 92.625512 236.460225)">5.9</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="133.847853" y="236.460225" transform="rotate(-0 133.847853 236.460225)">5.6</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="236.460225" transform="rotate(-0 175.070194 236.460225)">7.7</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="236.460225" transform="rotate(-0 216.292535 236.460225)">3.2</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="236.460225" transform="rotate(-0 257.514876 236.460225)">2.9</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="261.581475" transform="rotate(-0 51.403171 261.581475)">7.4</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="261.581475" transform="rotate(-0 92.625512 261.581475)">4.6</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="261.581475" transform="rotate(-0 133.847853 261.581475)">4.9</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="261.581475" transform="rotate(-0 175.070194 261.581475)">7.8</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="261.581475" transform="rotate(-0 216.292535 261.581475)">3.5</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="261.581475" transform="rotate(-0 257.514876 261.581475)">3.0</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="286.702725" transform="rotate(-0 51.403171 286.702725)">7.4</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="92.625512" y="286.702725" transform="rotate(-0 92.625512 286.702725)">6.1</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="133.847853" y="286.702725" transform="rotate(-0 133.847853 286.702725)">5.9</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="286.702725" transform="rotate(-0 175.070194 286.702725)">7.5</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="286.702725" transform="rotate(-0 216.292535 286.702725)">4.1</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="286.702725" transform="rotate(-0 257.514876 286.702725)">3.0</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="311.823975" transform="rotate(-0 51.403171 311.823975)">8.0</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="311.823975" transform="rotate(-0 92.625512 311.823975)">4.5</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="133.847853" y="311.823975" transform="rotate(-0 133.847853 311.823975)">6.0</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="311.823975" transform="rotate(-0 175.070194 311.823975)">7.9</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="311.823975" transform="rotate(-0 216.292535 311.823975)">3.4</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="311.823975" transform="rotate(-0 257.514876 311.823975)">3.1</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="336.945225" transform="rotate(-0 51.403171 336.945225)">7.0</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="336.945225" transform="rotate(-0 92.625512 336.945225)">5.0</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="336.945225" transform="rotate(-0 133.847853 336.945225)">4.8</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="336.945225" transform="rotate(-0 175.070194 336.945225)">7.8</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="336.945225" transform="rotate(-0 216.292535 336.945225)">4.3</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="336.945225" transform="rotate(-0 257.514876 336.945225)">3.5</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="362.066475" transform="rotate(-0 51.403171 362.066475)">7.7</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="362.066475" transform="rotate(-0 92.625512 362.066475)">4.5</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="362.066475" transform="rotate(-0 133.847853 362.066475)">4.0</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="362.066475" transform="rotate(-0 175.070194 362.066475)">7.7</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="362.066475" transform="rotate(-0 216.292535 362.066475)">3.3</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="362.066475" transform="rotate(-0 257.514876 362.066475)">3.5</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="51.403171" y="387.187725" transform="rotate(-0 51.403171 387.187725)">6.3</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="387.187725" transform="rotate(-0 92.625512 387.187725)">5.5</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="387.187725" transform="rotate(-0 133.847853 387.187725)">5.2</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="387.187725" transform="rotate(-0 175.070194 387.187725)">7.8</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="387.187725" transform="rotate(-0 216.292535 387.187725)">3.6</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="387.187725" transform="rotate(-0 257.514876 387.187725)">3.2</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="51.403171" y="412.308975" transform="rotate(-0 51.403171 412.308975)">4.8</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="92.625512" y="412.308975" transform="rotate(-0 92.625512 412.308975)">5.5</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="133.847853" y="412.308975" transform="rotate(-0 133.847853 412.308975)">4.9</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="175.070194" y="412.308975" transform="rotate(-0 175.070194 412.308975)">7.1</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="216.292535" y="412.308975" transform="rotate(-0 216.292535 412.308975)">4.1</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="257.514876" y="412.308975" transform="rotate(-0 257.514876 412.308975)">3.0</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 9.6px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #222220" x="30.792" y="12.9024" transform="rotate(-0 30.792 12.9024)">(a) Routing specialization</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 285.154291 422.3424 
+L 296.036989 422.3424 
+L 296.036989 20.4024 
+L 285.154291 20.4024 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAC0AAAaLCAYAAACWjyVTAAAIYElEQVR4nO3dMW4bQRBFwZUx97+sAyXGjs5gBY/4QNUJHjZo9AzJ5dff73/3GfPn0wG/IboiujIZfe7cwBt90qIroitncHhsPmnRFdGVyWgLU0V0RXRFdEV0RXRlMvrcwY1p8kmLroiuTEa7FquIroiuuGGqiK6IrkxGW5gqoiuiKxamiuiK6IroiuiK6MpktIWpIroiujIZ7YapIroiumJhqoiuiK5MRp/77M28ySctuiK6YmGqiK6IrkxGu2GqiK6IrkxGn8Ej4uaTFl0RXbEwVURXRFcmo12LVURXRFcsTBXRFdGVyWgLU0V0RXTFwlQRXRFdmYw+z+DGNPmkRVdEVyxMFdEV0ZXJaDdMFdEV0RULU0V0RXRlMtrCVBFdEV2ZjLblVURXRFcsTBXRFdEV0RXRFdGVyWgLU0V0RXRlMtrbNiuiK6IrFqaK6IroymS0j+QqoiuiKxamiuiK6IroiuiK6MpktIWpIroiujIZ7YapIroiumJhqoiuiK5MRluYKqIroiuT0ecOrnmTT1p0RXTFwlQRXRFdmYz2j8EV0RXRFQtTRXRFdGUy2ueIFdEV0RULU0V0RXRlMtrCVBFdEV2xMFVEV0RXJqMtTBXRFdEV0RXRFdGVyWhf+q6IroiuTEa7FquIroiuuGGqiK6IrkxGW5gqoiuiKxamiuiK6IroiuiK6MpktIWpIroiujIZ7YapIroiumJhqoiuiK5MRp87+O65ySctuiK6YmGqiK6IrkxGu2GqiK6IrnjTd0V0RXRlMtrCVBFdEV2ZjD7v4MybfNKiK6Ir3qRSEV0RXZmMtjBVRFdEV0yPiuiK6MpktC9eVURXRFfOOzg+Jp+06IroymS0hakiuiK64oapIroiujIZ7VsIFdEV0RULU0V0RXRlMtoNU0V0RXRlMtqWVxFdEV3x6rmK6IroymS0hakiuiK64oapIroiujIZ7ZvqFdEV0RXHrYroiujKZLQzYkV0RXTFwlQRXRFdmYz2O5eK6IroioWpIroiujIZ7YapIroiujIZ7VsIFdEV0RULU0V0RXRlMtq1WEV0RXTFwlQRXRFdmYx2w1QRXRFdsTBVRFdEVyaj3TBVRFdEV87r1XMN0RXRlcloZ8SK6IroiuNWRXRFdGUy2sJUEV0RXfGBfkV0RXRlMtrCVBFdEV2ZjHYtVhFdEV3x6rmK6IroymS0hakiuiK64oapIroiujIZbWGqiK6IrrhhqoiuiK5MRluYKqIroitumCqiK6Irk9EWporoiuiK37lURFdEVyajnREroiuiK5PR5/10wS9MPmnRFdEV30KoiK6IrkxGu1SviK6IrrhhqoiuiK5MRluYKqIroitumCqiK6Irk9EWporoiuiKG6aK6IroymS0b6pXRFdEVyxMFdEV0ZXJaDdMFdEV0RXToyK6IroyGe1bCBXRFdGVyWhbXkV0RXTFpXpFdEV0ZTLatxAqoiuiKxamiuiK6Mpk9BmceJtPWnRFdMVHchXRFdGVyWgjryK6IrpielREV0RXJqONvIroiuiK6VERXRFdmYw28iqiK6Irk9FGXkV0RXTF9KiIroiuTEYbeRXRFdEV06MiuiK6Mhlt5FVEV0RXTI+K6IroymS0dyFURFdEVyxMFdEV0ZXJaCOvIroiumJ6VERXRFcmo89j5DVEV0RXLEwV0RXRlcloI68iuiK6Mhlt5FVEV0RXTI+K6IroymS0kVcRXRFdOfcxPRKiK6Irk9EWporoiuiK6VERXRFdmYw28iqiK6IrXitQEV0RXZmMtjBVRFdEV0yPiuiK6MpktJFXEV0RXZmMNvIqoiuiK6ZHRXRFdGUy2siriK6Irnj1XEV0RXRlMtrCVBFdEV0xPSqiK6Irk9FGXkV0RXTF9KiIroiuTEYbeRXRFdEVPwyuiK6IrkxGW5gqoiuiK6ZHRXRFdGUy2siriK6IrkxGG3kV0RXRFdOjIroiujIZ7S+sKqIroisWporoiujKZLSRVxFdEV0xPSqiK6Irk9FGXkV0RXTFq+cqoiuiK5PRFqaK6IroiulREV0RXZmM9i6EiuiK6MpktC2vIroiumJ6VERXRFcmo428iuiK6IrpURFdEV2ZjDbyKqIroiumR0V0RXRlMtrIq4iuiK6YHhXRFdGVyWgjryK6Irrih8EV0RXRlclo7+qtiK6IrliYKqIroiuT0UZeRXRFdGUy2siriK6IrrhhqoiuiK5MRluYKqIroiumR0V0RXRlMtoZsSK6Irpynvt+uuG/TT5p0RXRlcloZ8SK6Iroil/JVURXRFcmo8/jhqkhuiK64rhVEV0RXZmMNvIqoiuiK5PRrsUqoiuiK26YKqIroiuT0c6IFdEV0RXHrYroiujKZLSFqSK6IrrihqkiuiK6Mhntp30V0RXRFTdMFdEV0ZXJaDdMFdEV0RU3TBXRFdGVyWhnxIroiujKZLQzYkV0RXTFGbEiuiK6MhntjFgRXRFdcdyqiK6IrkxGG3kV0RXRFTdMFdEV0ZXJaDdMFdEV0RW/kquIroiuTEa7YaqIroiu+L/xiuiK6MpktIWpIroiumJ6VERXRFcmo30kVxFdEV2ZjPbFq4roiuiKM2JFdEV0ZTLayKuIroiuuGGqiK6IrkxGu2GqiK6IrjhuVURXRFcmo8/1076G6IroiuNWRXRFdGUy2hmxIroiuuIjuYroiujKZLSFqSK6IroyGe1arCK6IrpiYaqIroiuTEa7FquIroiuWJgqoiuiK5PRbpgqoiuiK45bFdEV0ZXJaGfEiuiK6Io/wKuIroiuTEb7C6uK6IroiuNWRXRFdGUy2siriK6IrpgeFdEV0ZXJaDdMFdEV0ZXJaFteRXRFdOUHk4Uxwyrkt38AAAAASUVORK5CYII=" id="image4be3d67d16" transform="scale(1 -1) translate(0 -402)" x="285.12" y="-20.4" width="10.8" height="402"/>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_17">
+     <g id="line2d_23">
+      <defs>
+       <path id="m96fbfd0d3a" d="M 0 0 
+L 2.8 0 
+" style="stroke: #52514e; stroke-width: 0.65"/>
+      </defs>
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="296.036989" y="387.084505" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_122">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="302.336989" y="390.571105" transform="rotate(-0 302.336989 390.571105)">3</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="296.036989" y="316.568716" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_123">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="302.336989" y="320.055316" transform="rotate(-0 302.336989 320.055316)">4</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="296.036989" y="246.052926" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_124">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="302.336989" y="249.539526" transform="rotate(-0 302.336989 249.539526)">5</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="296.036989" y="175.537137" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_125">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="302.336989" y="179.023737" transform="rotate(-0 302.336989 179.023737)">6</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="296.036989" y="105.021347" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_126">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="302.336989" y="108.507947" transform="rotate(-0 302.336989 108.507947)">7</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="296.036989" y="34.505558" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_127">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="302.336989" y="37.992158" transform="rotate(-0 302.336989 37.992158)">8</text>
+     </g>
+    </g>
+    <g id="text_128">
+     <!-- Top expert activation rate $\div$ uniform ($k/N = 1/8$) -->
+     <g style="fill: #222220" transform="translate(320.384189 302.7124) rotate(-90)">
+      <text>
+       <tspan x="0" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">T</tspan>
+       <tspan x="4.953293" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">o</tspan>
+       <tspan x="9.134964" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">p</tspan>
+       <tspan x="13.441086" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220"> </tspan>
+       <tspan x="15.515335" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">e</tspan>
+       <tspan x="19.224075" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">x</tspan>
+       <tspan x="23.289597" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">p</tspan>
+       <tspan x="27.595718" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">e</tspan>
+       <tspan x="31.304459" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">r</tspan>
+       <tspan x="34.39093" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">t</tspan>
+       <tspan x="37.012772" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220"> </tspan>
+       <tspan x="39.087021" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">a</tspan>
+       <tspan x="42.878738" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">c</tspan>
+       <tspan x="46.42984" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">t</tspan>
+       <tspan x="49.051682" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">i</tspan>
+       <tspan x="51.300156" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">v</tspan>
+       <tspan x="55.423752" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">a</tspan>
+       <tspan x="59.215469" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">t</tspan>
+       <tspan x="61.837311" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">i</tspan>
+       <tspan x="64.085785" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">o</tspan>
+       <tspan x="68.267456" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">n</tspan>
+       <tspan x="72.76442" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220"> </tspan>
+       <tspan x="74.838669" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">r</tspan>
+       <tspan x="77.92514" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">a</tspan>
+       <tspan x="81.716858" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">t</tspan>
+       <tspan x="84.338699" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">e</tspan>
+       <tspan x="88.04744" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220"> </tspan>
+       <tspan x="94.801178" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220"> </tspan>
+       <tspan x="96.875427" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">u</tspan>
+       <tspan x="101.281113" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">n</tspan>
+       <tspan x="105.778076" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">i</tspan>
+       <tspan x="108.02655" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">f</tspan>
+       <tspan x="110.598618" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">o</tspan>
+       <tspan x="114.780289" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">r</tspan>
+       <tspan x="117.86676" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">m</tspan>
+       <tspan x="124.421371" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220"> </tspan>
+       <tspan x="126.495621" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">(</tspan>
+       <tspan x="160.099572" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">)</tspan>
+       <tspan x="90.121689" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">÷</tspan>
+       <tspan x="132.651978" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">/</tspan>
+       <tspan x="142.152615" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">=</tspan>
+       <tspan x="149.496041" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">1</tspan>
+       <tspan x="153.644524" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">/</tspan>
+       <tspan x="155.951088" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">8</tspan>
+       <tspan x="128.968124" y="-0.125" style="font-style: italic; font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">k</tspan>
+       <tspan x="134.958542" y="-0.125" style="font-style: italic; font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">N</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+   <g id="patch_8">
+    <path d="M 285.154291 422.3424 
+L 290.59564 422.3424 
+L 296.036989 422.3424 
+L 296.036989 20.4024 
+L 290.59564 20.4024 
+L 285.154291 20.4024 
+L 285.154291 422.3424 
+z
+" style="fill: none; stroke: #52514e; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_9">
+    <path d="M 379.347011 422.3424 
+L 626.681058 422.3424 
+L 626.681058 20.4024 
+L 379.347011 20.4024 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="QuadMesh_2">
+    <path d="M 379.347011 20.4024 
+L 420.569352 20.4024 
+L 420.569352 45.52365 
+L 379.347011 45.52365 
+L 379.347011 20.4024 
+" clip-path="url(#p1446fb6207)" style="fill: #f6f6f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 20.4024 
+L 461.791693 20.4024 
+L 461.791693 45.52365 
+L 420.569352 45.52365 
+L 420.569352 20.4024 
+" clip-path="url(#p1446fb6207)" style="fill: #f6dacd; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 20.4024 
+L 503.014034 20.4024 
+L 503.014034 45.52365 
+L 461.791693 45.52365 
+L 461.791693 20.4024 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e1d7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 20.4024 
+L 544.236375 20.4024 
+L 544.236375 45.52365 
+L 503.014034 45.52365 
+L 503.014034 20.4024 
+" clip-path="url(#p1446fb6207)" style="fill: #f8eee8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 20.4024 
+L 585.458717 20.4024 
+L 585.458717 45.52365 
+L 544.236375 45.52365 
+L 544.236375 20.4024 
+" clip-path="url(#p1446fb6207)" style="fill: #f8ece6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 20.4024 
+L 626.681058 20.4024 
+L 626.681058 45.52365 
+L 585.458717 45.52365 
+L 585.458717 20.4024 
+" clip-path="url(#p1446fb6207)" style="fill: #c1d6ec; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 45.52365 
+L 420.569352 45.52365 
+L 420.569352 70.6449 
+L 379.347011 70.6449 
+L 379.347011 45.52365 
+" clip-path="url(#p1446fb6207)" style="fill: #f8e9e1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 45.52365 
+L 461.791693 45.52365 
+L 461.791693 70.6449 
+L 420.569352 70.6449 
+L 420.569352 45.52365 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f7f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 45.52365 
+L 503.014034 45.52365 
+L 503.014034 70.6449 
+L 461.791693 70.6449 
+L 461.791693 45.52365 
+" clip-path="url(#p1446fb6207)" style="fill: #f8f7f5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 45.52365 
+L 544.236375 45.52365 
+L 544.236375 70.6449 
+L 503.014034 70.6449 
+L 503.014034 45.52365 
+" clip-path="url(#p1446fb6207)" style="fill: #bf3a16; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 45.52365 
+L 585.458717 45.52365 
+L 585.458717 70.6449 
+L 544.236375 70.6449 
+L 544.236375 45.52365 
+" clip-path="url(#p1446fb6207)" style="fill: #f8ece6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 45.52365 
+L 626.681058 45.52365 
+L 626.681058 70.6449 
+L 585.458717 70.6449 
+L 585.458717 45.52365 
+" clip-path="url(#p1446fb6207)" style="fill: #e2eaf1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 70.6449 
+L 420.569352 70.6449 
+L 420.569352 95.76615 
+L 379.347011 95.76615 
+L 379.347011 70.6449 
+" clip-path="url(#p1446fb6207)" style="fill: #dee7f1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 70.6449 
+L 461.791693 70.6449 
+L 461.791693 95.76615 
+L 420.569352 95.76615 
+L 420.569352 70.6449 
+" clip-path="url(#p1446fb6207)" style="fill: #f8ebe4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 70.6449 
+L 503.014034 70.6449 
+L 503.014034 95.76615 
+L 461.791693 95.76615 
+L 461.791693 70.6449 
+" clip-path="url(#p1446fb6207)" style="fill: #f4f5f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 70.6449 
+L 544.236375 70.6449 
+L 544.236375 95.76615 
+L 503.014034 95.76615 
+L 503.014034 70.6449 
+" clip-path="url(#p1446fb6207)" style="fill: #bdd3ec; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 70.6449 
+L 585.458717 70.6449 
+L 585.458717 95.76615 
+L 544.236375 95.76615 
+L 544.236375 70.6449 
+" clip-path="url(#p1446fb6207)" style="fill: #e4ebf2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 70.6449 
+L 626.681058 70.6449 
+L 626.681058 95.76615 
+L 585.458717 95.76615 
+L 585.458717 70.6449 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f3ee; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 95.76615 
+L 420.569352 95.76615 
+L 420.569352 120.8874 
+L 379.347011 120.8874 
+L 379.347011 95.76615 
+" clip-path="url(#p1446fb6207)" style="fill: #ee916e; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 95.76615 
+L 461.791693 95.76615 
+L 461.791693 120.8874 
+L 420.569352 120.8874 
+L 420.569352 95.76615 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f6f2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 95.76615 
+L 503.014034 95.76615 
+L 503.014034 120.8874 
+L 461.791693 120.8874 
+L 461.791693 95.76615 
+" clip-path="url(#p1446fb6207)" style="fill: #dce6f0; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 95.76615 
+L 544.236375 95.76615 
+L 544.236375 120.8874 
+L 503.014034 120.8874 
+L 503.014034 95.76615 
+" clip-path="url(#p1446fb6207)" style="fill: #f5c9b6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 95.76615 
+L 585.458717 95.76615 
+L 585.458717 120.8874 
+L 544.236375 120.8874 
+L 544.236375 95.76615 
+" clip-path="url(#p1446fb6207)" style="fill: #e2eaf1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 95.76615 
+L 626.681058 95.76615 
+L 626.681058 120.8874 
+L 585.458717 120.8874 
+L 585.458717 95.76615 
+" clip-path="url(#p1446fb6207)" style="fill: #f8efea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 120.8874 
+L 420.569352 120.8874 
+L 420.569352 146.00865 
+L 379.347011 146.00865 
+L 379.347011 120.8874 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f3ee; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 120.8874 
+L 461.791693 120.8874 
+L 461.791693 146.00865 
+L 420.569352 146.00865 
+L 420.569352 120.8874 
+" clip-path="url(#p1446fb6207)" style="fill: #f8eee8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 120.8874 
+L 503.014034 120.8874 
+L 503.014034 146.00865 
+L 461.791693 146.00865 
+L 461.791693 120.8874 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f3ee; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 120.8874 
+L 544.236375 120.8874 
+L 544.236375 146.00865 
+L 503.014034 146.00865 
+L 503.014034 120.8874 
+" clip-path="url(#p1446fb6207)" style="fill: #f8e8df; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 120.8874 
+L 585.458717 120.8874 
+L 585.458717 146.00865 
+L 544.236375 146.00865 
+L 544.236375 120.8874 
+" clip-path="url(#p1446fb6207)" style="fill: #f8f1ec; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 120.8874 
+L 626.681058 120.8874 
+L 626.681058 146.00865 
+L 585.458717 146.00865 
+L 585.458717 120.8874 
+" clip-path="url(#p1446fb6207)" style="fill: #c4d7ed; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 146.00865 
+L 420.569352 146.00865 
+L 420.569352 171.1299 
+L 379.347011 171.1299 
+L 379.347011 146.00865 
+" clip-path="url(#p1446fb6207)" style="fill: #f8f7f5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 146.00865 
+L 461.791693 146.00865 
+L 461.791693 171.1299 
+L 420.569352 171.1299 
+L 420.569352 146.00865 
+" clip-path="url(#p1446fb6207)" style="fill: #f6d2c3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 146.00865 
+L 503.014034 146.00865 
+L 503.014034 171.1299 
+L 461.791693 171.1299 
+L 461.791693 146.00865 
+" clip-path="url(#p1446fb6207)" style="fill: #f4f5f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 146.00865 
+L 544.236375 146.00865 
+L 544.236375 171.1299 
+L 503.014034 171.1299 
+L 503.014034 146.00865 
+" clip-path="url(#p1446fb6207)" style="fill: #cedeee; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 146.00865 
+L 585.458717 146.00865 
+L 585.458717 171.1299 
+L 544.236375 171.1299 
+L 544.236375 146.00865 
+" clip-path="url(#p1446fb6207)" style="fill: #ebeff3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 146.00865 
+L 626.681058 146.00865 
+L 626.681058 171.1299 
+L 585.458717 171.1299 
+L 585.458717 146.00865 
+" clip-path="url(#p1446fb6207)" style="fill: #f2aa8d; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 171.1299 
+L 420.569352 171.1299 
+L 420.569352 196.25115 
+L 379.347011 196.25115 
+L 379.347011 171.1299 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e0d5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 171.1299 
+L 461.791693 171.1299 
+L 461.791693 196.25115 
+L 420.569352 196.25115 
+L 420.569352 171.1299 
+" clip-path="url(#p1446fb6207)" style="fill: #f8f7f5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 171.1299 
+L 503.014034 171.1299 
+L 503.014034 196.25115 
+L 461.791693 196.25115 
+L 461.791693 171.1299 
+" clip-path="url(#p1446fb6207)" style="fill: #e0e9f1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 171.1299 
+L 544.236375 171.1299 
+L 544.236375 196.25115 
+L 503.014034 196.25115 
+L 503.014034 171.1299 
+" clip-path="url(#p1446fb6207)" style="fill: #f8f7f5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 171.1299 
+L 585.458717 171.1299 
+L 585.458717 196.25115 
+L 544.236375 196.25115 
+L 544.236375 171.1299 
+" clip-path="url(#p1446fb6207)" style="fill: #edf1f3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 171.1299 
+L 626.681058 171.1299 
+L 626.681058 196.25115 
+L 585.458717 196.25115 
+L 585.458717 171.1299 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e3d9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 196.25115 
+L 420.569352 196.25115 
+L 420.569352 221.3724 
+L 379.347011 221.3724 
+L 379.347011 196.25115 
+" clip-path="url(#p1446fb6207)" style="fill: #e9eef2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 196.25115 
+L 461.791693 196.25115 
+L 461.791693 221.3724 
+L 420.569352 221.3724 
+L 420.569352 196.25115 
+" clip-path="url(#p1446fb6207)" style="fill: #f5cab8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 196.25115 
+L 503.014034 196.25115 
+L 503.014034 221.3724 
+L 461.791693 221.3724 
+L 461.791693 196.25115 
+" clip-path="url(#p1446fb6207)" style="fill: #f7ddd1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 196.25115 
+L 544.236375 196.25115 
+L 544.236375 221.3724 
+L 503.014034 221.3724 
+L 503.014034 196.25115 
+" clip-path="url(#p1446fb6207)" style="fill: #f6dbcf; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 196.25115 
+L 585.458717 196.25115 
+L 585.458717 221.3724 
+L 544.236375 221.3724 
+L 544.236375 196.25115 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e6dd; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 196.25115 
+L 626.681058 196.25115 
+L 626.681058 221.3724 
+L 585.458717 221.3724 
+L 585.458717 196.25115 
+" clip-path="url(#p1446fb6207)" style="fill: #d7e3f0; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 221.3724 
+L 420.569352 221.3724 
+L 420.569352 246.49365 
+L 379.347011 246.49365 
+L 379.347011 221.3724 
+" clip-path="url(#p1446fb6207)" style="fill: #edf1f3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 221.3724 
+L 461.791693 221.3724 
+L 461.791693 246.49365 
+L 420.569352 246.49365 
+L 420.569352 221.3724 
+" clip-path="url(#p1446fb6207)" style="fill: #f6f6f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 221.3724 
+L 503.014034 221.3724 
+L 503.014034 246.49365 
+L 461.791693 246.49365 
+L 461.791693 221.3724 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f6f2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 221.3724 
+L 544.236375 221.3724 
+L 544.236375 246.49365 
+L 503.014034 246.49365 
+L 503.014034 221.3724 
+" clip-path="url(#p1446fb6207)" style="fill: #f7ded3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 221.3724 
+L 585.458717 221.3724 
+L 585.458717 246.49365 
+L 544.236375 246.49365 
+L 544.236375 221.3724 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f6f2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 221.3724 
+L 626.681058 221.3724 
+L 626.681058 246.49365 
+L 585.458717 246.49365 
+L 585.458717 221.3724 
+" clip-path="url(#p1446fb6207)" style="fill: #f8efea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 246.49365 
+L 420.569352 246.49365 
+L 420.569352 271.6149 
+L 379.347011 271.6149 
+L 379.347011 246.49365 
+" clip-path="url(#p1446fb6207)" style="fill: #f4c6b2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 246.49365 
+L 461.791693 246.49365 
+L 461.791693 271.6149 
+L 420.569352 271.6149 
+L 420.569352 246.49365 
+" clip-path="url(#p1446fb6207)" style="fill: #f7ddd1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 246.49365 
+L 503.014034 246.49365 
+L 503.014034 271.6149 
+L 461.791693 271.6149 
+L 461.791693 246.49365 
+" clip-path="url(#p1446fb6207)" style="fill: #e9eef2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 246.49365 
+L 544.236375 246.49365 
+L 544.236375 271.6149 
+L 503.014034 271.6149 
+L 503.014034 246.49365 
+" clip-path="url(#p1446fb6207)" style="fill: #a3c3e7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 246.49365 
+L 585.458717 246.49365 
+L 585.458717 271.6149 
+L 544.236375 271.6149 
+L 544.236375 246.49365 
+" clip-path="url(#p1446fb6207)" style="fill: #ebeff3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 246.49365 
+L 626.681058 246.49365 
+L 626.681058 271.6149 
+L 585.458717 271.6149 
+L 585.458717 246.49365 
+" clip-path="url(#p1446fb6207)" style="fill: #f6f6f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 271.6149 
+L 420.569352 271.6149 
+L 420.569352 296.73615 
+L 379.347011 296.73615 
+L 379.347011 271.6149 
+" clip-path="url(#p1446fb6207)" style="fill: #f8e8df; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 271.6149 
+L 461.791693 271.6149 
+L 461.791693 296.73615 
+L 420.569352 296.73615 
+L 420.569352 271.6149 
+" clip-path="url(#p1446fb6207)" style="fill: #f8f7f5; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 271.6149 
+L 503.014034 271.6149 
+L 503.014034 296.73615 
+L 461.791693 296.73615 
+L 461.791693 271.6149 
+" clip-path="url(#p1446fb6207)" style="fill: #f2ab8f; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 271.6149 
+L 544.236375 271.6149 
+L 544.236375 296.73615 
+L 503.014034 296.73615 
+L 503.014034 271.6149 
+" clip-path="url(#p1446fb6207)" style="fill: #f8ebe4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 271.6149 
+L 585.458717 271.6149 
+L 585.458717 296.73615 
+L 544.236375 296.73615 
+L 544.236375 271.6149 
+" clip-path="url(#p1446fb6207)" style="fill: #f7ddd1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 271.6149 
+L 626.681058 271.6149 
+L 626.681058 296.73615 
+L 585.458717 296.73615 
+L 585.458717 271.6149 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e3d9; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 296.73615 
+L 420.569352 296.73615 
+L 420.569352 321.8574 
+L 379.347011 321.8574 
+L 379.347011 296.73615 
+" clip-path="url(#p1446fb6207)" style="fill: #376cae; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 296.73615 
+L 461.791693 296.73615 
+L 461.791693 321.8574 
+L 420.569352 321.8574 
+L 420.569352 296.73615 
+" clip-path="url(#p1446fb6207)" style="fill: #f8e8df; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 296.73615 
+L 503.014034 296.73615 
+L 503.014034 321.8574 
+L 461.791693 321.8574 
+L 461.791693 296.73615 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e6dd; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 296.73615 
+L 544.236375 296.73615 
+L 544.236375 321.8574 
+L 503.014034 321.8574 
+L 503.014034 296.73615 
+" clip-path="url(#p1446fb6207)" style="fill: #f09a79; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 296.73615 
+L 585.458717 296.73615 
+L 585.458717 321.8574 
+L 544.236375 321.8574 
+L 544.236375 296.73615 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f3ee; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 296.73615 
+L 626.681058 296.73615 
+L 626.681058 321.8574 
+L 585.458717 321.8574 
+L 585.458717 296.73615 
+" clip-path="url(#p1446fb6207)" style="fill: #f8ece6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 321.8574 
+L 420.569352 321.8574 
+L 420.569352 346.97865 
+L 379.347011 346.97865 
+L 379.347011 321.8574 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f4f0; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 321.8574 
+L 461.791693 321.8574 
+L 461.791693 346.97865 
+L 420.569352 346.97865 
+L 420.569352 321.8574 
+" clip-path="url(#p1446fb6207)" style="fill: #f5ccba; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 321.8574 
+L 503.014034 321.8574 
+L 503.014034 346.97865 
+L 461.791693 346.97865 
+L 461.791693 321.8574 
+" clip-path="url(#p1446fb6207)" style="fill: #f8efea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 321.8574 
+L 544.236375 321.8574 
+L 544.236375 346.97865 
+L 503.014034 346.97865 
+L 503.014034 321.8574 
+" clip-path="url(#p1446fb6207)" style="fill: #d1dfef; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 321.8574 
+L 585.458717 321.8574 
+L 585.458717 346.97865 
+L 544.236375 346.97865 
+L 544.236375 321.8574 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e1d7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 321.8574 
+L 626.681058 321.8574 
+L 626.681058 346.97865 
+L 585.458717 346.97865 
+L 585.458717 321.8574 
+" clip-path="url(#p1446fb6207)" style="fill: #f6d8cb; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 346.97865 
+L 420.569352 346.97865 
+L 420.569352 372.0999 
+L 379.347011 372.0999 
+L 379.347011 346.97865 
+" clip-path="url(#p1446fb6207)" style="fill: #dee7f1; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 346.97865 
+L 461.791693 346.97865 
+L 461.791693 372.0999 
+L 420.569352 372.0999 
+L 420.569352 346.97865 
+" clip-path="url(#p1446fb6207)" style="fill: #f4bea8; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 346.97865 
+L 503.014034 346.97865 
+L 503.014034 372.0999 
+L 461.791693 372.0999 
+L 461.791693 346.97865 
+" clip-path="url(#p1446fb6207)" style="fill: #e4805c; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 346.97865 
+L 544.236375 346.97865 
+L 544.236375 372.0999 
+L 503.014034 372.0999 
+L 503.014034 346.97865 
+" clip-path="url(#p1446fb6207)" style="fill: #c6d9ed; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 346.97865 
+L 585.458717 346.97865 
+L 585.458717 372.0999 
+L 544.236375 372.0999 
+L 544.236375 346.97865 
+" clip-path="url(#p1446fb6207)" style="fill: #f6d5c7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 346.97865 
+L 626.681058 346.97865 
+L 626.681058 372.0999 
+L 585.458717 372.0999 
+L 585.458717 346.97865 
+" clip-path="url(#p1446fb6207)" style="fill: #f6f6f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 372.0999 
+L 420.569352 372.0999 
+L 420.569352 397.22115 
+L 379.347011 397.22115 
+L 379.347011 372.0999 
+" clip-path="url(#p1446fb6207)" style="fill: #c4d7ed; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 372.0999 
+L 461.791693 372.0999 
+L 461.791693 397.22115 
+L 420.569352 397.22115 
+L 420.569352 372.0999 
+" clip-path="url(#p1446fb6207)" style="fill: #f5c9b6; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 372.0999 
+L 503.014034 372.0999 
+L 503.014034 397.22115 
+L 461.791693 397.22115 
+L 461.791693 372.0999 
+" clip-path="url(#p1446fb6207)" style="fill: #f9f6f2; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 372.0999 
+L 544.236375 372.0999 
+L 544.236375 397.22115 
+L 503.014034 397.22115 
+L 503.014034 372.0999 
+" clip-path="url(#p1446fb6207)" style="fill: #f6d5c7; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 372.0999 
+L 585.458717 372.0999 
+L 585.458717 397.22115 
+L 544.236375 397.22115 
+L 544.236375 372.0999 
+" clip-path="url(#p1446fb6207)" style="fill: #f8efea; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 372.0999 
+L 626.681058 372.0999 
+L 626.681058 397.22115 
+L 585.458717 397.22115 
+L 585.458717 372.0999 
+" clip-path="url(#p1446fb6207)" style="fill: #f4f5f4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 379.347011 397.22115 
+L 420.569352 397.22115 
+L 420.569352 422.3424 
+L 379.347011 422.3424 
+L 379.347011 397.22115 
+" clip-path="url(#p1446fb6207)" style="fill: #f19f7f; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 420.569352 397.22115 
+L 461.791693 397.22115 
+L 461.791693 422.3424 
+L 420.569352 422.3424 
+L 420.569352 397.22115 
+" clip-path="url(#p1446fb6207)" style="fill: #f7e6dd; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 461.791693 397.22115 
+L 503.014034 397.22115 
+L 503.014034 422.3424 
+L 461.791693 422.3424 
+L 461.791693 397.22115 
+" clip-path="url(#p1446fb6207)" style="fill: #f6d2c3; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 503.014034 397.22115 
+L 544.236375 397.22115 
+L 544.236375 422.3424 
+L 503.014034 422.3424 
+L 503.014034 397.22115 
+" clip-path="url(#p1446fb6207)" style="fill: #f09877; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 544.236375 397.22115 
+L 585.458717 397.22115 
+L 585.458717 422.3424 
+L 544.236375 422.3424 
+L 544.236375 397.22115 
+" clip-path="url(#p1446fb6207)" style="fill: #f8ebe4; stroke: #ffffff; stroke-width: 0.95"/>
+    <path d="M 585.458717 397.22115 
+L 626.681058 397.22115 
+L 626.681058 422.3424 
+L 585.458717 422.3424 
+L 585.458717 397.22115 
+" clip-path="url(#p1446fb6207)" style="fill: #b9d1eb; stroke: #ffffff; stroke-width: 0.95"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_7">
+     <g id="line2d_29"/>
+     <g id="text_129">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #52514e" x="399.958181" y="433.4944" transform="rotate(-0 399.958181 433.4944)">Punctuation</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_30"/>
+     <g id="text_130">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(426.704898 433.4944)">Function</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(432.728023 442.6144)">word</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_31"/>
+     <g id="text_131">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(470.778489 433.4944)">Named</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(472.775364 442.6144)">entity</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_32"/>
+     <g id="text_132">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #52514e" x="523.625205" y="433.4944" transform="rotate(-0 523.625205 433.4944)">Numeric</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_33"/>
+     <g id="text_133">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(549.816296 433.4944)">Syntactic</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(557.055671 442.6144)">head</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_34"/>
+     <g id="text_134">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(592.818012 433.4944)">Content</text>
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; fill: #52514e" transform="translate(597.617387 442.6144)">word</text>
+     </g>
+    </g>
+    <g id="text_135">
+     <text style="font-size: 8.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="503.014034" y="458.4496" transform="rotate(-0 503.014034 458.4496)">Linguistic category</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_23">
+     <g id="line2d_35"/>
+     <g id="text_136">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="36.539025" transform="rotate(-0 375.347011 36.539025)">0</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_36"/>
+     <g id="text_137">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="61.660275" transform="rotate(-0 375.347011 61.660275)">1</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_37"/>
+     <g id="text_138">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="86.781525" transform="rotate(-0 375.347011 86.781525)">2</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_38"/>
+     <g id="text_139">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="111.902775" transform="rotate(-0 375.347011 111.902775)">3</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_39"/>
+     <g id="text_140">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="137.024025" transform="rotate(-0 375.347011 137.024025)">4</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_40"/>
+     <g id="text_141">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="162.145275" transform="rotate(-0 375.347011 162.145275)">5</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_41"/>
+     <g id="text_142">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="187.266525" transform="rotate(-0 375.347011 187.266525)">6</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_42"/>
+     <g id="text_143">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="212.387775" transform="rotate(-0 375.347011 212.387775)">7</text>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_43"/>
+     <g id="text_144">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="237.509025" transform="rotate(-0 375.347011 237.509025)">8</text>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_44"/>
+     <g id="text_145">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="262.630275" transform="rotate(-0 375.347011 262.630275)">9</text>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_45"/>
+     <g id="text_146">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="287.751525" transform="rotate(-0 375.347011 287.751525)">10</text>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_46"/>
+     <g id="text_147">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="312.872775" transform="rotate(-0 375.347011 312.872775)">11</text>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_47"/>
+     <g id="text_148">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="337.994025" transform="rotate(-0 375.347011 337.994025)">12</text>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_48"/>
+     <g id="text_149">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="363.115275" transform="rotate(-0 375.347011 363.115275)">13</text>
+     </g>
+    </g>
+    <g id="ytick_37">
+     <g id="line2d_49"/>
+     <g id="text_150">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="388.236525" transform="rotate(-0 375.347011 388.236525)">14</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_50"/>
+     <g id="text_151">
+      <text style="font-size: 8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: end; fill: #52514e" x="375.347011" y="413.357775" transform="rotate(-0 375.347011 413.357775)">15</text>
+     </g>
+    </g>
+    <g id="text_152">
+     <text style="font-size: 8.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="360.742211" y="221.3724" transform="rotate(-90 360.742211 221.3724)">OLMoE layer (depth)</text>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 379.347011 422.3424 
+L 379.347011 20.4024 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 626.681058 422.3424 
+L 626.681058 20.4024 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 379.347011 422.3424 
+L 626.681058 422.3424 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 379.347011 20.4024 
+L 626.681058 20.4024 
+" style="fill: none; stroke: #b0aea7; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="35.360625" transform="rotate(-0 399.958181 35.360625)">-0.001</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="35.360625" transform="rotate(-0 441.180523 35.360625)">+0.021</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="35.360625" transform="rotate(-0 482.402864 35.360625)">+0.016</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="35.360625" transform="rotate(-0 523.625205 35.360625)">+0.007</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="35.360625" transform="rotate(-0 564.847546 35.360625)">+0.009</text>
+   </g>
+   <g id="text_158">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="35.360625" transform="rotate(-0 606.069887 35.360625)">-0.027</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="60.481875" transform="rotate(-0 399.958181 60.481875)">+0.011</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="60.481875" transform="rotate(-0 441.180523 60.481875)">0.000</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="60.481875" transform="rotate(-0 482.402864 60.481875)">-0.001</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="523.625205" y="60.481875" transform="rotate(-0 523.625205 60.481875)">+0.136</text>
+   </g>
+   <g id="text_163">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="60.481875" transform="rotate(-0 564.847546 60.481875)">+0.008</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="60.481875" transform="rotate(-0 606.069887 60.481875)">-0.011</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="85.603125" transform="rotate(-0 399.958181 85.603125)">-0.014</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="85.603125" transform="rotate(-0 441.180523 85.603125)">+0.009</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="85.603125" transform="rotate(-0 482.402864 85.603125)">-0.002</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="85.603125" transform="rotate(-0 523.625205 85.603125)">-0.030</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="85.603125" transform="rotate(-0 564.847546 85.603125)">-0.011</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="85.603125" transform="rotate(-0 606.069887 85.603125)">+0.004</text>
+   </g>
+   <g id="text_171">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="110.724375" transform="rotate(-0 399.958181 110.724375)">+0.072</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="110.724375" transform="rotate(-0 441.180523 110.724375)">+0.001</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="110.724375" transform="rotate(-0 482.402864 110.724375)">-0.014</text>
+   </g>
+   <g id="text_174">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="110.724375" transform="rotate(-0 523.625205 110.724375)">+0.033</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="110.724375" transform="rotate(-0 564.847546 110.724375)">-0.012</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="110.724375" transform="rotate(-0 606.069887 110.724375)">+0.006</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="135.845625" transform="rotate(-0 399.958181 135.845625)">+0.004</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="135.845625" transform="rotate(-0 441.180523 135.845625)">+0.007</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="135.845625" transform="rotate(-0 482.402864 135.845625)">+0.004</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="135.845625" transform="rotate(-0 523.625205 135.845625)">+0.011</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="135.845625" transform="rotate(-0 564.847546 135.845625)">+0.005</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="135.845625" transform="rotate(-0 606.069887 135.845625)">-0.027</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="160.966875" transform="rotate(-0 399.958181 160.966875)">0.000</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="160.966875" transform="rotate(-0 441.180523 160.966875)">+0.026</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="160.966875" transform="rotate(-0 482.402864 160.966875)">-0.002</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="160.966875" transform="rotate(-0 523.625205 160.966875)">-0.021</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="160.966875" transform="rotate(-0 564.847546 160.966875)">-0.007</text>
+   </g>
+   <g id="text_188">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="160.966875" transform="rotate(-0 606.069887 160.966875)">+0.055</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="186.088125" transform="rotate(-0 399.958181 186.088125)">+0.017</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="186.088125" transform="rotate(-0 441.180523 186.088125)">-0.001</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="186.088125" transform="rotate(-0 482.402864 186.088125)">-0.013</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="186.088125" transform="rotate(-0 523.625205 186.088125)">0.000</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="186.088125" transform="rotate(-0 564.847546 186.088125)">-0.006</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="186.088125" transform="rotate(-0 606.069887 186.088125)">+0.014</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="211.209375" transform="rotate(-0 399.958181 211.209375)">-0.009</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="211.209375" transform="rotate(-0 441.180523 211.209375)">+0.032</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="211.209375" transform="rotate(-0 482.402864 211.209375)">+0.019</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="211.209375" transform="rotate(-0 523.625205 211.209375)">+0.020</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="211.209375" transform="rotate(-0 564.847546 211.209375)">+0.013</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="211.209375" transform="rotate(-0 606.069887 211.209375)">-0.016</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="236.330625" transform="rotate(-0 399.958181 236.330625)">-0.006</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="236.330625" transform="rotate(-0 441.180523 236.330625)">-0.002</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="236.330625" transform="rotate(-0 482.402864 236.330625)">+0.001</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="236.330625" transform="rotate(-0 523.625205 236.330625)">+0.018</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="236.330625" transform="rotate(-0 564.847546 236.330625)">+0.001</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="236.330625" transform="rotate(-0 606.069887 236.330625)">+0.006</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="261.451875" transform="rotate(-0 399.958181 261.451875)">+0.035</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="261.451875" transform="rotate(-0 441.180523 261.451875)">+0.019</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="261.451875" transform="rotate(-0 482.402864 261.451875)">-0.008</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="261.451875" transform="rotate(-0 523.625205 261.451875)">-0.043</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="261.451875" transform="rotate(-0 564.847546 261.451875)">-0.007</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="261.451875" transform="rotate(-0 606.069887 261.451875)">-0.001</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="286.573125" transform="rotate(-0 399.958181 286.573125)">+0.011</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="286.573125" transform="rotate(-0 441.180523 286.573125)">0.000</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="286.573125" transform="rotate(-0 482.402864 286.573125)">+0.053</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="286.573125" transform="rotate(-0 523.625205 286.573125)">+0.010</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="286.573125" transform="rotate(-0 564.847546 286.573125)">+0.019</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="286.573125" transform="rotate(-0 606.069887 286.573125)">+0.014</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="399.958181" y="311.694375" transform="rotate(-0 399.958181 311.694375)">-0.112</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="311.694375" transform="rotate(-0 441.180523 311.694375)">+0.012</text>
+   </g>
+   <g id="text_221">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="311.694375" transform="rotate(-0 482.402864 311.694375)">+0.013</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="311.694375" transform="rotate(-0 523.625205 311.694375)">+0.065</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="311.694375" transform="rotate(-0 564.847546 311.694375)">+0.004</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="311.694375" transform="rotate(-0 606.069887 311.694375)">+0.008</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="336.815625" transform="rotate(-0 399.958181 336.815625)">+0.003</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="336.815625" transform="rotate(-0 441.180523 336.815625)">+0.031</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="336.815625" transform="rotate(-0 482.402864 336.815625)">+0.006</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="336.815625" transform="rotate(-0 523.625205 336.815625)">-0.020</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="336.815625" transform="rotate(-0 564.847546 336.815625)">+0.016</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="336.815625" transform="rotate(-0 606.069887 336.815625)">+0.022</text>
+   </g>
+   <g id="text_231">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="361.936875" transform="rotate(-0 399.958181 361.936875)">-0.014</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="361.936875" transform="rotate(-0 441.180523 361.936875)">+0.040</text>
+   </g>
+   <g id="text_233">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="482.402864" y="361.936875" transform="rotate(-0 482.402864 361.936875)">+0.085</text>
+   </g>
+   <g id="text_234">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="361.936875" transform="rotate(-0 523.625205 361.936875)">-0.025</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="361.936875" transform="rotate(-0 564.847546 361.936875)">+0.024</text>
+   </g>
+   <g id="text_236">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="361.936875" transform="rotate(-0 606.069887 361.936875)">-0.001</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="387.058125" transform="rotate(-0 399.958181 387.058125)">-0.027</text>
+   </g>
+   <g id="text_238">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="387.058125" transform="rotate(-0 441.180523 387.058125)">+0.033</text>
+   </g>
+   <g id="text_239">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="387.058125" transform="rotate(-0 482.402864 387.058125)">+0.001</text>
+   </g>
+   <g id="text_240">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="387.058125" transform="rotate(-0 523.625205 387.058125)">+0.024</text>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="387.058125" transform="rotate(-0 564.847546 387.058125)">+0.006</text>
+   </g>
+   <g id="text_242">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="387.058125" transform="rotate(-0 606.069887 387.058125)">-0.003</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="399.958181" y="412.179375" transform="rotate(-0 399.958181 412.179375)">+0.062</text>
+   </g>
+   <g id="text_244">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="441.180523" y="412.179375" transform="rotate(-0 441.180523 412.179375)">+0.012</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="482.402864" y="412.179375" transform="rotate(-0 482.402864 412.179375)">+0.027</text>
+   </g>
+   <g id="text_246">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="523.625205" y="412.179375" transform="rotate(-0 523.625205 412.179375)">+0.067</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="564.847546" y="412.179375" transform="rotate(-0 564.847546 412.179375)">+0.009</text>
+   </g>
+   <g id="text_248">
+    <text style="font-size: 7.4px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: middle; fill: #222220" x="606.069887" y="412.179375" transform="rotate(-0 606.069887 412.179375)">-0.032</text>
+   </g>
+   <g id="text_249">
+    <text style="font-size: 9.6px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #222220" x="379.347011" y="12.9024" transform="rotate(-0 379.347011 12.9024)">(b) Causal ablation effect</text>
+   </g>
+   <g id="line2d_51">
+    <path d="M 538.671359 50.924719 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #1f77b4; stroke-width: 1.7; stroke-linecap: square"/>
+    <defs>
+     <path id="ma71b9d222a" d="M -0 1.75 
+L 1.75 -1.75 
+L -1.75 -1.75 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#ma71b9d222a" x="538.671359" y="50.924719" style="fill: #ffffff; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_52">
+    <path d="M 415.004336 101.167219 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.7; stroke-linecap: square"/>
+    <defs>
+     <path id="me7a0a2ea25" d="M -0 1.75 
+L 1.75 -1.75 
+L -1.75 -1.75 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="415.004336" y="101.167219" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_53">
+    <path d="M 538.671359 101.167219 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #2ca02c; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="538.671359" y="101.167219" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_54">
+    <path d="M 456.226677 151.409719 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #d62728; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="456.226677" y="151.409719" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_55">
+    <path d="M 456.226677 201.652219 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #9467bd; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="456.226677" y="201.652219" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_56">
+    <path d="M 415.004336 251.894719 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #8c564b; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="415.004336" y="251.894719" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_57">
+    <path d="M 497.449018 277.015969 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #e377c2; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="497.449018" y="277.015969" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_58">
+    <path d="M 497.449018 302.137219 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #7f7f7f; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="497.449018" y="302.137219" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_59">
+    <path d="M 456.226677 327.258469 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #bcbd22; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="456.226677" y="327.258469" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_60">
+    <path d="M 497.449018 327.258469 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #17becf; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="497.449018" y="327.258469" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_61">
+    <path d="M 579.8937 327.258469 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #1f77b4; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="579.8937" y="327.258469" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_62">
+    <path d="M 497.449018 352.379719 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#ma71b9d222a" x="497.449018" y="352.379719" style="fill: #ffffff; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_63">
+    <path d="M 456.226677 377.500969 
+" clip-path="url(#p1446fb6207)" style="fill: none; stroke: #2ca02c; stroke-width: 1.7; stroke-linecap: square"/>
+    <g clip-path="url(#p1446fb6207)">
+     <use xlink:href="#me7a0a2ea25" x="456.226677" y="377.500969" style="fill: #222220; stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_14">
+    <path d="M 633.709302 422.3424 
+L 644.592 422.3424 
+L 644.592 20.4024 
+L 633.709302 20.4024 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAC4AAAaLCAYAAAB9uJ5QAAAIj0lEQVR4nO3cwY3jSBBFQZJdLqxVa90YPM3xQYcnfCDCggceiMxiSfd///95r0HPtwM+JbwmvDYbfu77/nbDR2afuPCa8Np5Hm+VlPCa8Nps+LnvzfbN6kt4T3htNtx0WBNeE15zklUTXhNemw33OqwJrwmvnefZbN+svoT3hNdmww1ZNeE14bXzeKu0hNeE12bDz+1zYUt4TXjN6lYTXhNemw13sF8TXhNeM2TVhNeE12bDHezXhNeE15yP14TXhNdmw/3Yuia8Jrw2G27nrAmvCa/ZOWvCa8Jrs+GGrJrwmvCaIasmvCa8NhvuYL8mvCa8ZnWrCa8Jr82G2zlrwmvCa4asmvCa8Nps+Ln92LolvCa85sfWNeE14bXZcDtnTXhNeG023MF+TXhNeM3OWRNeE16bDT+PK6ot4TXhNatbTXhNeG023MF+TXhNeM2QVRNeE16bDfdj65rwmvCa1a0mvCa8Nhtu56wJrwmvGbJqwmvCa7PhrqjWhNeE1/yFQ014TXhtNtzOWRNeE16bDXewXxNeE14zZNWE14TXZsNdUa0JrwmvWd1qwmvCa7Phds6a8JrwmjtZNeE14bXZ8PO4TNYSXhNeM2TVhNeE12bDHezXhNeE15yP14TXhNdmw+2cNeE14bXZcAf7NeE14TVDVk14TXhtNtzBfk14TXjNwX5NeE14bTbcj61rwmvCa+exurWE14TXZsMd7NeE14TXvFVqwmvCa7Phds6a8JrwmvPxmvCa8NpsuCGrJrwmvOYkqya8Jrw2G+6Kak14TXhtNvyM/tZ694kLrwmvGbJqwmvCa7PhZ/Rcf/eJC68Jr1ndasJrwmuz4XbOmvCa8Nr52Xyp7D5x4TXhtdlwV1RrwmvCa87Ha8Jrwmuz4V6HNeE14TWrW014TXhtNtzBfk14TXhtNtzOWRNeE16zc9aE14TXZsMNWTXhNeE1b5Wa8Jrw2my4nbMmvCa85nNhTXhNeG023M5ZE14TXrO61YTXhNdmww1ZNeE14TVvlZrwmvDabPj5GX0fzj5x4TXhtdlw02FNeE14zVulJrwmvDYb7jtnTXhNeM2QVRNeE16bDfc6rAmvCa/5XFgTXhNemw03ZNWE14TXvFVqwmvCa7PhPhfWhNeE1wxZNeE14bXZcK/DmvCa8JrPhTXhNeG12XBDVk14TXhtNvw89+b7cPaJC68Jr51nNH00W3hPeG023M5ZE14TXjs/VreW8Jrw2my4nbMmvCa8ZnWrCa8Jr82G+1xYE14TXrO61YTXhNdmw+2cNeE14TWfC2vCa8Jrs+F2zprwmvDabLidsya8Jrzmc2FNeE14bTbczlkTXhNeOz+bM9buExdeE16bDbdz1oTXhNesbjXhNeG12XCfC2vCa8JrVrea8Jrw2my4nbMmvCa85nNhTXhNeG023M5ZE14TXrO61YTXhNdmw30urAmvCa/Nhts5a8JrwmvnZzR9NFt4T3htNtzOWRNeE16zutWE14TXZsPPfb3fbvjI7BMXXhNeO9f7++2Gj8w+ceE14bXZ8HP9eh2mhNeE1wxZNeE14bXZ8PMaslrCa8JrVrea8Jrw2my4nbMmvCa8NhtuOqwJrwmvGbJqwmvCa7Ph5/r9++2Gj8w+ceE14TVDVk14TXhtNtztiZrwmvCaIasmvCa8Nhvuc2FNeE14zVulJrwmvDYbbuesCa8JrxmyasJrwmuz4YasmvCa8JpLCDXhNeG12XBDVk14TXhtNtwRXE14TXjNkFUTXhNemw03ZNWE14TXDFk14TXhtdlwQ1ZNeE14ze2JmvCa8NpsuJ2zJrwmvObPSGvCa8Jrs+GGrJrwmvCa8/Ga8Jrw2my4IasmvCa8NhtuOqwJrwmvndeQ1RJeE16bDTdk1YTXhNe8VWrCa8Jrs+EO9mvCa8Jrhqya8Jrw2my4IasmvCa8ZsiqCa8Jr82Guz1RE14TXjNk1YTXhNdmw51k1YTXhNcMWTXhNeG12XCvw5rwmvDabLidsya8JrxmyKoJrwmvzYaf9/Wn0inhNeE1Q1ZNeE14bTbcSVZNeE14zZBVE14TXpsNN2TVhNeE1wxZNeE14bXZcK/DmvCa8Jq/cKgJrwmvzYYbsmrCa8Jrs+EO9mvCa8Jrhqya8Jrw2my4IasmvCa8ZsiqCa8Jr82GG7JqwmvCa+c1ZLWE14TXZsPtnDXhNeE1q1tNeE14bTbckFUTXhNe8zugmvCa8NpsuCGrJrwmvHbe9/12w0dmn7jwmvDabLjXYU14TXhtNtxlsprwmvCaIasmvCa8NhvuYL8mvCa8ZsiqCa8Jr82GO8mqCa8JrxmyasJrwmuz4U6yasJrwmuGrJrwmvDabLifRdaE14TXzvtryEoJrwmvzYYbsmrCa8Jrs+HnMh22hNeE1xzs14TXhNdmw11RrQmvCa8ZsmrCa8Jrs+GuqNaE14TXDFk14TXhtdlwtydqwmvCa66o1oTXhNdmww1ZNeE14TU3PWvCa8Jrs+GGrJrwmvDabLgjuJrwmvCa2xM14TXhtdlwO2dNeE14zcF+TXhNeG023JBVE14TXnM+XhNeE16bDTdk1YTXhNecZNWE14TXZsMNWTXhNeE1J1k14TXhtdlwQ1ZNeE14zcX3mvCa8NpsuP9mrgmvCa/NhpsOa8JrwmsO9mvCa8Jrs+EO9mvCa8Jrhqya8Jrw2mz4uQxZLeE14TVDVk14TXhtNtxJVk14TXjNJYSa8Jrw2my4K6o14TXhNUNWTXhNeG02/LyGrJbwmvDabLjpsCa8Jrzm9kRNeE14bTbcFdWa8JrwmiGrJrwmvDYb7opqTXhNeM35eE14TXhtNtztiZrwmvDauQxZLeE14bXZcENWTXhNeM1JVk14TXhtNtyQVRNeE15zklUTXhNemw03ZNWE14TXZsMdwdWE14TX/gHbXUsuyGGj/AAAAABJRU5ErkJggg==" id="image93da5fe6ea" transform="scale(1 -1) translate(0 -402)" x="633.6" y="-20.4" width="11.04" height="402"/>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_39">
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="644.592" y="367.002835" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_250">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="650.892" y="370.489435" transform="rotate(-0 650.892 370.489435)">−0.10</text>
+     </g>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_65">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="644.592" y="294.187617" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_251">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="650.892" y="297.674217" transform="rotate(-0 650.892 297.674217)">−0.05</text>
+     </g>
+    </g>
+    <g id="ytick_41">
+     <g id="line2d_66">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="644.592" y="221.3724" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_252">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="650.892" y="224.859" transform="rotate(-0 650.892 224.859)">0.00</text>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_67">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="644.592" y="148.557183" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_253">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="650.892" y="152.043783" transform="rotate(-0 650.892 152.043783)">0.05</text>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="line2d_68">
+      <g>
+       <use xlink:href="#m96fbfd0d3a" x="644.592" y="75.741965" style="fill: #52514e; stroke: #52514e; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_254">
+      <text style="font-size: 7.8px; font-family: 'Linux Libertine O', 'DejaVu Serif', serif; text-anchor: start; fill: #52514e" x="650.892" y="79.228565" transform="rotate(-0 650.892 79.228565)">0.10</text>
+     </g>
+    </g>
+    <g id="text_255">
+     <!-- $\Delta\mathcal{L}_{\mathrm{pref}} - \Delta\mathcal{L}_{\mathrm{ctrl}}$ (nats) -->
+     <g style="fill: #222220" transform="translate(682.1992 257.2699) rotate(-90)">
+      <text>
+       <tspan x="0" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">Δ</tspan>
+       <tspan x="23.255131" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">−</tspan>
+       <tspan x="30.598557" y="-0.125" style="font-size: 8.3px; font-family: 'STIXGeneral'; fill: #222220">Δ</tspan>
+       <tspan x="5.990417" y="-0.125" style="font-style: italic; font-size: 8.3px; font-family: 'STIXNonUnicode'; fill: #222220"></tspan>
+       <tspan x="36.588974" y="-0.125" style="font-style: italic; font-size: 8.3px; font-family: 'STIXNonUnicode'; fill: #222220"></tspan>
+       <tspan x="11.870944" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">p</tspan>
+       <tspan x="14.774882" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">r</tspan>
+       <tspan x="16.708908" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">e</tspan>
+       <tspan x="19.287605" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">f</tspan>
+       <tspan x="42.469501" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">c</tspan>
+       <tspan x="45.048198" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">t</tspan>
+       <tspan x="46.662793" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">r</tspan>
+       <tspan x="48.596819" y="1.12" style="font-size: 5.81px; font-family: 'STIXGeneral'; fill: #222220">l</tspan>
+       <tspan x="50.584914" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220"> </tspan>
+       <tspan x="52.659163" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">(</tspan>
+       <tspan x="55.131667" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">n</tspan>
+       <tspan x="59.62863" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">a</tspan>
+       <tspan x="63.420348" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">t</tspan>
+       <tspan x="66.042189" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">s</tspan>
+       <tspan x="69.278014" y="-0.125" style="font-size: 8.3px; font-family: 'Linux Libertine O'; fill: #222220">)</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_2"/>
+   <g id="patch_15">
+    <path d="M 633.709302 422.3424 
+L 639.150651 422.3424 
+L 644.592 422.3424 
+L 644.592 20.4024 
+L 639.150651 20.4024 
+L 633.709302 20.4024 
+L 633.709302 422.3424 
+z
+" style="fill: none; stroke: #52514e; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_256">
+   <g id="patch_16">
+    <path d="M 133.1895 500.2284 
+L 522.3945 500.2284 
+Q 525.7965 500.2284 525.7965 496.8264 
+L 525.7965 487.5924 
+Q 525.7965 484.1904 522.3945 484.1904 
+L 133.1895 484.1904 
+Q 129.7875 484.1904 129.7875 487.5924 
+L 129.7875 496.8264 
+Q 129.7875 500.2284 133.1895 500.2284 
+z
+" style="fill: #f4f3ef; stroke: #d8d6ce; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <!-- 0 / 96 cells significant (Bonferroni, $m = 96$)   ·   $\blacktriangledown$ 13 cells at nominal $p &lt; 0.05$ ($\approx 5$ expected by chance; none survives) -->
+   <g style="fill: #5f5f5b" transform="translate(133.1895 494.8338)">
+    <text>
+     <tspan x="0" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">0</tspan>
+     <tspan x="3.763626" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="5.787079" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">/</tspan>
+     <tspan x="8.401382" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="10.424835" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">9</tspan>
+     <tspan x="14.188461" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">6</tspan>
+     <tspan x="17.952087" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="19.97554" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">c</tspan>
+     <tspan x="23.439697" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="27.057648" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">l</tspan>
+     <tspan x="29.194427" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">l</tspan>
+     <tspan x="31.331207" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">s</tspan>
+     <tspan x="34.487808" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="36.511261" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">s</tspan>
+     <tspan x="39.667862" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">i</tspan>
+     <tspan x="41.861298" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">g</tspan>
+     <tspan x="45.908218" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="50.295074" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">i</tspan>
+     <tspan x="52.48851" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">f</tspan>
+     <tspan x="54.997604" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">i</tspan>
+     <tspan x="57.19104" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">c</tspan>
+     <tspan x="60.655197" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">a</tspan>
+     <tspan x="64.35408" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="68.740936" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">t</tspan>
+     <tspan x="71.298584" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="73.322037" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">(</tspan>
+     <tspan x="75.733994" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">B</tspan>
+     <tspan x="80.493164" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">o</tspan>
+     <tspan x="84.572464" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="88.95932" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">f</tspan>
+     <tspan x="91.468414" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="95.086365" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">r</tspan>
+     <tspan x="98.097275" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">r</tspan>
+     <tspan x="101.108185" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">o</tspan>
+     <tspan x="105.187485" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="109.574341" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">i</tspan>
+     <tspan x="111.767776" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">,</tspan>
+     <tspan x="113.548416" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="138.293741" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">)</tspan>
+     <tspan x="140.705698" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="142.729151" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="144.752604" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="146.776057" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">·</tspan>
+     <tspan x="148.799509" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="150.822962" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="152.846415" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="160.211802" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="162.235255" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">1</tspan>
+     <tspan x="165.998881" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">3</tspan>
+     <tspan x="169.762507" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="171.785959" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">c</tspan>
+     <tspan x="175.250117" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="178.868067" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">l</tspan>
+     <tspan x="181.004847" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">l</tspan>
+     <tspan x="183.141627" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">s</tspan>
+     <tspan x="186.298228" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="188.32168" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">a</tspan>
+     <tspan x="192.020563" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">t</tspan>
+     <tspan x="194.578211" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="196.601664" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="200.98852" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">o</tspan>
+     <tspan x="205.06782" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">m</tspan>
+     <tspan x="211.461954" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">i</tspan>
+     <tspan x="213.65539" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="218.042246" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">a</tspan>
+     <tspan x="221.741129" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">l</tspan>
+     <tspan x="223.877909" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="252.929158" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="254.95261" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">(</tspan>
+     <tspan x="270.195769" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="272.219222" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="275.837172" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">x</tspan>
+     <tspan x="279.803145" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">p</tspan>
+     <tspan x="284.003844" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="287.621794" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">c</tspan>
+     <tspan x="291.085952" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">t</tspan>
+     <tspan x="293.643599" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="297.26155" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">d</tspan>
+     <tspan x="301.357024" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="303.380477" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">b</tspan>
+     <tspan x="307.370742" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">y</tspan>
+     <tspan x="311.539061" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="313.562514" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">c</tspan>
+     <tspan x="317.026671" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">h</tspan>
+     <tspan x="321.381148" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">a</tspan>
+     <tspan x="325.080031" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="329.466887" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">c</tspan>
+     <tspan x="332.931044" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="336.548995" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">;</tspan>
+     <tspan x="338.459136" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="340.482589" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="344.869445" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">o</tspan>
+     <tspan x="348.948745" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">n</tspan>
+     <tspan x="353.335601" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="356.953551" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b"> </tspan>
+     <tspan x="358.977004" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">s</tspan>
+     <tspan x="362.133605" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">u</tspan>
+     <tspan x="366.431426" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">r</tspan>
+     <tspan x="369.442336" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">v</tspan>
+     <tspan x="373.464965" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">i</tspan>
+     <tspan x="375.6584" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">v</tspan>
+     <tspan x="379.681029" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">e</tspan>
+     <tspan x="383.298979" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">s</tspan>
+     <tspan x="386.45558" y="-0.265625" style="font-size: 8.1px; font-family: 'Linux Libertine O'; fill: #5f5f5b">)</tspan>
+     <tspan x="115.571869" y="-0.265625" style="font-style: italic; font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">m</tspan>
+     <tspan x="225.901362" y="-0.265625" style="font-style: italic; font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">p</tspan>
+     <tspan x="123.035619" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">=</tspan>
+     <tspan x="130.1999" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">9</tspan>
+     <tspan x="134.246821" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">6</tspan>
+     <tspan x="154.869868" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">▾</tspan>
+     <tspan x="231.600662" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">&lt;</tspan>
+     <tspan x="238.764943" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">0</tspan>
+     <tspan x="242.811863" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">.</tspan>
+     <tspan x="244.835316" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">0</tspan>
+     <tspan x="248.882237" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">5</tspan>
+     <tspan x="258.984567" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">≈</tspan>
+     <tspan x="266.148848" y="-0.265625" style="font-size: 8.1px; font-family: 'STIXGeneral'; fill: #5f5f5b">5</tspan>
+    </text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p80db261e64">
+   <rect x="30.792" y="20.4024" width="247.334047" height="401.94"/>
+  </clipPath>
+  <clipPath id="p1446fb6207">
+   <rect x="379.347011" y="20.4024" width="247.334047" height="401.94"/>
+  </clipPath>
+ </defs>
+</svg>
